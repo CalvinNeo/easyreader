@@ -1,0 +1,113 @@
+{
+  "chapter": 10,
+  "notes": [
+    {
+      "anchor": "I am Aragorn son of Arathorn",
+      "kind": "culture",
+      "title": "阿拉贡自报家门",
+      "text": "游侠终于说出真名。Aragorn 是努曼诺尔王统世代相传的名字，父亲 Arathorn 也是历代首领之名。他是伊西尔杜的继承人，却隐姓埋名在荒野里游荡了几十年——布理人只知道他叫 Strider，字面是「大步走的人」。"
+    },
+    {
+      "anchor": "The old that is strong does not wither",
+      "kind": "culture",
+      "title": "倒过来的那句谚语",
+      "text": "这首小诗开头那句「真金未必发光」倒用了英语老话 All that glitters is not gold（发光的未必是金子），乔叟和莎士比亚都用过；接下来说老树不枯、深根不冻，整段都在指阿拉贡这样不起眼的人。"
+    },
+    {
+      "anchor": "the blade was indeed broken a foot below the hilt",
+      "kind": "culture",
+      "title": "那把断剑",
+      "text": "阿拉贡的剑在剑柄下一尺处断掉，这是全书的著名信物：当年伊西尔杜正是用它从索隆手上斩下魔戒。断剑不会一直断着——它会在后面被重新锻造，成为人皇的佩剑。"
+    },
+    {
+      "anchor": "Midyear’s Day, Shire Year, 1418",
+      "kind": "culture",
+      "title": "夏尔纪年",
+      "text": "夏尔人自己算年份，叫 Shire Reckoning：把第三纪元 1600 年定为夏尔元年，所以 1418 年就是第三纪元 3018 年。Midyear's Day 是夏尔历的年中日，落在六月与七月之间；弗罗多读到这封信时已是九月。"
+    },
+    {
+      "anchor": "but his memory is like a lumber-",
+      "kind": "humor",
+      "title": "「记忆像杂物间」",
+      "text": "甘道夫在信末吐槽店主：人倒是个好人，可惜记性像间杂物间——要找的东西永远埋在最底下。写信的人明知道收信人会读到这句，还是写了；托尔金让最严肃的警告信带上了一句促狭的评语。"
+    },
+    {
+      "anchor": "because people shout it at him all day",
+      "kind": "humor",
+      "title": "挖苦店主",
+      "text": "店主不肯帮忙，阿拉贡反问：你愿意跟谁走？一个「只因为整天有人喊才记得自己名字」的胖店主？话很重，但用的是布理式的粗口吻——把自己也骂进去的比喻，最适合堵住一个爱面子的人。"
+    },
+    {
+      "anchor": "he valued his reputation as a lettered man",
+      "kind": "humor",
+      "title": "识字是件体面事",
+      "text": "布特波慢吞吞地念信封地址，还「为自己识字的名声而得意」。在布理这种小地方，能读信的人就算得上文化人；托尔金用这个细节写出乡间的等级，也顺手取笑了店主的虚荣。"
+    },
+    {
+      "anchor": "if they mean well, then I’m a hobbit",
+      "kind": "humor",
+      "title": "店主的赌咒",
+      "text": "布特波说那些黑衣人要是好意，「那我就是霍比特人了」——拿自己的种族发誓，是最不像话的赌咒：谁都知道他明明是个人。越是离谱的假设，越显得他心里早就有数。"
+    },
+    {
+      "anchor": "has been doing some guessing in his slow pate",
+      "kind": "humor",
+      "title": "「慢脑袋」诺布",
+      "text": "店主说连诺布都在「用他那慢吞吞的脑袋瞎猜」，还补一句布理有的是比他机灵的人。pate 是老式英语里的「脑袋」，带点贬义；把伙计的迟钝说成全村人的笑谈，是店主式的刻薄。"
+    },
+    {
+      "anchor": "Good night, Mr. Baggins – Underhill, I should say",
+      "kind": "humor",
+      "title": "叫错名字",
+      "text": "布特波刚答应替弗罗多保密，转头就道了声「晚安，巴金斯先生——该说安德希尔先生」。一个靠记性吃饭的店主偏偏记不住假名，托尔金让整章的紧张气氛被这一句戳了个小洞。"
+    },
+    {
+      "anchor": "and let’s begin with him",
+      "kind": "humor",
+      "title": "山姆的推理",
+      "text": "山姆反对带上阿拉贡，理由是：这人一路警告我们要小心——没错，那我们就从他开始小心起。霍比特人的逻辑总是先把结论说成俏皮话，再理直气壮地坚持；山姆的忠心和固执是同一件事。"
+    },
+    {
+      "anchor": "I look foul and feel fair",
+      "kind": "humor",
+      "title": "「看着坏，心肠好」",
+      "text": "弗罗多说他「外表凶恶、内心温和」，阿拉贡笑着把这话压缩成四个词：I look foul and feel fair。这是英语里常见的对偶游戏——把 foul 和 fair 一对调，严肃的自我评价就成了自嘲。"
+    },
+    {
+      "anchor": "handsome is as handsome does",
+      "kind": "culture",
+      "title": "夏尔谚语",
+      "text": "Handsome is as handsome does 是英语俗语：长得漂亮不算数，做事漂亮才算。皮聘用它表示愿意相信阿拉贡——也顺便承认自己刚才被对方的模样吓到了。托尔金爱让霍比特人说话带这类老话。"
+    },
+    {
+      "anchor": "you can only see his jokes and toys",
+      "kind": "culture",
+      "title": "巫师在夏尔的名声",
+      "text": "阿拉贡说夏尔人只看得见甘道夫的「玩笑和戏法」。在夏尔，巫师就是那种会在宴会上放烟火的老头，谁也不把他当回事；直到危险临头，弗罗多才知道那些烟花背后是什么。"
+    },
+    {
+      "anchor": "I shall make for Weathertop",
+      "kind": "culture",
+      "title": "风云顶",
+      "text": "Weathertop（风云顶）是布理以东一座孤峰，山顶原有北方王国初年修建的瞭望塔 Amon Sûl。阿拉贡选它作会合点，是因为那里视野开阔；也正因为太显眼，它才会成为后来那场祸事的现场。"
+    },
+    {
+      "anchor": "was swinging bright above the shoulders of Bree-hill",
+      "kind": "culture",
+      "title": "「镰刀」星座",
+      "text": "霍比特人把北斗七星叫作 the Sickle（一把镰刀），精灵则称之为「维拉的镰刀」。同一种星星在不同民族眼里有不同的形状，是托尔金写中土的惯用手法：天上没有统一的星座名，只有各自的农具和故事。"
+    },
+    {
+      "anchor": "But what will happen when they have penetrated the disguise",
+      "kind": "humor",
+      "title": "追问到底的皮聘",
+      "text": "诺布用长枕和羊毛垫在每张床上做了假人，皮聘立刻问：等他们识破伪装以后呢？这是霍比特人式的较真——先把最坏的情况问出口，再看大人怎么答。阿拉贡只能回一句「到时候就知道了」。"
+    },
+    {
+      "anchor": "Very ridiculous of you, Frodo",
+      "kind": "humor",
+      "title": "梅里的事后调侃",
+      "text": "弗罗多当众摔进托盘、随后凭空消失，逃过一劫的梅里却只笑他「跳月亮跳得太卖力」，还预言布理的体面人会把这事议论一百年。托尔金总在最险的地方放一句玩笑，让读者跟着松口气。"
+    }
+  ]
+}

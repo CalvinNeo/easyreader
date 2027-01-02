@@ -1,0 +1,35 @@
+{
+ "code": 0,
+ "message": "3 of 5 failed: request limit reached; retry in the next minute",
+ "summary": "Batch processing completed: 2/5 succeeded",
+ "total_requested": 5,
+ "total_success": 2,
+ "total_failed": 3,
+ "success_items": [
+  {
+   "node_id": "471701793108323",
+   "file_name": "nuance-quantity.jpg"
+  },
+  {
+   "node_id": "471701675196785",
+   "file_name": "nuance-truth.jpg"
+  }
+ ],
+ "failed_items": [
+  {
+   "index": 1,
+   "error_msg": "request limit reached; retry in the next minute",
+   "err_code": 429
+  },
+  {
+   "index": 3,
+   "error_msg": "request limit reached; retry in the next minute",
+   "err_code": 429
+  },
+  {
+   "index": 4,
+   "error_msg": "request limit reached; retry in the next minute",
+   "err_code": 429
+  }
+ ]
+}

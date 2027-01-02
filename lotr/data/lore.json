@@ -1,0 +1,3430 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "hobbit",
+   "t": "Hobbits",
+   "m": [
+    "hobbit",
+    "hobbits"
+   ],
+   "ci": 1,
+   "x": "A small, comfort-loving people about three feet tall, with hairy feet and a taste for good food, pipe-weed and parties. They live in the Shire and in Bree; the Elves call them the Periannath, 'the halfling people'."
+  },
+  {
+   "id": "elf",
+   "t": "Elves",
+   "m": [
+    "elf",
+    "elves",
+    "elven",
+    "elvish",
+    "elfin",
+    "elf-kind"
+   ],
+   "ci": 1,
+   "x": "The Elder Children of the world: fair, deathless, and makers of song, craft and the Rings of Power. In this book they are the Elves of Rivendell and of Lothlórien, and the Elves who passed westward long ago."
+  },
+  {
+   "id": "dwarf",
+   "t": "Dwarves",
+   "m": [
+    "dwarf",
+    "dwarves",
+    "dwarvish",
+    "dwarf-kind"
+   ],
+   "ci": 1,
+   "x": "A sturdy, long-lived people of miners and craftsmen, made by Aulë in the Elder Days. Their greatest house was Khazad-dûm, the Mines of Moria."
+  },
+  {
+   "id": "men",
+   "t": "Men",
+   "m": [
+    "Men"
+   ],
+   "x": "Tolkien's word for mortal humans, as distinct from Elves, Dwarves and Hobbits. The Men of the West, the Dúnedain, are the descendants of the Númenóreans."
+  },
+  {
+   "id": "orc",
+   "t": "Orcs",
+   "m": [
+    "orc",
+    "orcs"
+   ],
+   "ci": 1,
+   "x": "Cruel servants of the Dark Lord, bred in the Elder Days by Morgoth. They hate the sun and serve as soldiers in the War of the Ring."
+  },
+  {
+   "id": "troll",
+   "t": "Trolls",
+   "m": [
+    "troll",
+    "trolls"
+   ],
+   "ci": 1,
+   "x": "Huge, slow-witted creatures of stone and darkness. The three trolls the hobbits meet are turned to stone by the dawn, as in The Hobbit."
+  },
+  {
+   "id": "wizard",
+   "t": "Wizards",
+   "m": [
+    "wizard",
+    "wizards"
+   ],
+   "ci": 1,
+   "x": "The Istari: emissaries of the Valar sent to Middle-earth in the Third Age to oppose Sauron. Gandalf, Saruman and Radagast are the three named in this book."
+  },
+  {
+   "id": "ranger",
+   "t": "Rangers",
+   "m": [
+    "ranger",
+    "rangers"
+   ],
+   "ci": 1,
+   "x": "The Dúnedain of the North, the remnant of the kingdom of Arnor, who wander the wilds in secret and guard the roads and the borders of the Shire."
+  },
+  {
+   "id": "dunedain",
+   "t": "Dúnedain",
+   "m": [
+    "Dúnedain",
+    "Dunedain",
+    "Dúnadan"
+   ],
+   "x": "The Men of the West, descendants of the Númenóreans who survived the Downfall. The kings of Arnor and Gondor were of this people, and the Rangers of the North are their last remnant."
+  },
+  {
+   "id": "numenor",
+   "t": "Númenor",
+   "m": [
+    "Númenor",
+    "Numenor",
+    "Westernesse"
+   ],
+   "x": "The island kingdom of the Men of the West in the Second Age, raised by the Valar as a reward for their aid against Morgoth. It was drowned in the sea when its last king rebelled against the Valar."
+  },
+  {
+   "id": "periannath",
+   "t": "The Periannath",
+   "m": [
+    "Periannath"
+   ],
+   "x": "The Elves' name for the hobbits, 'the halfling people'."
+  },
+  {
+   "id": "halfling",
+   "t": "Halflings",
+   "m": [
+    "halfling",
+    "halflings"
+   ],
+   "ci": 1,
+   "x": "A name Men give to the hobbits, from their small stature."
+  },
+  {
+   "id": "bigfolk",
+   "t": "The Big Folk",
+   "m": [
+    "Big Folk",
+    "Big People",
+    "Big"
+   ],
+   "x": "The hobbits' name for Men, the taller people."
+  },
+  {
+   "id": "shirefolk",
+   "t": "The Shire-folk",
+   "m": [
+    "Shire-folk",
+    "Shirefolk"
+   ],
+   "x": "The hobbits' name for themselves."
+  },
+  {
+   "id": "harfoot",
+   "t": "Harfoots",
+   "m": [
+    "Harfoot",
+    "Harfoots"
+   ],
+   "x": "The most numerous of the three breeds of hobbits: browner of skin, smaller, and the longest settled in one place."
+  },
+  {
+   "id": "stoor",
+   "t": "Stoors",
+   "m": [
+    "Stoor",
+    "Stoors"
+   ],
+   "x": "The broadest and heaviest of the three breeds of hobbits, who liked flat lands and riversides. Sméagol was a Stoor."
+  },
+  {
+   "id": "fallohide",
+   "t": "Fallohides",
+   "m": [
+    "Fallohide",
+    "Fallohides"
+   ],
+   "x": "The tallest and fairest of the three breeds of hobbits, lovers of trees and of the Elves. The Tooks and the Bagginses have Fallohidish blood."
+  },
+  {
+   "id": "beorning",
+   "t": "Beornings",
+   "m": [
+    "Beorning",
+    "Beornings"
+   ],
+   "x": "The people of the Vales of Anduin, between the Misty Mountains and Mirkwood, ruled by Beorn, who can take the shape of a great bear."
+  },
+  {
+   "id": "woodmen",
+   "t": "Woodmen",
+   "m": [
+    "Woodmen",
+    "Woodman"
+   ],
+   "x": "The people of the Vales of Anduin, who live by the forest and are friendly with the Beornings."
+  },
+  {
+   "id": "rohirrim",
+   "t": "The Rohirrim",
+   "m": [
+    "Rohirrim",
+    "Rohan",
+    "Riddermark"
+   ],
+   "x": "The horse-lords of Rohan, the Mark, who live in the wide grasslands between the Misty Mountains and the Anduin."
+  },
+  {
+   "id": "galadhrim",
+   "t": "The Galadhrim",
+   "m": [
+    "Galadhrim"
+   ],
+   "x": "The Elves of Lothlórien, the people of the trees, ruled by Celeborn and Galadriel."
+  },
+  {
+   "id": "eldar",
+   "t": "The Eldar",
+   "m": [
+    "Eldar"
+   ],
+   "x": "The Elves who made the great journey to the West in the Elder Days; the Elves of Rivendell and Lórien are of this kindred."
+  },
+  {
+   "id": "silvan",
+   "t": "Silvan Elves",
+   "m": [
+    "Silvan"
+   ],
+   "x": "The woodland Elves of eastern Middle-earth, who speak a dialect of Sindarin; the Elves of Lórien and of Mirkwood are Silvan."
+  },
+  {
+   "id": "wight",
+   "t": "Barrow-wights",
+   "m": [
+    "wight",
+    "wights",
+    "barrow-wight",
+    "barrow-wights"
+   ],
+   "ci": 1,
+   "x": "Restless spirits that haunt the burial mounds of the Barrow-downs and rouse the dead. They are servants of the Dark Lord."
+  },
+  {
+   "id": "nazgul",
+   "t": "The Nazgûl",
+   "m": [
+    "Nazgûl",
+    "Nazgul",
+    "Ringwraith",
+    "Ringwraiths",
+    "Ring-wraith",
+    "Ring-wraiths",
+    "Black Rider",
+    "Black Riders"
+   ],
+   "x": "The Ringwraiths: nine kings of Men who took the Nine Rings from Sauron and became his undying servants, the Black Riders."
+  },
+  {
+   "id": "riders",
+   "t": "The Black Riders",
+   "m": [
+    "Riders"
+   ],
+   "x": "The Ringwraiths, the Nazgûl, who hunt the Ring on black horses. Their breath and their blades are deadly, and they cannot be killed by any man."
+  },
+  {
+   "id": "nine",
+   "t": "The Nine",
+   "m": [
+    "the Nine",
+    "Nine"
+   ],
+   "x": "The nine Ringwraiths, the Black Riders, Sauron's chief servants."
+  },
+  {
+   "id": "seven",
+   "t": "The Seven",
+   "m": [
+    "the Seven"
+   ],
+   "x": "The seven Rings given to the Dwarves, which Sauron sought to recover; all but one were lost or destroyed."
+  },
+  {
+   "id": "three",
+   "t": "The Three",
+   "m": [
+    "the Three"
+   ],
+   "x": "The three Rings of the Elves, made by Celebrimbor without Sauron’s help: Vilya, Nenya and Narya. Their keepers are Elrond, Galadriel and Gandalf."
+  },
+  {
+   "id": "one",
+   "t": "The One",
+   "m": [
+    "the One"
+   ],
+   "x": "The One Ring, the Ruling Ring, which Sauron made to rule all the others."
+  },
+  {
+   "id": "sauron",
+   "t": "Sauron",
+   "m": [
+    "Sauron"
+   ],
+   "x": "The Dark Lord of Mordor, maker of the One Ring. A Maia of the same order as Gandalf, he served Morgoth in the Elder Days and now seeks the Ring that would give him power over all Middle-earth."
+  },
+  {
+   "id": "darklord",
+   "t": "The Dark Lord",
+   "m": [
+    "Dark Lord"
+   ],
+   "x": "Sauron, the Lord of the Rings, the Enemy of the Free Peoples."
+  },
+  {
+   "id": "enemy",
+   "t": "The Enemy",
+   "m": [
+    "the Enemy",
+    "Enemy"
+   ],
+   "x": "Sauron, the Dark Lord of Mordor."
+  },
+  {
+   "id": "shadow",
+   "t": "The Shadow",
+   "m": [
+    "the Shadow"
+   ],
+   "x": "Sauron’s power and the dread that spreads from Mordor over the lands of the West."
+  },
+  {
+   "id": "eye",
+   "t": "The Eye",
+   "m": [
+    "the Eye",
+    "Lidless Eye",
+    "the Lidless Eye"
+   ],
+   "x": "Sauron’s emblem, a lidless eye of flame, and the name for his ever-watching presence."
+  },
+  {
+   "id": "necromancer",
+   "t": "The Necromancer",
+   "m": [
+    "Necromancer"
+   ],
+   "x": "The name given to Sauron in The Hobbit, when he dwelt in southern Mirkwood and was thought to be a mere sorcerer."
+  },
+  {
+   "id": "witchking",
+   "t": "The Witch-king",
+   "m": [
+    "Witch-king",
+    "Witch-lord",
+    "Black Captain"
+   ],
+   "x": "The Lord of the Nazgûl, who was once the Witch-king of Angmar and destroyed the North Kingdom. He leads the Black Riders in the hunt for the Ring."
+  },
+  {
+   "id": "morgoth",
+   "t": "Morgoth",
+   "m": [
+    "Morgoth",
+    "the Great Enemy"
+   ],
+   "x": "The Great Enemy of the Elder Days, the first Dark Lord, whom the Valar bound at the end of the First Age. Sauron was his servant."
+  },
+  {
+   "id": "balrog",
+   "t": "The Balrog",
+   "m": [
+    "Balrog",
+    "balrog",
+    "Durin’s Bane"
+   ],
+   "ci": 1,
+   "x": "A demon of the ancient world, a spirit of fire and shadow. The Dwarves woke one in the Mines of Moria and it drove them out; Gandalf faces it on the Bridge of Khazad-dûm."
+  },
+  {
+   "id": "watcher",
+   "t": "The Watcher in the Water",
+   "m": [
+    "Watcher in the Water",
+    "the Watcher"
+   ],
+   "x": "A dark, tentacled creature that lives in the lake before the West-gate of Moria."
+  },
+  {
+   "id": "gollum",
+   "t": "Gollum",
+   "m": [
+    "Gollum"
+   ],
+   "x": "A creature who was once a hobbit of the Stoor people, called Sméagol. He found the Ring in the Anduin, murdered his cousin for it, and has been consumed by it for nearly five hundred years. He calls the Ring his Precious."
+  },
+  {
+   "id": "smeagol",
+   "t": "Sméagol",
+   "m": [
+    "Sméagol",
+    "Smeagol"
+   ],
+   "x": "Gollum’s original name, a Stoor of the Gladden Fields who found the Ring in the Anduin."
+  },
+  {
+   "id": "deagol",
+   "t": "Déagol",
+   "m": [
+    "Déagol",
+    "Deagol"
+   ],
+   "x": "Sméagol’s cousin, who found the Ring in the Anduin and was murdered for it."
+  },
+  {
+   "id": "bilbo",
+   "t": "Bilbo Baggins",
+   "m": [
+    "Bilbo"
+   ],
+   "x": "The hobbit who found the Ring on his journey to the Lonely Mountain, told in The Hobbit. He is 111 at the start of this book, has lived at Bag End for sixty years, and is the author of the Red Book."
+  },
+  {
+   "id": "frodo",
+   "t": "Frodo Baggins",
+   "m": [
+    "Frodo",
+    "FRODO BAGGINS"
+   ],
+   "x": "Bilbo’s adopted heir and cousin, 33 at the start of the book. He inherits Bag End and the Ring, and sets out to destroy it."
+  },
+  {
+   "id": "gandalf",
+   "t": "Gandalf",
+   "m": [
+    "Gandalf"
+   ],
+   "x": "A wizard of the order of the Istari, grey-cloaked and bearded, an old friend of the hobbits. The Elves call him Mithrandir, the Grey Pilgrim, and in the West he was called Olórin."
+  },
+  {
+   "id": "mithrandir",
+   "t": "Mithrandir",
+   "m": [
+    "Mithrandir"
+   ],
+   "x": "The Elves' name for Gandalf, 'the Grey Pilgrim'."
+  },
+  {
+   "id": "saruman",
+   "t": "Saruman",
+   "m": [
+    "Saruman"
+   ],
+   "x": "The head of the order of wizards, who has fallen to the Enemy and seeks the Ring for himself. His name means 'man of skill'."
+  },
+  {
+   "id": "radagast",
+   "t": "Radagast",
+   "m": [
+    "Radagast"
+   ],
+   "x": "The brown wizard, a friend of birds and beasts, who brings Gandalf news of the Black Riders."
+  },
+  {
+   "id": "sam",
+   "t": "Samwise Gamgee",
+   "m": [
+    "Sam",
+    "Samwise"
+   ],
+   "x": "Frodo's gardener and faithful companion, son of Hamfast the Gaffer. He carries the baggage and the cooking gear, and his loyalty proves stronger than fear."
+  },
+  {
+   "id": "gaffer",
+   "t": "Hamfast Gamgee, the Gaffer",
+   "m": [
+    "Gaffer",
+    "Hamfast"
+   ],
+   "x": "The old gardener of Bag End, Sam’s father, a mine of Shire gossip who holds forth at The Ivy Bush."
+  },
+  {
+   "id": "merry",
+   "t": "Meriadoc Brandybuck",
+   "m": [
+    "Merry",
+    "Meriadoc"
+   ],
+   "x": "Frodo’s cousin and closest friend, heir to the Master of Buckland. He is the eldest and steadiest of the three hobbit companions."
+  },
+  {
+   "id": "pippin",
+   "t": "Peregrin Took",
+   "m": [
+    "Pippin",
+    "Peregrin"
+   ],
+   "x": "The youngest of the hobbit companions, a nephew of Bilbo. His reckless curiosity often gets the Company into trouble."
+  },
+  {
+   "id": "fatty",
+   "t": "Fredegar Bolger",
+   "m": [
+    "Fatty",
+    "Fredegar"
+   ],
+   "x": "A hobbit of the Shire who stays behind at Crickhollow to keep up the pretence that Frodo is still there."
+  },
+  {
+   "id": "strider",
+   "t": "Strider",
+   "m": [
+    "Strider"
+   ],
+   "x": "The name by which Aragorn is known in Bree: a Ranger of the North, lean, dark and tall, who knows the wilds and the roads."
+  },
+  {
+   "id": "aragorn",
+   "t": "Aragorn",
+   "m": [
+    "Aragorn"
+   ],
+   "x": "Son of Arathorn, the heir of Isildur and of the kings of Arnor and Gondor. He is called Strider by the hobbits and Elessar by the Elves, and he has wandered the wilds for nearly eighty years."
+  },
+  {
+   "id": "elessar",
+   "t": "Elessar",
+   "m": [
+    "Elessar"
+   ],
+   "x": "The name the Elves give Aragorn, 'Elf-stone', the name he was to bear as king."
+  },
+  {
+   "id": "arathorn",
+   "t": "Arathorn",
+   "m": [
+    "Arathorn"
+   ],
+   "x": "Aragorn’s father, a chieftain of the Dúnedain of the North, killed by orcs when Aragorn was a child."
+  },
+  {
+   "id": "isildur",
+   "t": "Isildur",
+   "m": [
+    "Isildur"
+   ],
+   "x": "The son of Elendil who cut the Ring from Sauron’s hand at the end of the Second Age. The Ring betrayed him, and he was killed at the Gladden Fields, where the Ring was lost."
+  },
+  {
+   "id": "elendil",
+   "t": "Elendil",
+   "m": [
+    "Elendil"
+   ],
+   "x": "The High King of the Dúnedain who led the Faithful out of Númenor and founded the kingdoms of Arnor and Gondor. He fell in the Last Alliance."
+  },
+  {
+   "id": "anarion",
+   "t": "Anárion",
+   "m": [
+    "Anárion",
+    "Anarion"
+   ],
+   "x": "The younger son of Elendil, who ruled Gondor with his brother Isildur. His line of kings ended when the last king rode to the aid of the Rohirrim."
+  },
+  {
+   "id": "legolas",
+   "t": "Legolas",
+   "m": [
+    "Legolas"
+   ],
+   "x": "An Elf of the Woodland Realm of Mirkwood, son of King Thranduil. He joins the Company at Rivendell and becomes Gimli's friend."
+  },
+  {
+   "id": "thranduil",
+   "t": "Thranduil",
+   "m": [
+    "Thranduil"
+   ],
+   "x": "The Elvenking of the Woodland Realm in northern Mirkwood, father of Legolas."
+  },
+  {
+   "id": "gimli",
+   "t": "Gimli",
+   "m": [
+    "Gimli"
+   ],
+   "x": "A dwarf of Erebor, son of Glóin. He joins the Company at Rivendell and becomes Legolas's friend."
+  },
+  {
+   "id": "gloin",
+   "t": "Glóin",
+   "m": [
+    "Glóin",
+    "Gloin"
+   ],
+   "x": "A dwarf of Erebor, Gimli's father, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "balin",
+   "t": "Balin",
+   "m": [
+    "Balin"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit, who later led an expedition to Moria and perished there."
+  },
+  {
+   "id": "oin",
+   "t": "Óin",
+   "m": [
+    "Óin",
+    "Oin",
+    "Óín",
+    "Ó in"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit, who died in Moria.",
+   "ci": 1
+  },
+  {
+   "id": "ori",
+   "t": "Ori",
+   "m": [
+    "Ori"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit, who died in Moria."
+  },
+  {
+   "id": "dori",
+   "t": "Dori",
+   "m": [
+    "Dori"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "nori",
+   "t": "Nori",
+   "m": [
+    "Nori"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "dwalin",
+   "t": "Dwalin",
+   "m": [
+    "Dwalin"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "bifur",
+   "t": "Bifur",
+   "m": [
+    "Bifur"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "bofur",
+   "t": "Bofur",
+   "m": [
+    "Bofur"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit."
+  },
+  {
+   "id": "bombur",
+   "t": "Bombur",
+   "m": [
+    "Bombur"
+   ],
+   "x": "A dwarf of Erebor, one of Bilbo's companions in The Hobbit, the fattest of the company."
+  },
+  {
+   "id": "dain",
+   "t": "Dáin",
+   "m": [
+    "Dáin",
+    "Dain"
+   ],
+   "x": "Dáin Ironfoot, King under the Mountain at Erebor, who rules the Dwarves of the Lonely Mountain and the Iron Hills."
+  },
+  {
+   "id": "thorin",
+   "t": "Thorin Oakenshield",
+   "m": [
+    "Thorin"
+   ],
+   "x": "The dwarf king who led the expedition to the Lonely Mountain in The Hobbit. He fell in the Battle of the Five Armies."
+  },
+  {
+   "id": "bard",
+   "t": "Bard",
+   "m": [
+    "Bard"
+   ],
+   "x": "The bowman of Esgaroth who killed the dragon Smaug and became king of Dale."
+  },
+  {
+   "id": "smaug",
+   "t": "Smaug",
+   "m": [
+    "Smaug"
+   ],
+   "x": "The dragon of the Lonely Mountain, slain by Bard in The Hobbit."
+  },
+  {
+   "id": "boromir",
+   "t": "Boromir",
+   "m": [
+    "Boromir"
+   ],
+   "x": "The elder son of Denethor, Steward of Gondor. He joins the Company at Rivendell and is killed at Amon Hen."
+  },
+  {
+   "id": "faramir",
+   "t": "Faramir",
+   "m": [
+    "Faramir"
+   ],
+   "x": "The younger son of Denethor, Steward of Gondor, a captain of the Rangers of Ithilien."
+  },
+  {
+   "id": "denethor",
+   "t": "Denethor",
+   "m": [
+    "Denethor"
+   ],
+   "x": "The Steward of Gondor, father of Boromir and Faramir."
+  },
+  {
+   "id": "elrond",
+   "t": "Elrond",
+   "m": [
+    "Elrond"
+   ],
+   "x": "Master of Rivendell, an Elf of the house of Eärendil, born in the First Age. He was the herald of Gil-galad in the Last Alliance, and he keeps the Ring Vilya."
+  },
+  {
+   "id": "arwen",
+   "t": "Arwen",
+   "m": [
+    "Arwen"
+   ],
+   "x": "Elrond's daughter, called the Evenstar, who is to marry Aragorn."
+  },
+  {
+   "id": "evenstar",
+   "t": "The Evenstar",
+   "m": [
+    "Evenstar"
+   ],
+   "x": "The name of Arwen, Elrond's daughter."
+  },
+  {
+   "id": "glorfindel",
+   "t": "Glorfindel",
+   "m": [
+    "Glorfindel"
+   ],
+   "x": "An Elf of Rivendell, who drove the Witch-king into the waters of the Bruinen at the Ford."
+  },
+  {
+   "id": "gildor",
+   "t": "Gildor",
+   "m": [
+    "Gildor",
+    "Inglorion"
+   ],
+   "x": "Gildor Inglorion, an Elf of the house of Finrod, who meets the hobbits on the road and warns them to hurry to Rivendell."
+  },
+  {
+   "id": "haldir",
+   "t": "Haldir",
+   "m": [
+    "Haldir"
+   ],
+   "x": "An Elf of Lórien who guides the Company to Caras Galadhon."
+  },
+  {
+   "id": "galadriel",
+   "t": "Galadriel",
+   "m": [
+    "Galadriel"
+   ],
+   "x": "The Lady of Lothlórien, one of the great Elves of the Elder Days, who came to Middle-earth with the Noldor. She keeps the Ring Nenya and gives Frodo the star-glass."
+  },
+  {
+   "id": "celeborn",
+   "t": "Celeborn",
+   "m": [
+    "Celeborn"
+   ],
+   "x": "Lord of Lothlórien, Galadriel’s husband, a Sindarin Elf of the Elder Days."
+  },
+  {
+   "id": "ladywood",
+   "t": "The Lady of the Wood",
+   "m": [
+    "Lady of the Wood",
+    "Lady of Lórien",
+    "Lady of Lothlórien"
+   ],
+   "x": "Galadriel, the Lady of Lothlórien."
+  },
+  {
+   "id": "tom",
+   "t": "Tom Bombadil",
+   "m": [
+    "Tom Bombadil",
+    "Bombadil",
+    "Tom",
+    "Iarwain",
+    "Iarwain Ben-adar",
+    "Tom Bombadillo",
+    "Bombadillo"
+   ],
+   "x": "A mysterious, ageless being who lives in the Old Forest with Goldberry: master of wood, water and hill, who sings and dances and is not troubled by the Ring. He is the only person in the book over whom the Ring has no power."
+  },
+  {
+   "id": "goldberry",
+   "t": "Goldberry",
+   "m": [
+    "Goldberry"
+   ],
+   "x": "The River-daughter, Tom Bombadil’s wife, whose song is heard in the Withywindle."
+  },
+  {
+   "id": "maggot",
+   "t": "Farmer Maggot",
+   "m": [
+    "Maggot",
+    "Farmer Maggot"
+   ],
+   "x": "A stout hobbit farmer of the Marish, known for his dogs and his mushrooms. An old friend of Bilbo's, he shelters the hobbits on their way out of the Shire."
+  },
+  {
+   "id": "butterbur",
+   "t": "Barliman Butterbur",
+   "m": [
+    "Butterbur",
+    "Barliman"
+   ],
+   "x": "The innkeeper of The Prancing Pony in Bree, a well-meaning man with a very bad memory."
+  },
+  {
+   "id": "lobelia",
+   "t": "Lobelia Sackville-Baggins",
+   "m": [
+    "Lobelia"
+   ],
+   "x": "Bilbo’s cousin, who has long coveted Bag End. She leads the party of uninvited guests to the Long-Expected Party."
+  },
+  {
+   "id": "otho",
+   "t": "Otho Sackville-Baggins",
+   "m": [
+    "Otho"
+   ],
+   "x": "Lobelia's husband, Bilbo's cousin, who buys Bag End after the party."
+  },
+  {
+   "id": "took",
+   "t": "The Tooks",
+   "m": [
+    "Took",
+    "Tooks"
+   ],
+   "x": "The Shire's most adventurous family, the hereditary Thains. Bilbo's mother was a Took."
+  },
+  {
+   "id": "oldtook",
+   "t": "The Old Took",
+   "m": [
+    "Old Took"
+   ],
+   "x": "Gerontius Took, Bilbo’s maternal grandfather, the most famous of the Tooks, who died at the age of 130."
+  },
+  {
+   "id": "bandobras",
+   "t": "Bandobras Took",
+   "m": [
+    "Bandobras",
+    "Bullroarer"
+   ],
+   "x": "A legendary hobbit of the Shire, four foot five, who defeated the goblins at the Battle of Green Fields."
+  },
+  {
+   "id": "brandybuck",
+   "t": "The Brandybucks",
+   "m": [
+    "Brandybuck",
+    "Brandybucks",
+    "Bucklanders",
+    "Brandy-buck"
+   ],
+   "x": "The family that rules Buckland, between the Brandywine and the Old Forest. Merry is the heir to the Master of Buckland."
+  },
+  {
+   "id": "baggins",
+   "t": "The Bagginses",
+   "m": [
+    "Baggins",
+    "Bagginses"
+   ],
+   "x": "The family of Bilbo and Frodo, respectable and fond of comfort, though with a strain of Tookish adventurousness."
+  },
+  {
+   "id": "sackville",
+   "t": "The Sackville-Bagginses",
+   "m": [
+    "Sackville-Baggins",
+    "Sackville-Bagginses",
+    "SACKVILLE-BAGGINS",
+    "S.-B."
+   ],
+   "x": "The branch of the Baggins family that covets Bag End. Lobelia and Otho are its chief members."
+  },
+  {
+   "id": "gamgee",
+   "t": "The Gamgees",
+   "m": [
+    "Gamgee",
+    "Gamgees"
+   ],
+   "x": "The family of gardeners at Bag End: Hamfast the Gaffer and his son Samwise."
+  },
+  {
+   "id": "proudfoot",
+   "t": "The Proudfoots",
+   "m": [
+    "Proudfoot",
+    "Proudfoots",
+    "Proudfeet"
+   ],
+   "x": "A hobbit family of the Shire. In the first edition of the book they were called the Proudfeet."
+  },
+  {
+   "id": "boffin",
+   "t": "The Boffins",
+   "m": [
+    "Boffin",
+    "Boffins"
+   ],
+   "x": "A hobbit family of the Shire, related to the Bagginses."
+  },
+  {
+   "id": "bolger",
+   "t": "The Bolgers",
+   "m": [
+    "Bolger",
+    "Bolgers"
+   ],
+   "x": "A hobbit family of the Shire; Fredegar Bolger is a member."
+  },
+  {
+   "id": "bracegirdle",
+   "t": "The Bracegirdles",
+   "m": [
+    "Bracegirdle",
+    "Bracegirdles"
+   ],
+   "x": "A hobbit family of the Shire."
+  },
+  {
+   "id": "brockhouse",
+   "t": "The Brockhouses",
+   "m": [
+    "Brockhouse",
+    "Brockhouses"
+   ],
+   "x": "A hobbit family of the Shire."
+  },
+  {
+   "id": "chubb",
+   "t": "The Chubbs",
+   "m": [
+    "Chubb",
+    "Chubbs"
+   ],
+   "x": "A hobbit family of the Shire."
+  },
+  {
+   "id": "grubb",
+   "t": "The Grubbs",
+   "m": [
+    "Grubb",
+    "Grubbs"
+   ],
+   "x": "A hobbit family of the Shire."
+  },
+  {
+   "id": "hornblower",
+   "t": "The Hornblowers",
+   "m": [
+    "Hornblower",
+    "Hornblowers"
+   ],
+   "x": "A hobbit family of the Shire. Tobold Hornblower of Longbottom was the first to grow pipe-weed."
+  },
+  {
+   "id": "goodbody",
+   "t": "The Goodbodies",
+   "m": [
+    "Goodbody",
+    "Goodbodies"
+   ],
+   "x": "A hobbit family of the Shire."
+  },
+  {
+   "id": "bill",
+   "t": "Bill the pony",
+   "m": [
+    "Bill",
+    "Fatty Lumpkin",
+    "Lumpkin"
+   ],
+   "x": "The pony the hobbits buy in Bree, who is later rescued by Tom Bombadil and carries the baggage as far as Rivendell."
+  },
+  {
+   "id": "billferny",
+   "t": "Bill Ferny",
+   "m": [
+    "Bill Ferny",
+    "Ferny"
+   ],
+   "x": "A ruffian of Bree, in league with the Black Riders, who tries to betray the hobbits."
+  },
+  {
+   "id": "grip",
+   "t": "Grip and Fang",
+   "m": [
+    "Grip",
+    "Fang"
+   ],
+   "x": "Farmer Maggot's dogs."
+  },
+  {
+   "id": "shadowfax",
+   "t": "Shadowfax",
+   "m": [
+    "Shadowfax"
+   ],
+   "x": "Gandalf’s great white horse, lord of the Mearas, lent to him by King Théoden of Rohan."
+  },
+  {
+   "id": "elbereth",
+   "t": "Elbereth",
+   "m": [
+    "Elbereth",
+    "Gilthoniel"
+   ],
+   "x": "The Elves' name for Varda, the Lady of the Stars, whom the Elves invoke in their songs and in danger."
+  },
+  {
+   "id": "varda",
+   "t": "Varda",
+   "m": [
+    "Varda"
+   ],
+   "x": "The Lady of the Stars, the Vala whom the Elves call Elbereth. She made the stars and hears the songs of the Elves."
+  },
+  {
+   "id": "earendil",
+   "t": "Eärendil",
+   "m": [
+    "Eärendil",
+    "Earendil"
+   ],
+   "x": "The half-elven mariner who carried a Silmaril across the sea and was set in the sky as a star. His light is the token of hope in the dark."
+  },
+  {
+   "id": "beren",
+   "t": "Beren",
+   "m": [
+    "Beren"
+   ],
+   "x": "A mortal man who loved Lúthien, the daughter of King Thingol, and won her hand by cutting a Silmaril from Morgoth’s crown. His story is the Lay of Leithian."
+  },
+  {
+   "id": "luthien",
+   "t": "Lúthien",
+   "m": [
+    "Lúthien",
+    "Luthien",
+    "Tinúviel",
+    "Tinuviel"
+   ],
+   "x": "The fairest of the Elves’ maidens, daughter of King Thingol of Doriath, who loved Beren and went with him into the darkness of Angband."
+  },
+  {
+   "id": "thingol",
+   "t": "Thingol",
+   "m": [
+    "Thingol"
+   ],
+   "x": "The Elvenking of Doriath in the First Age, father of Lúthien."
+  },
+  {
+   "id": "hurin",
+   "t": "Húrin",
+   "m": [
+    "Húrin",
+    "Hurin"
+   ],
+   "x": "A great hero of the First Age, the father of Túrin Turambar, whose fate is told in the Narn i Chîn Húrin."
+  },
+  {
+   "id": "turin",
+   "t": "Túrin",
+   "m": [
+    "Túrin",
+    "Turin"
+   ],
+   "x": "The son of Húrin, called Turambar, whose tragic story is one of the great tales of the First Age."
+  },
+  {
+   "id": "gilgalad",
+   "t": "Gil-galad",
+   "m": [
+    "Gil-galad"
+   ],
+   "x": "The last High King of the Noldor in Middle-earth, who fell in the Last Alliance. Elrond was his herald."
+  },
+  {
+   "id": "finrod",
+   "t": "Finrod",
+   "m": [
+    "Finrod"
+   ],
+   "x": "An Elven king of the First Age, the founder of Nargothrond, who died in the dungeons of Sauron. Gildor is of his house."
+  },
+  {
+   "id": "durin",
+   "t": "Durin",
+   "m": [
+    "Durin"
+   ],
+   "x": "The eldest of the Dwarves, the founder of Khazad-dûm, whose line of kings lasted through the Third Age."
+  },
+  {
+   "id": "narvi",
+   "t": "Narvi",
+   "m": [
+    "Narvi"
+   ],
+   "x": "The dwarf-smith of Moria who made the West-gate, in the Second Age."
+  },
+  {
+   "id": "celebrimbor",
+   "t": "Celebrimbor",
+   "m": [
+    "Celebrimbor"
+   ],
+   "x": "The Elven smith of Eregion, maker of the Three Rings, who was betrayed and killed by Sauron."
+  },
+  {
+   "id": "feanor",
+   "t": "Fëanor",
+   "m": [
+    "Fëanor",
+    "Feanor"
+   ],
+   "x": "The greatest of the Noldor, who made the Silmarils and led the rebellion of the Elves against the Valar."
+  },
+  {
+   "id": "elwing",
+   "t": "Elwing",
+   "m": [
+    "Elwing"
+   ],
+   "x": "The daughter of Dior, who married Eärendil and brought the Silmaril to the West. She was the mother of Elrond."
+  },
+  {
+   "id": "ring",
+   "t": "The One Ring",
+   "m": [
+    "Ring",
+    "One Ring",
+    "Ruling Ring",
+    "Master-ring",
+    "Precious",
+    "Isildur’s Bane"
+   ],
+   "x": "The One Ring, forged by Sauron in the fires of Orodruin to rule all the other Rings. It can be destroyed only in the fire where it was made, and it is the master of the Nine, the Seven and the Three.",
+   "nop": 1
+  },
+  {
+   "id": "mithril",
+   "t": "Mithril",
+   "m": [
+    "mithril"
+   ],
+   "ci": 1,
+   "x": "A light, strong and precious metal found only in the Mines of Moria. The hobbits call it 'true-silver'; Bilbo's coat of mail is made of it."
+  },
+  {
+   "id": "sting",
+   "t": "Sting",
+   "m": [
+    "Sting"
+   ],
+   "x": "Bilbo’s short Elven blade, which glows when Orcs are near. He gives it to Frodo in Rivendell."
+  },
+  {
+   "id": "glamdring",
+   "t": "Glamdring",
+   "m": [
+    "Glamdring"
+   ],
+   "x": "Gandalf’s sword, made in Gondolin in the Elder Days and found in the troll-hoard."
+  },
+  {
+   "id": "orcrist",
+   "t": "Orcrist",
+   "m": [
+    "Orcrist"
+   ],
+   "x": "The Elven blade that Thorin Oakenshield carried in The Hobbit; it now hangs in Rivendell."
+  },
+  {
+   "id": "narsil",
+   "t": "The Sword of Elendil",
+   "m": [
+    "Narsil",
+    "Sword of Elendil",
+    "sword that was broken"
+   ],
+   "x": "The sword of Elendil, broken when he fell in the Last Alliance. Its shards are kept in Rivendell, where they are reforged for Aragorn."
+  },
+  {
+   "id": "anduril",
+   "t": "Andúril",
+   "m": [
+    "Andúril",
+    "Anduril"
+   ],
+   "x": "The reforged Sword of Elendil, 'Flame of the West'."
+  },
+  {
+   "id": "phial",
+   "t": "The Phial of Galadriel",
+   "m": [
+    "phial",
+    "star-glass",
+    "Star-glass"
+   ],
+   "ci": 1,
+   "x": "A small crystal phial of water from Galadriel's fountain, in which the light of Eärendil's star is captured. It shines when the Ringwraiths are near."
+  },
+  {
+   "id": "lembas",
+   "t": "Lembas",
+   "m": [
+    "lembas",
+    "waybread"
+   ],
+   "ci": 1,
+   "x": "The Elves' waybread, a thin cake that keeps a traveller fed for a day. A single bite is enough for a long march."
+  },
+  {
+   "id": "miruvor",
+   "t": "Miruvor",
+   "m": [
+    "miruvor"
+   ],
+   "ci": 1,
+   "x": "The Elves' warming cordial, made in Rivendell, which restores strength and warmth."
+  },
+  {
+   "id": "athelas",
+   "t": "Athelas",
+   "m": [
+    "athelas",
+    "kingsfoil"
+   ],
+   "ci": 1,
+   "x": "A healing herb, the leaf of the kings, which grows in the wild and is in the hands of the heir of the kings to heal the hurts of the world."
+  },
+  {
+   "id": "mallorn",
+   "t": "Mallorn",
+   "m": [
+    "mallorn",
+    "mallorns"
+   ],
+   "ci": 1,
+   "x": "The great trees of Lothlórien, with silver bark and golden leaves, brought from the West in the Elder Days."
+  },
+  {
+   "id": "flet",
+   "t": "Flet",
+   "m": [
+    "flet",
+    "flets",
+    "talan",
+    "talans"
+   ],
+   "ci": 1,
+   "x": "A platform built high in the mallorn trees of Lórien, where the Galadhrim live and keep their halls."
+  },
+  {
+   "id": "ithildin",
+   "t": "Ithildin",
+   "m": [
+    "ithildin"
+   ],
+   "ci": 1,
+   "x": "The Elves' 'star-moon' lettering, made of a silver-like substance that shows only under starlight or moonlight. It is on the Doors of Moria."
+  },
+  {
+   "id": "edraith",
+   "t": "Edraith",
+   "m": [
+    "edraith"
+   ],
+   "ci": 1,
+   "x": "An Elven word for 'save' or 'help', written on the Doors of Moria."
+  },
+  {
+   "id": "caradhras",
+   "t": "Caradhras",
+   "m": [
+    "Caradhras",
+    "Redhorn",
+    "Barazinbar"
+   ],
+   "x": "The cruelest of the peaks of the Misty Mountains above Moria, called the Redhorn by the Elves. The Company is driven back by its blizzard."
+  },
+  {
+   "id": "celebdil",
+   "t": "Celebdil",
+   "m": [
+    "Celebdil",
+    "Zirakzigil"
+   ],
+   "x": "The peak of the Misty Mountains above Moria, where Durin's Tower stands."
+  },
+  {
+   "id": "naur",
+   "t": "Naur",
+   "m": [
+    "Naur"
+   ],
+   "x": "The Elves' name for Orodruin, the Mountain of Fire, where the Ring was forged."
+  },
+  {
+   "id": "ghash",
+   "t": "Ghâsh",
+   "m": [
+    "Ghâsh",
+    "Ghash"
+   ],
+   "x": "The Orcs' word for fire."
+  },
+  {
+   "id": "yrch",
+   "t": "Yrch",
+   "m": [
+    "yrch"
+   ],
+   "ci": 1,
+   "x": "The Elves' word for Orcs."
+  },
+  {
+   "id": "crebain",
+   "t": "Crebain",
+   "m": [
+    "crebain"
+   ],
+   "ci": 1,
+   "x": "The great ravens of Dunland and the hills, which spy for the Enemy."
+  },
+  {
+   "id": "namarie",
+   "t": "Namárië",
+   "m": [
+    "Namárië",
+    "Namarie"
+   ],
+   "x": "The Elves' word of farewell, 'be well'."
+  },
+  {
+   "id": "elanor",
+   "t": "Elanor",
+   "m": [
+    "elanor"
+   ],
+   "ci": 1,
+   "x": "A small golden flower of Lórien, the star of the woodland. Sam's daughter is named for it."
+  },
+  {
+   "id": "niphredil",
+   "t": "Niphredil",
+   "m": [
+    "niphredil"
+   ],
+   "ci": 1,
+   "x": "A small white flower of Lórien that blooms in the spring."
+  },
+  {
+   "id": "silmaril",
+   "t": "Silmaril",
+   "m": [
+    "Silmaril",
+    "Silmarils"
+   ],
+   "x": "The great jewels made by Fëanor in the Elder Days, which hold the light of the Two Trees. One of them Eärendil carried across the sea."
+  },
+  {
+   "id": "lightearendil",
+   "t": "The Light of Eärendil",
+   "m": [
+    "light of Eärendil",
+    "Light of Eärendil"
+   ],
+   "x": "The light of the star that Eärendil carries across the sky, a token of hope in the darkness. Galadriel captures it in the star-glass."
+  },
+  {
+   "id": "elvencloak",
+   "t": "Elven-cloaks",
+   "m": [
+    "elven-cloak",
+    "elven-cloaks",
+    "Elven-cloaks",
+    "Elven-cloak"
+   ],
+   "ci": 1,
+   "x": "Grey cloaks of Lórien, woven by the Galadhrim, that hide the wearer from unfriendly eyes."
+  },
+  {
+   "id": "mirror",
+   "t": "The Mirror of Galadriel",
+   "m": [
+    "Mirror of Galadriel",
+    "the Mirror"
+   ],
+   "x": "A silver basin of water in Lórien in which Galadriel shows Frodo visions of things that are, were, or may be."
+  },
+  {
+   "id": "pipeweed",
+   "t": "Pipe-weed",
+   "m": [
+    "pipe-weed",
+    "Pipe-weed"
+   ],
+   "ci": 1,
+   "x": "The hobbits' name for tobacco, which they smoke in pipes. It is said to have been brought to the Shire by Tobold Hornblower."
+  },
+  {
+   "id": "oldtoby",
+   "t": "Old Toby",
+   "m": [
+    "Old Toby"
+   ],
+   "x": "Tobold Hornblower of Longbottom, who first grew pipe-weed in the Shire. The best pipe-weed is named for him."
+  },
+  {
+   "id": "longbottom",
+   "t": "Longbottom",
+   "m": [
+    "Longbottom"
+   ],
+   "x": "A village in the Southfarthing, the home of the Hornblowers, where pipe-weed was first grown."
+  },
+  {
+   "id": "mathom",
+   "t": "Mathom",
+   "m": [
+    "mathom",
+    "mathoms"
+   ],
+   "ci": 1,
+   "x": "A hobbit word for anything useless that is kept as a treasure. The Mathom-house is the Shire's museum at Michel Delving."
+  },
+  {
+   "id": "mathomhouse",
+   "t": "The Mathom-house",
+   "m": [
+    "Mathom-house"
+   ],
+   "x": "The museum of the Shire at Michel Delving, where Bilbo's coat of mail is lent."
+  },
+  {
+   "id": "smial",
+   "t": "Smial",
+   "m": [
+    "smial",
+    "smials"
+   ],
+   "ci": 1,
+   "x": "A hobbit-hole, or a group of hobbit-holes. The word is related to the name of the Tooks' home, Great Smials."
+  },
+  {
+   "id": "eleventy",
+   "t": "Eleventy",
+   "m": [
+    "eleventy",
+    "eleventy-first",
+    "eleventy-one"
+   ],
+   "ci": 1,
+   "x": "The hobbits' word for 110. Bilbo's 'eleventy-first' birthday is his 111th."
+  },
+  {
+   "id": "tweens",
+   "t": "Tweens",
+   "m": [
+    "tweens",
+    "tween"
+   ],
+   "ci": 1,
+   "x": "The hobbits’ word for the irresponsible years between childhood and coming of age at thirty-three."
+  },
+  {
+   "id": "bounder",
+   "t": "Bounders",
+   "m": [
+    "bounder",
+    "bounders"
+   ],
+   "ci": 1,
+   "x": "Hobbits who patrol the borders of the Shire. The office has fallen out of use."
+  },
+  {
+   "id": "shirriff",
+   "t": "Shirriffs",
+   "m": [
+    "shirriff",
+    "shirriffs"
+   ],
+   "ci": 1,
+   "x": "The hobbits' police, who keep order in the Shire."
+  },
+  {
+   "id": "thain",
+   "t": "The Thain",
+   "m": [
+    "Thain"
+   ],
+   "x": "The chief of the Shire, who holds the authority of the kings that are gone. The office is hereditary in the Took family."
+  },
+  {
+   "id": "masterbuckland",
+   "t": "The Master of Buckland",
+   "m": [
+    "Master of Buckland"
+   ],
+   "x": "The head of the Brandybucks, who rules Buckland. Merry's father is the Master."
+  },
+  {
+   "id": "mayor",
+   "t": "The Mayor",
+   "m": [
+    "Mayor"
+   ],
+   "x": "The mayor of the Shire, elected from Michel Delving, who presides at the Shire-moot."
+  },
+  {
+   "id": "shiremoot",
+   "t": "The Shire-moot",
+   "m": [
+    "Shire-moot"
+   ],
+   "x": "The assembly of the Shire, held at Michel Delving."
+  },
+  {
+   "id": "farthing",
+   "t": "Farthings",
+   "m": [
+    "Farthing",
+    "Farthings",
+    "Westfarthing",
+    "Eastfarthing",
+    "Northfarthing",
+    "Southfarthing"
+   ],
+   "x": "The Shire is divided into four Farthings. The Westfarthing, where Hobbiton lies, is the most populous."
+  },
+  {
+   "id": "shirereckoning",
+   "t": "Shire-reckoning",
+   "m": [
+    "Shire-reckoning",
+    "S.R."
+   ],
+   "x": "The hobbits’ calendar, which counts years from the crossing of the Brandywine (Shire Year 1). To convert to the Third Age, add 1600."
+  },
+  {
+   "id": "redbook",
+   "t": "The Red Book",
+   "m": [
+    "Red Book",
+    "Red Book of Westmarch"
+   ],
+   "x": "The book in which Bilbo and Frodo wrote the story of their adventures, kept at Undertowers in the Westmarch. It is the source of The Hobbit and of this book."
+  },
+  {
+   "id": "thainsbook",
+   "t": "The Thain's Book",
+   "m": [
+    "Thain’s Book"
+   ],
+   "x": "The copy of the Red Book made at the request of the Thain Peregrin, and kept at Minas Tirith."
+  },
+  {
+   "id": "thereandback",
+   "t": "There and Back Again",
+   "m": [
+    "There and Back Again"
+   ],
+   "x": "The title Bilbo gave to his own account of his journey, which we know as The Hobbit."
+  },
+  {
+   "id": "hobbitbook",
+   "t": "The Hobbit",
+   "m": [
+    "The Hobbit"
+   ],
+   "x": "Bilbo’s book, published in the real world in 1937. It tells of his journey to the Lonely Mountain."
+  },
+  {
+   "id": "lotr",
+   "t": "The Lord of the Rings",
+   "m": [
+    "Lord of the Rings"
+   ],
+   "x": "The book you are reading. This first part is called The Fellowship of the Ring."
+  },
+  {
+   "id": "longexpected",
+   "t": "The Long-Expected Party",
+   "m": [
+    "Long-Expected Party",
+    "Long-expected Party",
+    "the Party"
+   ],
+   "x": "Bilbo's hundred-and-eleventh birthday party, the great event of the Shire, at which he disappears and leaves the Ring to Frodo."
+  },
+  {
+   "id": "council",
+   "t": "The Council of Elrond",
+   "m": [
+    "Council of Elrond",
+    "the Council",
+    "Council"
+   ],
+   "x": "The council held in Rivendell to decide what to do with the Ring, at which the Fellowship is formed."
+  },
+  {
+   "id": "fellowship",
+   "t": "The Fellowship",
+   "m": [
+    "Fellowship",
+    "the Company",
+    "Ring’s Company",
+    "Company"
+   ],
+   "x": "The nine companions who set out from Rivendell to destroy the Ring: Frodo, Sam, Merry, Pippin, Gandalf, Aragorn, Legolas, Gimli and Boromir."
+  },
+  {
+   "id": "quest",
+   "t": "The Quest",
+   "m": [
+    "Quest of the Ring",
+    "the Quest"
+   ],
+   "x": "The journey to destroy the One Ring, which Frodo undertakes with the Fellowship."
+  },
+  {
+   "id": "ringbearer",
+   "t": "The Ring-bearer",
+   "m": [
+    "Ring-bearer",
+    "Ringbearer"
+   ],
+   "x": "Frodo, who carries the One Ring."
+  },
+  {
+   "id": "riddlegame",
+   "t": "The Riddle-game",
+   "m": [
+    "Riddle-game",
+    "riddle-game"
+   ],
+   "x": "The riddle game Bilbo played with Gollum in the dark under the Misty Mountains, in The Hobbit."
+  },
+  {
+   "id": "dragonhoard",
+   "t": "The Dragon-hoard",
+   "m": [
+    "Dragon-hoard"
+   ],
+   "x": "The hoard of Smaug the dragon, from which Bilbo brought back his riches."
+  },
+  {
+   "id": "hornbuckland",
+   "t": "The Horn-call of Buckland",
+   "m": [
+    "Horn-call of Buckland",
+    "Horn of Buckland"
+   ],
+   "x": "The horn of the Brandybucks, blown to raise the Shire in time of need."
+  },
+  {
+   "id": "westron",
+   "t": "Westron",
+   "m": [
+    "Westron",
+    "Common Speech",
+    "Common Tongue"
+   ],
+   "x": "The common language of Middle-earth, which the hobbits speak as their own tongue. The Elves call it the Westron."
+  },
+  {
+   "id": "elvish",
+   "t": "Elvish",
+   "m": [
+    "Elvish",
+    "Elvish tongue",
+    "elven-tongue",
+    "Elven-tongue",
+    "Elven tongues",
+    "elven-tongues"
+   ],
+   "x": "The languages of the Elves, chiefly Sindarin and Quenya."
+  },
+  {
+   "id": "runes",
+   "t": "Runes",
+   "m": [
+    "rune",
+    "runes",
+    "elf-rune",
+    "Elf-rune",
+    "Dwarf-runes",
+    "dwarf-runes"
+   ],
+   "ci": 1,
+   "x": "The letters of the Dwarves, adapted by the Elves of Eregion for writing. Bilbo and Gandalf use them as a mark."
+  },
+  {
+   "id": "sun",
+   "t": "The Sun",
+   "m": [
+    "the Sun",
+    "Sun",
+    "Anor"
+   ],
+   "x": "The Elves and Hobbits always speak of the Sun as 'she'."
+  },
+  {
+   "id": "moon",
+   "t": "The Moon",
+   "m": [
+    "the Moon",
+    "Moon"
+   ],
+   "x": "The Elves and Hobbits always speak of the Moon as 'he', as in the song of the Man in the Moon."
+  },
+  {
+   "id": "wise",
+   "t": "The Wise",
+   "m": [
+    "the Wise"
+   ],
+   "x": "A name for the wise of Middle-earth, the wizards and the great among Elves and Men, who know the history of the Rings."
+  },
+  {
+   "id": "shire",
+   "t": "The Shire",
+   "m": [
+    "Shire"
+   ],
+   "x": "The hobbits’ homeland, a small, well-tilled country in Eriador, ruled by its Thain and divided into four Farthings. It is bounded on the east by the Brandywine and on the west by the Tower Hills."
+  },
+  {
+   "id": "bagend",
+   "t": "Bag End",
+   "m": [
+    "Bag End"
+   ],
+   "x": "The hobbit-hole of the Bagginses under the Hill in Hobbiton, the most comfortable and the most famous dwelling in the Shire."
+  },
+  {
+   "id": "hobbiton",
+   "t": "Hobbiton",
+   "m": [
+    "Hobbiton"
+   ],
+   "x": "The village on the Water in the Westfarthing, where Bag End stands."
+  },
+  {
+   "id": "hill",
+   "t": "The Hill",
+   "m": [
+    "the Hill"
+   ],
+   "x": "The hill above Hobbiton, with Bag End at its top and Bagshot Row just below."
+  },
+  {
+   "id": "bagshot",
+   "t": "Bagshot Row",
+   "m": [
+    "Bagshot Row"
+   ],
+   "x": "The row of hobbit-holes just below Bag End, where the Gamgees live."
+  },
+  {
+   "id": "water",
+   "t": "The Water",
+   "m": [
+    "the Water"
+   ],
+   "x": "The stream that runs through Hobbiton and Bywater to the Brandywine."
+  },
+  {
+   "id": "bywater",
+   "t": "Bywater",
+   "m": [
+    "Bywater"
+   ],
+   "x": "A village on the Water, a mile east of Hobbiton, where The Green Dragon stands."
+  },
+  {
+   "id": "ivybush",
+   "t": "The Ivy Bush",
+   "m": [
+    "Ivy Bush"
+   ],
+   "x": "A small inn on the Bywater road in Hobbiton, where the Gaffer holds forth."
+  },
+  {
+   "id": "greendragon",
+   "t": "The Green Dragon",
+   "m": [
+    "Green Dragon"
+   ],
+   "x": "An inn at Bywater, where the hobbits meet before setting out for Crickhollow."
+  },
+  {
+   "id": "oldmill",
+   "t": "The Old Mill",
+   "m": [
+    "Old Mill"
+   ],
+   "x": "The mill on the Water at Hobbiton, run by the Sandyman family."
+  },
+  {
+   "id": "michel",
+   "t": "Michel Delving",
+   "m": [
+    "Michel Delving"
+   ],
+   "x": "The chief town of the Shire, in the White Downs, where the Mayor and the Mathom-house are."
+  },
+  {
+   "id": "whitedowns",
+   "t": "The White Downs",
+   "m": [
+    "White Downs"
+   ],
+   "x": "The downs in the Westfarthing where Michel Delving stands."
+  },
+  {
+   "id": "fardowns",
+   "t": "The Far Downs",
+   "m": [
+    "Far Downs"
+   ],
+   "x": "The hills on the western edge of the Shire."
+  },
+  {
+   "id": "greenhills",
+   "t": "The Green Hills",
+   "m": [
+    "Green Hills"
+   ],
+   "x": "The hills in the Eastfarthing, where the Tooks have their home at Tuckborough."
+  },
+  {
+   "id": "tuckborough",
+   "t": "Tuckborough",
+   "m": [
+    "Tuckborough"
+   ],
+   "x": "The village in the Green Hills where the Tooks have their home, Great Smials."
+  },
+  {
+   "id": "greatsmials",
+   "t": "Great Smials",
+   "m": [
+    "Great Smials",
+    "Smials"
+   ],
+   "x": "The great smial of the Tooks at Tuckborough, one of the largest collections of hobbit-holes in the Shire."
+  },
+  {
+   "id": "undertowers",
+   "t": "Undertowers",
+   "m": [
+    "Undertowers"
+   ],
+   "x": "The home of the Fairbairns, Wardens of the Westmarch, where the Red Book was long preserved."
+  },
+  {
+   "id": "westmarch",
+   "t": "The Westmarch",
+   "m": [
+    "Westmarch"
+   ],
+   "x": "The western part of the Shire, between the Far Downs and the Tower Hills, whose Wardens are the Fairbairns."
+  },
+  {
+   "id": "towerhills",
+   "t": "The Tower Hills",
+   "m": [
+    "Tower Hills",
+    "Emyn Beraid"
+   ],
+   "x": "The hills on the western edge of the Shire, where the Elendil Stone stands."
+  },
+  {
+   "id": "buckland",
+   "t": "Buckland",
+   "m": [
+    "Buckland"
+   ],
+   "x": "The strip of land between the Brandywine and the Old Forest, ruled by the Master of Buckland, where the Brandybucks live."
+  },
+  {
+   "id": "brandyhall",
+   "t": "Brandy Hall",
+   "m": [
+    "Brandy Hall"
+   ],
+   "x": "The house of the Brandybucks in Buckland, a great smial with many tunnels, where Merry's family lives."
+  },
+  {
+   "id": "crickhollow",
+   "t": "Crickhollow",
+   "m": [
+    "Crickhollow"
+   ],
+   "x": "A house in Buckland that Frodo buys as a cover for his departure from the Shire. The hobbits' journey begins there."
+  },
+  {
+   "id": "marish",
+   "t": "The Marish",
+   "m": [
+    "Marish"
+   ],
+   "x": "The marshy country east of the Brandywine, where Farmer Maggot's farm lies."
+  },
+  {
+   "id": "brandywine",
+   "t": "The Brandywine",
+   "m": [
+    "Brandywine",
+    "Baranduin"
+   ],
+   "x": "The river that bounds the Shire on the east. The hobbits' name for the Baranduin, which means 'golden-brown river'."
+  },
+  {
+   "id": "brandywinebridge",
+   "t": "Brandywine Bridge",
+   "m": [
+    "Brandywine Bridge",
+    "Bridge of Stonebows",
+    "the Great Bridge",
+    "the Bridge"
+   ],
+   "x": "The bridge over the Brandywine on the Great East Road, the only way out of the Shire to the east. It was built in the days of the North Kingdom."
+  },
+  {
+   "id": "highhay",
+   "t": "The High Hay",
+   "m": [
+    "High Hay"
+   ],
+   "x": "The hedge that bounds the Old Forest on the east, planted by the Brandybucks to keep the trees out of Buckland."
+  },
+  {
+   "id": "oldforest",
+   "t": "The Old Forest",
+   "m": [
+    "Old Forest",
+    "the Forest",
+    "Forest"
+   ],
+   "x": "An ancient, brooding forest east of the Brandywine, older than the hobbits’ memory, where the trees are said to be half awake and to resent intruders."
+  },
+  {
+   "id": "withywindle",
+   "t": "The Withywindle",
+   "m": [
+    "Withywindle"
+   ],
+   "x": "The dark, slow river of the Old Forest, in whose valley Tom Bombadil lives."
+  },
+  {
+   "id": "barrowdowns",
+   "t": "The Barrow-downs",
+   "m": [
+    "Barrow-downs",
+    "Barrowdowns",
+    "the Downs"
+   ],
+   "x": "The downs east of the Old Forest, crowned with the burial mounds of the kings of the Elder Days, now haunted by wights."
+  },
+  {
+   "id": "greatbarrow",
+   "t": "The Great Barrow",
+   "m": [
+    "Great Barrow",
+    "the Barrow"
+   ],
+   "x": "The largest of the burial mounds on the Barrow-downs, where the hobbits are trapped by the wight."
+  },
+  {
+   "id": "standingstone",
+   "t": "Standing stones",
+   "m": [
+    "Standing Stone"
+   ],
+   "x": "The stones that stand on the Barrow-downs, the remains of the burial mounds of the kings of the Elder Days. The hobbits are captured beside one of them.",
+   "ci": 1
+  },
+  {
+   "id": "bree",
+   "t": "Bree",
+   "m": [
+    "Bree"
+   ],
+   "x": "A village of Men and Hobbits at the crossing of the Great East Road and the Greenway, east of the Shire. The Prancing Pony is its inn."
+  },
+  {
+   "id": "breehill",
+   "t": "Bree-hill",
+   "m": [
+    "Bree-hill"
+   ],
+   "x": "The hill above the village of Bree."
+  },
+  {
+   "id": "prancingpony",
+   "t": "The Prancing Pony",
+   "m": [
+    "Prancing Pony"
+   ],
+   "x": "The inn at Bree kept by Barliman Butterbur, where the hobbits meet Strider."
+  },
+  {
+   "id": "chetwood",
+   "t": "The Chetwood",
+   "m": [
+    "Chetwood"
+   ],
+   "x": "The wood east of Bree, through which the hobbits stray."
+  },
+  {
+   "id": "greenway",
+   "t": "The Greenway",
+   "m": [
+    "Greenway",
+    "Green Road"
+   ],
+   "x": "The old north-south road through Bree, once the main road of the North Kingdom, now much overgrown."
+  },
+  {
+   "id": "greateastroad",
+   "t": "The Great East Road",
+   "m": [
+    "Great East Road",
+    "the Road",
+    "The Road"
+   ],
+   "x": "Usually the Great East Road, which runs from the Shire through Bree to Rivendell and the Mountains. In Bilbo's song it is simply the road that goes ever on."
+  },
+  {
+   "id": "oldroad",
+   "t": "The Old Road",
+   "m": [
+    "Old Road"
+   ],
+   "x": "The old name of the Great East Road, which runs past the foot of Weathertop."
+  },
+  {
+   "id": "weathertop",
+   "t": "Weathertop",
+   "m": [
+    "Weathertop",
+    "Amon Sûl",
+    "Amon Sul"
+   ],
+   "x": "The hill at the southern end of the Weather Hills, where the watchtower of the North Kingdom stood. The Ringwraiths attack the hobbits there, and Frodo is wounded."
+  },
+  {
+   "id": "ettenmoors",
+   "t": "The Ettenmoors",
+   "m": [
+    "Ettenmoors",
+    "Etten"
+   ],
+   "x": "The wild moorland north of the Weather Hills."
+  },
+  {
+   "id": "midgewater",
+   "t": "The Midgewater Marshes",
+   "m": [
+    "Midgewater"
+   ],
+   "x": "The marshes between Bree and the Weather Hills, where the hobbits lose their way."
+  },
+  {
+   "id": "rivendell",
+   "t": "Rivendell",
+   "m": [
+    "Rivendell",
+    "Imladris"
+   ],
+   "x": "The Last Homely House East of the Sea, the hidden valley of Elrond in the foothills of the Misty Mountains, where the Council is held and the Fellowship is formed."
+  },
+  {
+   "id": "lasthomely",
+   "t": "The Last Homely House",
+   "m": [
+    "Last Homely House"
+   ],
+   "x": "Rivendell, Elrond's house in the valley of the Bruinen."
+  },
+  {
+   "id": "bruinen",
+   "t": "The Bruinen",
+   "m": [
+    "Bruinen",
+    "Loudwater"
+   ],
+   "x": "The river that flows from Rivendell to the Mitheithel. Its name means 'loud water'."
+  },
+  {
+   "id": "ford",
+   "t": "The Ford of Bruinen",
+   "m": [
+    "Ford of Bruinen",
+    "the Ford",
+    "Ford"
+   ],
+   "x": "The ford on the Bruinen where the Black Riders are swept away by the river."
+  },
+  {
+   "id": "mitheithel",
+   "t": "The Mitheithel",
+   "m": [
+    "Mitheithel",
+    "Hoarwell",
+    "River Hoarwell",
+    "the Last Bridge"
+   ],
+   "x": "The river that joins the Bruinen to form the Greyflood. The Elves call it the Mitheithel, 'the grey-well'."
+  },
+  {
+   "id": "greyflood",
+   "t": "The Greyflood",
+   "m": [
+    "Greyflood",
+    "Gwathló",
+    "Gwathlo"
+   ],
+   "x": "The river that flows from the Bruinen and the Mitheithel to the sea, once the boundary of the North Kingdom."
+  },
+  {
+   "id": "tharbad",
+   "t": "Tharbad",
+   "m": [
+    "Tharbad"
+   ],
+   "x": "The ruined town on the Greyflood where the old road crosses."
+  },
+  {
+   "id": "dunland",
+   "t": "Dunland",
+   "m": [
+    "Dunland"
+   ],
+   "x": "The land of the Dunlendings, south of the Shire and west of the Misty Mountains."
+  },
+  {
+   "id": "eriador",
+   "t": "Eriador",
+   "m": [
+    "Eriador"
+   ],
+   "x": "The wide land between the Misty Mountains and the Blue Mountains, in which the Shire, Bree and Rivendell lie."
+  },
+  {
+   "id": "wilderland",
+   "t": "Wilderland",
+   "m": [
+    "Wilderland"
+   ],
+   "x": "The wild country east of the Misty Mountains."
+  },
+  {
+   "id": "mistymountains",
+   "t": "The Misty Mountains",
+   "m": [
+    "Misty Mountains",
+    "Hithaeglir"
+   ],
+   "x": "The great mountain range that divides Eriador from Rhovanion, the Hithaeglir of the Elves. Moria and Rivendell lie in its western foothills."
+  },
+  {
+   "id": "moria",
+   "t": "Moria",
+   "m": [
+    "Moria",
+    "Khazad-dûm",
+    "Khazad-Dûm",
+    "Khazad-dum",
+    "Mines of Moria",
+    "the Mines",
+    "Mines"
+   ],
+   "x": "The Mines of the Dwarves, the greatest of their halls, which they abandoned after they woke the Balrog. The Dwarves call it Khazad-dûm."
+  },
+  {
+   "id": "westgate",
+   "t": "The West-gate of Moria",
+   "m": [
+    "West-gate",
+    "Doors of Moria",
+    "the Doors"
+   ],
+   "x": "The gate of Moria on the west side, made by the dwarf Narvi and the Elf Celebrimbor. It opens only to the password 'mellon'."
+  },
+  {
+   "id": "greathall",
+   "t": "The Great Hall of Moria",
+   "m": [
+    "Great Hall",
+    "great hall"
+   ],
+   "x": "The great pillared hall of the Dwarves in Moria, where the Company camps."
+  },
+  {
+   "id": "mazarbul",
+   "t": "The Chamber of Mazarbul",
+   "m": [
+    "Mazarbul",
+    "Chamber of Mazarbul",
+    "Book of Mazarbul"
+   ],
+   "x": "The chamber in Moria where Balin's tomb stands and where the Dwarves made their last stand. The Book of Mazarbul records it."
+  },
+  {
+   "id": "hollin",
+   "t": "Hollin",
+   "m": [
+    "Hollin",
+    "Eregion"
+   ],
+   "x": "The land west of Moria where the Elves of Eregion made the Rings of Power. Its people are gone and the land is empty."
+  },
+  {
+   "id": "dimrill",
+   "t": "Dimrill Dale",
+   "m": [
+    "Dimrill Dale",
+    "Nanduhirion",
+    "Dimrill Stair",
+    "Dimrill Gate"
+   ],
+   "x": "The valley on the east side of the Misty Mountains, where the West-gate of Moria opens and where Durin’s Tower stands."
+  },
+  {
+   "id": "mirrormere",
+   "t": "The Mirrormere",
+   "m": [
+    "Mirrormere",
+    "Kheled-zâram",
+    "Kheled-zaram",
+    "Mirror mere"
+   ],
+   "x": "The lake in Dimrill Dale in which Durin looked and saw a crown of stars. It is the Dwarves’ most sacred place."
+  },
+  {
+   "id": "highpass",
+   "t": "The High Pass",
+   "m": [
+    "High Pass",
+    "Pass of Imladris"
+   ],
+   "x": "The pass over the Misty Mountains above Rivendell, by which Bilbo once crossed."
+  },
+  {
+   "id": "lothlorien",
+   "t": "Lothlórien",
+   "m": [
+    "Lothlórien",
+    "Lothlorien",
+    "Lórien",
+    "Lorien",
+    "Golden Wood"
+   ],
+   "x": "The Golden Wood of the Galadhrim, the Elves’ realm between the Celebrant and the Anduin, where the Lady Galadriel dwells. Its trees are mallorns, and the Elves say that time does not pass there as it does outside."
+  },
+  {
+   "id": "caras",
+   "t": "Caras Galadhon",
+   "m": [
+    "Caras Galadhon"
+   ],
+   "x": "The city of the Galadhrim, built on great mallorn trees in the heart of Lórien."
+  },
+  {
+   "id": "celebrant",
+   "t": "The Celebrant",
+   "m": [
+    "Celebrant",
+    "Silverlode"
+   ],
+   "x": "The river that runs through Lórien and joins the Anduin. The Elves call it the Celebrant, 'silver course'."
+  },
+  {
+   "id": "anduin",
+   "t": "The Anduin",
+   "m": [
+    "Anduin",
+    "Great River"
+   ],
+   "x": "The longest river of Middle-earth, running from the Grey Mountains to the sea at Gondor. The Elves call it the Anduin, 'the long river'."
+  },
+  {
+   "id": "argonath",
+   "t": "The Argonath",
+   "m": [
+    "Argonath",
+    "Pillars of the Kings"
+   ],
+   "x": "Two great statues of Isildur and Anárion on either side of the Anduin, marking the ancient northern boundary of Gondor."
+  },
+  {
+   "id": "rauros",
+   "t": "Rauros",
+   "m": [
+    "Rauros",
+    "Falls of Rauros"
+   ],
+   "x": "The great falls of the Anduin below the Argonath, where the river plunges over the rocks."
+  },
+  {
+   "id": "amonhen",
+   "t": "Amon Hen",
+   "m": [
+    "Amon Hen",
+    "Hill of Sight",
+    "Seat of Seeing",
+    "Hen"
+   ],
+   "x": "The Hill of Sight at the southern end of the Emyn Muil, where the Seat of Seeing stands and where the Fellowship is broken."
+  },
+  {
+   "id": "parthgalen",
+   "t": "Parth Galen",
+   "m": [
+    "Parth Galen"
+   ],
+   "x": "The green lawn beside the Anduin at the foot of Amon Hen, where the Company rests before the breaking of the Fellowship."
+  },
+  {
+   "id": "emynmuil",
+   "t": "The Emyn Muil",
+   "m": [
+    "Emyn Muil"
+   ],
+   "x": "A range of sharp, wooded hills between the Anduin and the Dead Marshes."
+  },
+  {
+   "id": "deadmarshes",
+   "t": "The Dead Marshes",
+   "m": [
+    "Dead Marshes"
+   ],
+   "x": "The marshes east of the Emyn Muil, where the dead of the Last Alliance lie under the water and lights burn over the pools."
+  },
+  {
+   "id": "brownlands",
+   "t": "The Brown Lands",
+   "m": [
+    "Brown Lands"
+   ],
+   "x": "The wide, barren country south of the Emyn Muil and east of the Anduin."
+  },
+  {
+   "id": "blackgate",
+   "t": "The Black Gate",
+   "m": [
+    "Black Gate",
+    "Morannon",
+    "Cirith Gorgor"
+   ],
+   "x": "The gate of Mordor in the north, where the Black Riders' road passes and the watchtowers stand."
+  },
+  {
+   "id": "mordor",
+   "t": "Mordor",
+   "m": [
+    "Mordor"
+   ],
+   "x": "The Dark Lord's land in the east, ringed by mountains, with the fires of Orodruin at its heart and the Dark Tower of Barad-dûr beside them."
+  },
+  {
+   "id": "baraddur",
+   "t": "Barad-dûr",
+   "m": [
+    "Barad-dûr",
+    "Barad-dur",
+    "Dark Tower"
+   ],
+   "x": "The Dark Tower of Sauron in Mordor, raised in the Second Age and rebuilt after the Last Alliance."
+  },
+  {
+   "id": "orodruin",
+   "t": "Orodruin",
+   "m": [
+    "Orodruin",
+    "Mount Doom",
+    "Mountain of Fire"
+   ],
+   "x": "The volcano in Mordor where the One Ring was forged and where alone it can be destroyed."
+  },
+  {
+   "id": "mountainsshadow",
+   "t": "The Mountains of Shadow",
+   "m": [
+    "Mountains of Shadow",
+    "Ephel Dúath",
+    "Ephel Duath"
+   ],
+   "x": "The range that fences Mordor on the west and south."
+  },
+  {
+   "id": "udun",
+   "t": "Udûn",
+   "m": [
+    "Udûn",
+    "Udun"
+   ],
+   "x": "The northern valley of Mordor, behind the Black Gate."
+  },
+  {
+   "id": "minastirith",
+   "t": "Minas Tirith",
+   "m": [
+    "Minas Tirith",
+    "Minas Anor",
+    "Tower of the Setting Sun",
+    "Tower of Guard"
+   ],
+   "x": "The capital of Gondor, the Tower of Guard, built on the shoulder of Mount Mindolluin."
+  },
+  {
+   "id": "gondor",
+   "t": "Gondor",
+   "m": [
+    "Gondor"
+   ],
+   "x": "The southern kingdom of the Dúnedain, founded by Anárion and ruled from Minas Tirith by the Stewards after the line of kings failed."
+  },
+  {
+   "id": "arnor",
+   "t": "Arnor",
+   "m": [
+    "Arnor",
+    "North Kingdom",
+    "Kingdom"
+   ],
+   "x": "The northern kingdom of the Dúnedain, founded by Elendil, which fell to the Witch-king of Angmar. Its remnant are the Rangers of the North."
+  },
+  {
+   "id": "stewards",
+   "t": "The Stewards",
+   "m": [
+    "Steward",
+    "Stewards"
+   ],
+   "x": "The rulers of Gondor after the kings were lost. Denethor is the Steward at the time of this book."
+  },
+  {
+   "id": "whitetower",
+   "t": "The White Tower",
+   "m": [
+    "White Tower"
+   ],
+   "x": "The tower of the Stewards in Minas Tirith, at the top of which the banner of the Stewards flies."
+  },
+  {
+   "id": "whitetree",
+   "t": "The White Tree",
+   "m": [
+    "White Tree"
+   ],
+   "x": "The symbol of the kings of Gondor, descended from the tree of the High Elves. It stands in the Court of the Fountain in Minas Tirith."
+  },
+  {
+   "id": "mirkwood",
+   "t": "Mirkwood",
+   "m": [
+    "Mirkwood",
+    "Greenwood"
+   ],
+   "x": "The great dark forest east of the Misty Mountains, once called Greenwood the Great. The Woodland Realm of the Elves lies in its north."
+  },
+  {
+   "id": "lonelymountain",
+   "t": "The Lonely Mountain",
+   "m": [
+    "Lonely Mountain",
+    "Erebor"
+   ],
+   "x": "The mountain in the east where the Dwarves of Durin’s folk had their kingdom, recovered by Bilbo and his companions in The Hobbit."
+  },
+  {
+   "id": "esgaroth",
+   "t": "Esgaroth",
+   "m": [
+    "Esgaroth",
+    "Long Lake",
+    "lake-town"
+   ],
+   "x": "The lake-town on the Long Lake, where Bilbo was brought in a barrel and where Bard became king."
+  },
+  {
+   "id": "gladden",
+   "t": "The Gladden Fields",
+   "m": [
+    "Gladden Fields",
+    "Gladden"
+   ],
+   "x": "The marshy banks of the Gladden river, where Isildur was killed and the Ring lay lost for over two thousand years."
+  },
+  {
+   "id": "greyhavens",
+   "t": "The Grey Havens",
+   "m": [
+    "Grey Havens",
+    "Mithlond",
+    "the Havens"
+   ],
+   "x": "The Elves' harbour on the Gulf of Lune, from which ships sail to the West."
+  },
+  {
+   "id": "mountainslune",
+   "t": "The Mountains of Lune",
+   "m": [
+    "Mountains of Lune"
+   ],
+   "x": "The range around the Gulf of Lune, west of the Shire."
+  },
+  {
+   "id": "bluemountains",
+   "t": "The Blue Mountains",
+   "m": [
+    "Blue Mountains",
+    "Ered Luin"
+   ],
+   "x": "The range on the western edge of Eriador."
+  },
+  {
+   "id": "sea",
+   "t": "The Sea",
+   "m": [
+    "the Sea",
+    "Sea",
+    "Sundering Seas"
+   ],
+   "x": "The Great Sea to the west, beyond which lie the Undying Lands. The Elves' ships sail there from the Grey Havens."
+  },
+  {
+   "id": "west",
+   "t": "The West",
+   "m": [
+    "the West"
+   ],
+   "x": "The lands of the West, beyond the Great Sea, where the Valar dwell; also used for the western parts of Middle-earth."
+  },
+  {
+   "id": "undyinglands",
+   "t": "The Undying Lands",
+   "m": [
+    "Undying Lands",
+    "Valinor",
+    "Aman"
+   ],
+   "x": "The lands beyond the Great Sea, where the Valar dwell and to which the Elves may pass."
+  },
+  {
+   "id": "isengard",
+   "t": "Isengard",
+   "m": [
+    "Isengard",
+    "Orthanc"
+   ],
+   "x": "The fortress of the wizard Saruman at the southern end of the Misty Mountains, the ring of stone called Orthanc."
+  },
+  {
+   "id": "fangorn",
+   "t": "Fangorn",
+   "m": [
+    "Fangorn"
+   ],
+   "x": "The forest on the eastern side of the Misty Mountains, the home of the Ents, where Treebeard dwells."
+  },
+  {
+   "id": "gapofrohan",
+   "t": "The Gap of Rohan",
+   "m": [
+    "Gap of Rohan"
+   ],
+   "x": "The gap between the Misty Mountains and the White Mountains, the only easy way from Eriador into Rohan."
+  },
+  {
+   "id": "whitemountains",
+   "t": "The White Mountains",
+   "m": [
+    "White Mountains",
+    "Ered Nimrais"
+   ],
+   "x": "The range that bounds Rohan and Gondor on the north."
+  },
+  {
+   "id": "ithilien",
+   "t": "Ithilien",
+   "m": [
+    "Ithilien"
+   ],
+   "x": "The fair land between the Anduin and the Mountains of Shadow, the garden of Gondor."
+  },
+  {
+   "id": "osgiliath",
+   "t": "Osgiliath",
+   "m": [
+    "Osgiliath"
+   ],
+   "x": "The old capital of Gondor on the Anduin, ruined in the wars."
+  },
+  {
+   "id": "morgul",
+   "t": "Morgul",
+   "m": [
+    "Morgul",
+    "Minas Morgul",
+    "Minas Ithil",
+    "Tower of the Rising Moon",
+    "Tower of Sorcery"
+   ],
+   "x": "The Tower of Sorcery in the vale of Morgul, the city of the Ringwraiths in western Mordor."
+  },
+  {
+   "id": "beleriand",
+   "t": "Beleriand",
+   "m": [
+    "Beleriand"
+   ],
+   "x": "The land of the Elves in the Elder Days, west of the Blue Mountains, which was drowned by the sea at the end of the First Age."
+  },
+  {
+   "id": "doriath",
+   "t": "Doriath",
+   "m": [
+    "Doriath"
+   ],
+   "x": "The realm of King Thingol and Queen Melian in the Elder Days, the hidden kingdom of the Sindar."
+  },
+  {
+   "id": "nargothrond",
+   "t": "Nargothrond",
+   "m": [
+    "Nargothrond"
+   ],
+   "x": "The underground city of the Noldor in the Elder Days, founded by Finrod, which was destroyed by the dragon Glaurung."
+  },
+  {
+   "id": "gondolin",
+   "t": "Gondolin",
+   "m": [
+    "Gondolin"
+   ],
+   "x": "The hidden city of the Noldor in the Elder Days, which fell to Morgoth. The swords Glamdring and Orcrist were made there."
+  },
+  {
+   "id": "angband",
+   "t": "Angband",
+   "m": [
+    "Angband"
+   ],
+   "x": "The great fortress of Morgoth in the north, where Beren and Lúthien cut a Silmaril from the Iron Crown."
+  },
+  {
+   "id": "elderdays",
+   "t": "The Elder Days",
+   "m": [
+    "Elder Days",
+    "First Age"
+   ],
+   "x": "The First Age, the time of the great wars against Morgoth, of which the Elves' songs tell."
+  },
+  {
+   "id": "secondage",
+   "t": "The Second Age",
+   "m": [
+    "Second Age"
+   ],
+   "x": "The age that ended with the Last Alliance and the fall of Sauron. The Rings of Power were made in it."
+  },
+  {
+   "id": "thirdage",
+   "t": "The Third Age",
+   "m": [
+    "Third Age"
+   ],
+   "x": "The age that began with the fall of Sauron and ends with the destruction of the One Ring. This book is set at its end."
+  },
+  {
+   "id": "fourthage",
+   "t": "The Fourth Age",
+   "m": [
+    "Fourth Age",
+    "F.A."
+   ],
+   "x": "The age that begins with the destruction of the One Ring, when the dominion of Men begins."
+  },
+  {
+   "id": "lastalliance",
+   "t": "The Last Alliance",
+   "m": [
+    "Last Alliance"
+   ],
+   "x": "The alliance of Elves and Men that defeated Sauron at the end of the Second Age, in which Elendil and Gil-galad fell."
+  },
+  {
+   "id": "longwinter",
+   "t": "The Long Winter",
+   "m": [
+    "Long Winter",
+    "Fell Winter"
+   ],
+   "x": "The terrible winter of 1311–12 in the Shire, when the Brandywine froze over and white wolves came across the river."
+  },
+  {
+   "id": "daysofdearth",
+   "t": "The Days of Dearth",
+   "m": [
+    "Days of Dearth"
+   ],
+   "x": "The years of famine that followed the Long Winter."
+  },
+  {
+   "id": "darkplague",
+   "t": "The Dark Plague",
+   "m": [
+    "Dark Plague"
+   ],
+   "x": "A plague that came to the Shire in the year 37 of the Shire Reckoning."
+  },
+  {
+   "id": "greenfields",
+   "t": "The Battle of Green Fields",
+   "m": [
+    "Greenfields",
+    "Battle of Greenfields"
+   ],
+   "x": "The battle in the Northfarthing in which Bandobras Took defeated the goblins, in the year 1147 of the Shire Reckoning."
+  },
+  {
+   "id": "fivearmies",
+   "t": "The Battle of the Five Armies",
+   "m": [
+    "Five Armies",
+    "Battle of the Five Armies"
+   ],
+   "x": "The battle before the Lonely Mountain in The Hobbit, in which Thorin Oakenshield fell."
+  },
+  {
+   "id": "gafferword",
+   "t": "Gaffer",
+   "m": [
+    "gaffer"
+   ],
+   "ci": 1,
+   "x": "An old English word for a grandfather or an old man. The hobbits use it as a nickname for Hamfast Gamgee."
+  },
+  {
+   "id": "nuncle",
+   "t": "Nuncle",
+   "m": [
+    "nuncle"
+   ],
+   "ci": 1,
+   "x": "Gollum's word for 'uncle'."
+  },
+  {
+   "id": "pocketses",
+   "t": "Pocketses",
+   "m": [
+    "pocketses"
+   ],
+   "ci": 1,
+   "x": "Gollum's word for pockets."
+  },
+  {
+   "id": "vittle",
+   "t": "Vittles",
+   "m": [
+    "vittle",
+    "vittles"
+   ],
+   "ci": 1,
+   "x": "An old word for food, used by the hobbits and by Gollum."
+  },
+  {
+   "id": "drownded",
+   "t": "Drownded",
+   "m": [
+    "drownded"
+   ],
+   "ci": 1,
+   "x": "A dialect form of 'drowned', used by the Gaffer."
+  },
+  {
+   "id": "dillo",
+   "t": "Dillo",
+   "m": [
+    "dillo"
+   ],
+   "ci": 1,
+   "x": "A hobbit word of unknown meaning, used in a song."
+  },
+  {
+   "id": "neek",
+   "t": "Neek",
+   "m": [
+    "neek",
+    "breek"
+   ],
+   "ci": 1,
+   "x": "Nonsense words from a hobbit song."
+  },
+  {
+   "id": "jool",
+   "t": "Jool",
+   "m": [
+    "jool"
+   ],
+   "ci": 1,
+   "x": "A hobbit word of unknown meaning."
+  },
+  {
+   "id": "clippety",
+   "t": "Clippety",
+   "m": [
+    "clippety"
+   ],
+   "ci": 1,
+   "x": "A nonsense word from a hobbit song."
+  },
+  {
+   "id": "oer",
+   "t": "O'er",
+   "m": [
+    "o’er"
+   ],
+   "ci": 1,
+   "x": "A poetic form of 'over'."
+  },
+  {
+   "id": "daresay",
+   "t": "Daresay",
+   "m": [
+    "daresay"
+   ],
+   "ci": 1,
+   "x": "I suppose; I venture to say."
+  },
+  {
+   "id": "unguessed",
+   "t": "Unguessed",
+   "m": [
+    "unguessed"
+   ],
+   "ci": 1,
+   "x": "Not guessed or imagined."
+  },
+  {
+   "id": "hobbitlore",
+   "t": "Hobbit-lore",
+   "m": [
+    "Hobbit-lore"
+   ],
+   "x": "The traditions and history of the hobbits, as collected in the Prologue."
+  },
+  {
+   "id": "master",
+   "t": "Master",
+   "m": [
+    "Master"
+   ],
+   "x": "A title of respect among the hobbits and in the house of Elrond. Gollum uses it of Frodo."
+  },
+  {
+   "id": "lady",
+   "t": "Lady",
+   "m": [
+    "Lady"
+   ],
+   "x": "A title of respect. In Lothlórien it is Galadriel, the Lady of the Wood; Arwen is called the Lady Arwen."
+  },
+  {
+   "id": "lord",
+   "t": "Lord",
+   "m": [
+    "Lord"
+   ],
+   "x": "A title of respect. The Lord of the Rings is Sauron, the Dark Lord of Mordor."
+  },
+  {
+   "id": "angmar",
+   "t": "Angmar",
+   "m": [
+    "Angmar"
+   ],
+   "x": "The Witch-king's realm in the north of Eriador, founded in the mountains above the Ettenmoors and destroyed by Gondor and the Dúnedain of the North."
+  },
+  {
+   "id": "tolbrandir",
+   "t": "Tol Brandir",
+   "m": [
+    "Tol Brandir",
+    "Tindrock"
+   ],
+   "x": "The tall island in the Anduin just above the falls of Rauros, between Amon Lhaw and Amon Hen. In the Common Speech it is the Tindrock. It is said that no man or beast has ever set foot on it."
+  },
+  {
+   "id": "amonlhaw",
+   "t": "Amon Lhaw",
+   "m": [
+    "Amon Lhaw",
+    "Lhaw"
+   ],
+   "x": "The Hill of Hearing, on the east bank of the Anduin opposite Amon Hen. A high seat stood on it in the days of the great kings, and watch was kept there."
+  },
+  {
+   "id": "nenhithoel",
+   "t": "Nen Hithoel",
+   "m": [
+    "Nen Hithoel"
+   ],
+   "x": "The long lake of the Anduin between the Argonath and the falls of Rauros, fenced in by the steep grey hills of the Emyn Muil."
+  },
+  {
+   "id": "sarngebir",
+   "t": "Sarn Gebir",
+   "m": [
+    "Sarn Gebir",
+    "the Rapids"
+   ],
+   "x": "The rapids of the Anduin north of the Argonath, where the river cuts through the hills of the Emyn Muil. No boat can live in them."
+  },
+  {
+   "id": "nindalf",
+   "t": "Nindalf",
+   "m": [
+    "Nindalf"
+   ],
+   "x": "The Wetwang, the wide region of sluggish fen below the falls of Rauros, where the Anduin becomes tortuous and the Entwash flows in by many mouths."
+  },
+  {
+   "id": "entwash",
+   "t": "The Entwash",
+   "m": [
+    "Entwash"
+   ],
+   "x": "The river that rises in Fangorn and flows through Rohan to join the Anduin below the falls of Rauros."
+  },
+  {
+   "id": "dolguldur",
+   "t": "Dol Guldur",
+   "m": [
+    "Dol Guldur"
+   ],
+   "x": "The hill in southern Mirkwood where the Necromancer had his stronghold. Gandalf entered it and found that the Necromancer was Sauron; the White Council drove him out."
+  },
+  {
+   "id": "fornost",
+   "t": "Fornost",
+   "m": [
+    "Fornost",
+    "North Downs"
+   ],
+   "x": "The chief city of the North Kingdom, on the high North Downs north of Bree. It was the seat of the kings of Arnor and is now desolate, called Deadmen's Dike."
+  },
+  {
+   "id": "dale",
+   "t": "Dale",
+   "m": [
+    "Dale"
+   ],
+   "x": "The city of Men at the foot of the Lonely Mountain, by the head of the Long Lake. It was destroyed by the dragon Smaug and rebuilt after his death."
+  },
+  {
+   "id": "bucklebury",
+   "t": "Bucklebury",
+   "m": [
+    "Bucklebury",
+    "Bucklebury Ferry",
+    "the Ferry"
+   ],
+   "x": "The chief village of Buckland, on the east bank of the Brandywine. The Bucklebury Ferry crosses the river from Buckland to the Marish."
+  },
+  {
+   "id": "stock",
+   "t": "Stock",
+   "m": [
+    "Stock",
+    "Golden Perch"
+   ],
+   "x": "A village of the Eastfarthing, on the road to the Bucklebury Ferry. Its inn, the Golden Perch, has the best beer in the Eastfarthing."
+  },
+  {
+   "id": "woodhall",
+   "t": "Woodhall",
+   "m": [
+    "Woodhall"
+   ],
+   "x": "A village of the Eastfarthing, in the woods between the Yale and the Marish."
+  },
+  {
+   "id": "archet",
+   "t": "Archet",
+   "m": [
+    "Archet"
+   ],
+   "x": "A village of the Bree-land, on the edge of the Chetwood east of Bree."
+  },
+  {
+   "id": "combe",
+   "t": "Combe",
+   "m": [
+    "Combe"
+   ],
+   "x": "A village of the Bree-land, in a deep valley a little east of Bree."
+  },
+  {
+   "id": "staddle",
+   "t": "Staddle",
+   "m": [
+    "Staddle"
+   ],
+   "x": "A village of the Bree-land on the south side of Bree-hill, where most of the Bree-hobbits live."
+  },
+  {
+   "id": "sarnford",
+   "t": "Sarn Ford",
+   "m": [
+    "Sarn Ford"
+   ],
+   "x": "The ford where the Greenway crosses the Brandywine, at the south-western corner of the Shire."
+  },
+  {
+   "id": "woodyend",
+   "t": "Woody End",
+   "m": [
+    "Woody End"
+   ],
+   "x": "A wild corner of the Eastfarthing, between the Green Hills and the Brandywine."
+  },
+  {
+   "id": "haysend",
+   "t": "Haysend",
+   "m": [
+    "Haysend"
+   ],
+   "x": "The place where the Withywindle flows out of the Old Forest into the Brandywine. The High Hay ends here."
+  },
+  {
+   "id": "cerinamroth",
+   "t": "Cerin Amroth",
+   "m": [
+    "Cerin Amroth"
+   ],
+   "x": "The hill in the heart of Lórien where the mound of Amroth stands. The Company rests there and feels the power of the Lady of the Galadhrim."
+  },
+  {
+   "id": "naith",
+   "t": "The Naith",
+   "m": [
+    "Naith"
+   ],
+   "x": "The Gore, the land that lies like a spearhead between the Celebrant and the Anduin in Lórien. Few strangers are permitted to set foot there."
+  },
+  {
+   "id": "nimrodel",
+   "t": "Nimrodel",
+   "m": [
+    "Nimrodel"
+   ],
+   "x": "The stream that runs through Lórien to the Celebrant, named for the Elf-maiden Nimrodel, whose song the Elves still sing. Its bridge is broken down."
+  },
+  {
+   "id": "sirannon",
+   "t": "Sirannon",
+   "m": [
+    "Sirannon"
+   ],
+   "x": "The Gate-stream, which ran out from the cliffs near the West-gate of Moria. Its water has been dammed into a dark pool before the gate."
+  },
+  {
+   "id": "belfalas",
+   "t": "Belfalas",
+   "m": [
+    "Belfalas"
+   ],
+   "x": "The great bay of the south into which the Anduin flows, and the coast of Gondor around it."
+  },
+  {
+   "id": "forestriver",
+   "t": "Forest River",
+   "m": [
+    "Forest River"
+   ],
+   "x": "The swift river that runs through northern Mirkwood, the river of the Woodland Realm of the Elves."
+  },
+  {
+   "id": "nomanlands",
+   "t": "Noman-lands",
+   "m": [
+    "Noman-lands"
+   ],
+   "x": "The bleak, empty country between the Dead Marshes and Cirith Gorgor, across which the armies of the Last Alliance marched."
+  },
+  {
+   "id": "eldamar",
+   "t": "Eldamar",
+   "m": [
+    "Eldamar",
+    "Valimar",
+    "Ilmarin",
+    "Mount Everwhite"
+   ],
+   "x": "Eldamar is the land of the Elves in the Undying Lands, where the city of Tirion stands. Valimar is the city of the Valar, and Ilmarin, on Mount Everwhite, is the house of Varda."
+  },
+  {
+   "id": "reunitedkingdom",
+   "t": "Reunited Kingdom",
+   "m": [
+    "Reunited Kingdom"
+   ],
+   "x": "The North and South Kingdoms joined again under one king, Aragorn Elessar, after the War of the Ring. The Shire was included in it."
+  },
+  {
+   "id": "amroth",
+   "t": "Amroth",
+   "m": [
+    "Amroth"
+   ],
+   "x": "The Elven king who ruled Lórien before Celeborn. He was lost at sea, and the Elves sing of him in the song of Nimrodel."
+  },
+  {
+   "id": "gwaihir",
+   "t": "Gwaihir",
+   "m": [
+    "Gwaihir",
+    "Eagles of the Mountains",
+    "Great Eagles",
+    "Eagles of the Misty Mountains",
+    "Eagles"
+   ],
+   "x": "Gwaihir the Windlord, the Lord of the Eagles, who carried Gandalf away from the tower of Orthanc."
+  },
+  {
+   "id": "thror",
+   "t": "Thrór",
+   "m": [
+    "Thrór"
+   ],
+   "x": "The dwarf king, grandfather of Thorin Oakenshield, who was killed in Moria. The last of the Seven rings was his."
+  },
+  {
+   "id": "thrain",
+   "t": "Thráin",
+   "m": [
+    "Thráin"
+   ],
+   "x": "The dwarf king, father of Thorin Oakenshield. The One Ring was taken from him by torment in the dungeons of Dol Guldur."
+  },
+  {
+   "id": "cirdan",
+   "t": "Círdan",
+   "m": [
+    "Círdan"
+   ],
+   "x": "Círdan the Shipwright, the master of the Grey Havens and one of the oldest of the Elves."
+  },
+  {
+   "id": "galdor",
+   "t": "Galdor",
+   "m": [
+    "Galdor"
+   ],
+   "x": "An Elf of the Grey Havens, sent by Círdan to the Council of Elrond."
+  },
+  {
+   "id": "erestor",
+   "t": "Erestor",
+   "m": [
+    "Erestor"
+   ],
+   "x": "The chief of the counsellors of Elrond's household at Rivendell."
+  },
+  {
+   "id": "lindir",
+   "t": "Lindir",
+   "m": [
+    "Lindir"
+   ],
+   "x": "An Elf of Rivendell, who hears Bilbo sing his song of Eärendil."
+  },
+  {
+   "id": "elladan",
+   "t": "Elladan and Elrohir",
+   "m": [
+    "Elladan",
+    "Elrohir"
+   ],
+   "x": "The sons of Elrond, twin brothers of Arwen, who ride far afield with the Rangers of the North."
+  },
+  {
+   "id": "rumil",
+   "t": "Rúmil and Orophin",
+   "m": [
+    "Rúmil",
+    "Orophin"
+   ],
+   "x": "Brothers of Haldir, Elves of Lórien who guard the borders of the Golden Wood."
+  },
+  {
+   "id": "drogo",
+   "t": "Drogo Baggins",
+   "m": [
+    "Drogo"
+   ],
+   "x": "Frodo's father, a Baggins who married Primula Brandybuck. He and his wife were drowned in a boating accident on the Brandywine."
+  },
+  {
+   "id": "tedsandyman",
+   "t": "Ted Sandyman",
+   "m": [
+    "Ted Sandyman",
+    "Sandyman",
+    "Ted"
+   ],
+   "x": "The son of the Hobbiton miller, who joins in the talk about Mr. Bilbo at the Green Dragon."
+  },
+  {
+   "id": "bob",
+   "t": "Bob",
+   "m": [
+    "Bob"
+   ],
+   "x": "A hobbit who works at the Prancing Pony in Bree and looks after the stables."
+  },
+  {
+   "id": "nob",
+   "t": "Nob",
+   "m": [
+    "Nob"
+   ],
+   "x": "A hobbit who works at the Prancing Pony in Bree."
+  },
+  {
+   "id": "underhill",
+   "t": "Mr. Underhill",
+   "m": [
+    "Underhill"
+   ],
+   "x": "The travelling name that Gandalf gives Frodo, so that the name of Baggins is not spoken outside the Shire."
+  },
+  {
+   "id": "folco",
+   "t": "Folco Boffin",
+   "m": [
+    "Folco"
+   ],
+   "x": "A hobbit of the Boffin family, a friend of Bilbo and Frodo, who helps with the packing of Bag End."
+  },
+  {
+   "id": "gorbadoc",
+   "t": "Gorbadoc Brandybuck",
+   "m": [
+    "Gorbadoc"
+   ],
+   "x": "The old Master of Buckland, father-in-law of Drogo Baggins and grandfather of Merry. He kept a generous table at Brandy Hall."
+  },
+  {
+   "id": "rory",
+   "t": "Rory Brandybuck",
+   "m": [
+    "Rory"
+   ],
+   "x": "An old Brandybuck who doubted that Bilbo's disappearance was a prank."
+  },
+  {
+   "id": "twofoot",
+   "t": "Daddy Twofoot",
+   "m": [
+    "Daddy Twofoot"
+   ],
+   "x": "The Gaffer's next-door neighbour in Hobbiton."
+  },
+  {
+   "id": "gorhendad",
+   "t": "Gorhendad Oldbuck",
+   "m": [
+    "Gorhendad Oldbuck",
+    "Gorhendad"
+   ],
+   "x": "The head of the Oldbuck family, who crossed the Brandywine and settled in Buckland. His descendants took the name Brandybuck."
+  },
+  {
+   "id": "hal",
+   "t": "Hal",
+   "m": [
+    "Hal"
+   ],
+   "x": "A cousin of the Gaffer's who works for Mr. Boffin at Overhill and goes hunting in the Northfarthing."
+  },
+  {
+   "id": "barley",
+   "t": "Barley",
+   "m": [
+    "Barley"
+   ],
+   "x": "A hobbit of Bree, one of the company at the Prancing Pony."
+  },
+  {
+   "id": "breefolk",
+   "t": "Bree-land names",
+   "m": [
+    "Mugwort",
+    "Rushlight",
+    "Goatleaf",
+    "Heather-toes",
+    "Appledore",
+    "Thistlewool"
+   ],
+   "x": "The Men and Hobbits of Bree are named after plants and trees, which the Shire-folk find odd: Rushlight, Goatleaf, Heather-toes, Appledore, Thistlewool, Ferny, Butterbur and Mugwort are all Bree-landers."
+  },
+  {
+   "id": "valandil",
+   "t": "Valandil",
+   "m": [
+    "Valandil"
+   ],
+   "x": "The son and heir of Isildur, who was a child when his father was killed. The shards of Narsil were brought to him in Rivendell, and he became the first king of Arnor."
+  },
+  {
+   "id": "barahir",
+   "t": "Barahir",
+   "m": [
+    "Barahir"
+   ],
+   "x": "The Steward of Gondor who wrote down the tale of Aragorn and Arwen. He was a grandson of Faramir."
+  },
+  {
+   "id": "barahir_beren",
+   "t": "Barahir, father of Beren",
+   "m": [
+    "son of Barahir"
+   ],
+   "x": "The father of Beren, a mortal man. His story is told in the song of Beren and Lúthien."
+  },
+  {
+   "id": "argeleb",
+   "t": "Argeleb II",
+   "m": [
+    "Argeleb II"
+   ],
+   "x": "The high king at Fornost who granted the hobbits the land between the Brandywine and the Far Downs. He was the twentieth king of the Northern line of Arnor."
+  },
+  {
+   "id": "outsiders",
+   "t": "Outsiders",
+   "m": [
+    "Outsiders"
+   ],
+   "x": "The Shire-hobbits' name for the people of Bree and for anyone else who lives beyond the borders of the Shire."
+  },
+  {
+   "id": "lithe",
+   "t": "The Lithe",
+   "m": [
+    "Midsummer",
+    "the Lithe"
+   ],
+   "x": "Midsummer, the hobbits' midsummer festival. The Free Fair is held on the White Downs at the Lithe, and the Mayor is elected there every seven years."
+  },
+  {
+   "id": "dora",
+   "t": "Dora Baggins",
+   "m": [
+    "DORA BAGGINS",
+    "Dora Baggins"
+   ],
+   "x": "Drogo's sister, an aunt of Frodo. Bilbo gave her a large waste-paper basket in memory of a long correspondence."
+  },
+  {
+   "id": "hugo",
+   "t": "Hugo Bracegirdle",
+   "m": [
+    "HUGO BRACEGIRDLE",
+    "Hugo Bracegirdle"
+   ],
+   "x": "A hobbit who was a great borrower of books. Bilbo gave him an empty book-case."
+  },
+  {
+   "id": "whitecouncil",
+   "t": "The White Council",
+   "m": [
+    "the White Council",
+    "White Council"
+   ],
+   "x": "The council of the Wise, of which Gandalf and Saruman were members. It drove the Necromancer out of Dol Guldur in the year that Bilbo found the Ring."
+  }
+ ]
+}

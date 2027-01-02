@@ -1,0 +1,137 @@
+{
+  "chapter": 1,
+  "notes": [
+    {
+      "anchor": "eleventy-first birthday",
+      "kind": "culture",
+      "title": "eleventy：托尔金造的数词",
+      "text": "eleventy 是托尔金为霍比特人自造的数词，表示 110：elv 是「十一」，-ty 是英语数词的后缀（sixty、seventy）。英语里没有现成的词能说「一百一十一」，所以作者造了一个——他写霍比特人的语言，用的正是这种「拿英语的零件拼一个霍比特词」的办法。"
+    },
+    {
+      "anchor": "they began to call him well-preserved",
+      "kind": "humor",
+      "title": "「保养得好」是客套话",
+      "text": "well-preserved（保存得好）本来是说腌肉、标本、老家具的词，用在活人身上就成了拐着弯的「你老了」。叙述者紧接着补一句 unchanged would have been nearer the mark（其实「一点没变」才更贴切），当场把客套话拆穿——这是托尔金惯用的冷面反讽。"
+    },
+    {
+      "anchor": "as the hobbits called the irresponsible twenties",
+      "kind": "humor",
+      "title": "tweens：霍比特人的「二十来岁」",
+      "text": "tweens 是霍比特人对「二十几岁」的称呼，字面是「夹在中间」，指既不算孩子也不算大人的那段年纪。英语里 tween 原本指十岁出头的孩子，托尔金把它挪来用在一个不存在的种族身上，造词的思路和 eleventy 一模一样。"
+    },
+    {
+      "anchor": "old Ham Gamgee, commonly known as the Gaffer",
+      "kind": "culture",
+      "title": "Gaffer 是「老头儿」",
+      "text": "哈姆法斯特·甘姆吉的外号 the Gaffer 来自英国乡下的称呼：gaffer 指老头儿（与 gammer「老太婆」相对），也指工头。托尔金用这个外号给山姆的父亲定了位——一个爱在酒馆里摆龙门阵的老园丁。"
+    },
+    {
+      "anchor": "the leading authority by all in the neighbourhood (including himself)",
+      "kind": "humor",
+      "title": "包括他自己",
+      "text": "老甘姆吉在种根茎作物、尤其是土豆上是全区的权威——叙述者补一个括号：including himself（也包括他本人）。大家公认的权威，其中最服气的是他自己。"
+    },
+    {
+      "anchor": "on the wrong side of the Brandywine River",
+      "kind": "culture",
+      "title": "河对岸的人总有点怪",
+      "text": "布克兰在白兰地河对岸，夏尔人因此觉得那儿的人「不太对劲」。英国乡间素有这种偏见：住在河那边的人总是古怪的；加上布克兰又紧挨着老林子，偏见就更有了理由。"
+    },
+    {
+      "anchor": "Boats are quite tricky enough for those that sit still",
+      "kind": "humor",
+      "title": "船这东西，坐着都危险",
+      "text": "德罗戈夫妇是坐船淹死的，夏尔人议论纷纷。老甘姆吉的结论是：船这种东西，坐着不动都够麻烦了，别再去找别的理由。一句农夫式的哲理，把谋杀传言轻轻打发了。"
+    },
+    {
+      "anchor": "Mr. Bilbo has learned him his letters",
+      "kind": "humor",
+      "title": "教字母是件危险事",
+      "text": "老甘姆吉说比尔博 learned him his letters——地道说法该是 taught him，learn 这样用是乡下口吻。紧接着一句 meaning no harm, mark you（没恶意，你听好），话里话外都在说：识字这事，在夏尔是要出事的。"
+    },
+    {
+      "anchor": "Cabbages and potatoes are better for me and you",
+      "kind": "humor",
+      "title": "卷心菜和土豆就够了",
+      "text": "山姆迷上了比尔博讲的故事，老甘姆吉的劝告是：精灵和龙！卷心菜和土豆对咱们更实在。一个园丁的世界观就这一句：别掺和上等人的事，菜地才是正经。"
+    },
+    {
+      "anchor": "each labelled with a large red G",
+      "kind": "culture",
+      "title": "甘道夫的记号",
+      "text": "每捆烟花上都标着一个大红 G 和一个精灵符文。G 是 Gandalf 的首字母，符文是他的「签名」；孩子们却把它读成 G for Grand（了不起）——同一个记号，在孩子眼里是另一回事。"
+    },
+    {
+      "anchor": "Hobbits give presents to other people on their own birthdays",
+      "kind": "culture",
+      "title": "生日是寿星发礼物",
+      "text": "霍比特人的规矩和我们的习惯正好相反：过生日的人给别人送礼物。叙述者算了一笔账——霍比屯天天有人过生日，于是每个霍比特人每周至少能收到一份礼物。"
+    },
+    {
+      "anchor": "continuously from elevenses until six-thirty",
+      "kind": "culture",
+      "title": "elevenses：上午茶",
+      "text": "elevenses 是英国人上午十一点左右喝的一小杯茶，名字就来自钟点 eleven。宴会上除了三顿「正式」的饭，客人们从上午茶一直吃到六点半烟花开始——「只是不停地吃」。"
+    },
+    {
+      "anchor": "The dragon passed like an express train",
+      "kind": "humor",
+      "title": "像特快列车一样",
+      "text": "甘道夫的烟花龙掠过人群，叙述者说它「像一列特快列车」呼啸而过。中土世界并没有铁路，这个二十世纪的比喻突然冒出来，是作者和读者之间心照不宣的玩笑。"
+    },
+    {
+      "anchor": "a number also called by the hobbits one Gross",
+      "kind": "culture",
+      "title": "十二打叫 one Gross",
+      "text": "宴会请了十二打客人，霍比特人管这个数叫 one Gross。gross 是英语里的计数单位，十二打即 144，源自拉丁语的「大」。不过霍比特人觉得把这个词用在人身上不太得体。"
+    },
+    {
+      "anchor": "exceptionally furry, and both were on the table",
+      "kind": "humor",
+      "title": "姓「傲脚」的人",
+      "text": "比尔博念到 Proudfoots 时，后排一位老先生纠正他是 Proudfoot——他脚大、毛多，还把两只脚都搁在桌上。托尔金式的姓氏笑话：姓什么，人就长什么样。"
+    },
+    {
+      "anchor": "thag you very buch",
+      "kind": "humor",
+      "title": "重感冒版的谢谢",
+      "text": "比尔博回忆自己被装在木桶里运到长湖镇时得了重感冒，只能说 thag you very buch——把 thank you very much 念成鼻塞版。当年的口误，隔了六十年他还要认真纠正一遍。"
+    },
+    {
+      "anchor": "more food and drink were needed to cure the guests",
+      "kind": "humor",
+      "title": "治惊吓的办法是再吃",
+      "text": "主人当众消失，宾客又惊又气，一致认为这玩笑开得很不高明。霍比特人的疗法是：再上些吃的喝的就好了。用吃喝治疗一切情绪，是夏尔最实用的哲学。"
+    },
+    {
+      "anchor": "He hasn’t taken the vittles with him",
+      "kind": "humor",
+      "title": "人走了，吃的没带走",
+      "text": "老罗里·布兰迪巴克怀疑比尔博又跑了，结论却是「别担心，他没把吃的带走」。vittles 是 victuals（食物）的土话说法；在一个霍比特人看来，人走了而没带走吃的，事情就不算坏。"
+    },
+    {
+      "anchor": "and the uneaten food (a very small item)",
+      "kind": "humor",
+      "title": "清单最后一项",
+      "text": "清场时列了一长串要收拾的东西：帐篷、桌椅、刀叉瓶子、灯笼、灌木、面包屑、遗落的袋子手套，最后一项是「没吃完的食物」，括注：非常少。前文刚说他们从上午茶吃到六点半。"
+    },
+    {
+      "anchor": "on an (empty) book-case",
+      "kind": "humor",
+      "title": "给借书不还的人",
+      "text": "雨果·布雷斯格德爱借书而且总不还，比尔博送他一个空书柜，落款只写「一位捐赠者」。礼物、标签、落款三样都在挖苦同一个毛病。"
+    },
+    {
+      "anchor": "seven signatures of witnesses in red ink",
+      "kind": "culture",
+      "title": "红墨水与七位证人",
+      "text": "霍比特人的法律习惯要求遗嘱上有七位证人的红墨水签名。托尔金爱用这种一本正经的细节，让一个虚构社会显得有法可依——奥索也只能承认这份遗嘱「清楚而正确」。"
+    },
+    {
+      "anchor": "It is mine, I tell you",
+      "kind": "culture",
+      "title": "Precious 这个词",
+      "text": "比尔博被逼急时脱口说出 My Precious——正是咕噜对魔戒的称呼。甘道夫立刻警觉：「以前有人这么叫过它，但不是你说的。」一个词就把两个人绑在了一起。"
+    }
+  ]
+}

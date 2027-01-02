@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round hobbit's hand and a sleeping cat, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: put the hand or a part of the body against something, caption \"TOUCH\". Top middle: move the hand gently along something, as over a cat's fur, caption \"STROKE\". Top right: touch something lightly and quickly, with the flat of the hand, caption \"PAT\". Bottom left: move the hand or something back and forth over a surface, with pressure, caption \"RUB\". Bottom middle: rub with the fingernails or something sharp, to relieve an itch, caption \"SCRATCH\". Bottom right: clean or dry something by rubbing it with a cloth or the hand, caption \"WIPE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-touch"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak at a table with a loaf, a bowl and a mug, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: take food into the mouth and swallow it, caption \"EAT\". Top middle: take liquid into the mouth and swallow it, caption \"DRINK\". Top right: swallow quickly and greedily, in big mouthfuls, caption \"GULP\". Bottom left: drink in very small amounts, slowly, caption \"SIP\". Bottom middle: eat something quickly and eagerly, as if very hungry, caption \"DEVOUR\". Bottom right: eat in very small bites, bit by bit, caption \"NIBBLE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-eat"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak in a bed with a patchwork quilt, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: rest with the eyes closed and the mind unconscious, caption \"SLEEP\". Top middle: sleep lightly and for a short time, without intending to, caption \"DOZE\". Top right: sleep for a short time, in the daytime, caption \"NAP\". Bottom left: be half asleep, in a lazy, dreamy state, caption \"DROWSE\". Bottom middle: stop sleeping, caption \"WAKE\". Bottom right: wake someone, or to stir them to action, caption \"ROUSE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-sleep"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak at a window, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: turn the eyes towards something, on purpose, caption \"LOOK\". Top middle: look fixedly at something for a long time, without moving the eyes, caption \"STARE\". Top right: look steadily and for a long time, often with wonder or affection, caption \"GAZE\". Bottom left: look at something quickly and briefly, caption \"GLANCE\". Bottom middle: look with difficulty, leaning forward or through a gap, caption \"PEER\". Bottom right: look with the eyes half closed, because of light or to see better, caption \"SQUINT\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-look"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: show pleasure by turning up the corners of the mouth, without sound, caption \"SMILE\". Top middle: smile broadly, showing the teeth, caption \"GRIN\". Top right: smile widely and happily, with the whole face, caption \"BEAM\". Bottom left: smile in a self-satisfied, knowing or mocking way, caption \"SMIRK\". Bottom middle: make sounds with the voice that show amusement, caption \"LAUGH\". Bottom right: laugh quietly, in a low voice, caption \"CHUCKLE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-laugh"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: bring the eyebrows together and wrinkle the forehead, in anger, worry or thought, caption \"FROWN\". Top middle: frown deeply and angrily, with a threatening look, caption \"SCOWL\". Top right: look fixedly and angrily at someone, caption \"GLARE\". Bottom left: look darkly and angrily, with a sullen face, caption \"GLOWER\". Bottom middle: push the lips forward, in sulky annoyance, caption \"POUT\". Bottom right: turn red in the face, from shyness or embarrassment, caption \"BLUSH\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-frown"
+  }
+ ]
+}

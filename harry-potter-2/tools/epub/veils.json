@@ -1,0 +1,229 @@
+{
+ "grounds": [
+  {
+   "x": 32.9167,
+   "y": 10.7143,
+   "w": 9.5833,
+   "h": 4.6992,
+   "src": "img/veil/veil-grounds-00.jpg",
+   "color": "#737373",
+   "_from": [
+    176,
+    -42
+   ]
+  },
+  {
+   "x": 25.0,
+   "y": 26.0025,
+   "w": 10.4167,
+   "h": 3.3835,
+   "src": "img/veil/veil-grounds-01.jpg",
+   "color": "#5f5f5f",
+   "_from": [
+    30,
+    -355
+   ]
+  },
+  {
+   "x": 39.6667,
+   "y": 27.0677,
+   "w": 12.3333,
+   "h": 5.1378,
+   "src": "img/veil/veil-grounds-02.jpg",
+   "color": "#6e6e6e",
+   "_from": [
+    -328,
+    -47
+   ]
+  },
+  {
+   "x": 2.8333,
+   "y": 14.787,
+   "w": 17.3333,
+   "h": 8.7093,
+   "src": "img/veil/veil-grounds-03.jpg",
+   "color": "#fefefe",
+   "_from": "flat"
+  },
+  {
+   "x": 36.6667,
+   "y": 35.0251,
+   "w": 11.6667,
+   "h": 4.3233,
+   "src": "img/veil/veil-grounds-04.jpg",
+   "color": "#f8f8f8",
+   "_from": [
+    -127,
+    216
+   ]
+  },
+  {
+   "x": 25.0,
+   "y": 37.594,
+   "w": 2.1667,
+   "h": 1.8797,
+   "src": "img/veil/veil-grounds-05.jpg",
+   "color": "#f5f5f5",
+   "_from": [
+    -100,
+    -135
+   ]
+  },
+  {
+   "x": 22.0833,
+   "y": 39.2231,
+   "w": 11.25,
+   "h": 5.2005,
+   "src": "img/veil/veil-grounds-06.jpg",
+   "color": "#fdfdfd",
+   "_from": "flat"
+  },
+  {
+   "x": 22.3333,
+   "y": 44.9875,
+   "w": 11.8333,
+   "h": 3.0075,
+   "src": "img/veil/veil-grounds-07.jpg",
+   "color": "#f4f5f4",
+   "_from": [
+    -55,
+    57
+   ]
+  },
+  {
+   "x": 52.5,
+   "y": 40.1003,
+   "w": 9.1667,
+   "h": 3.6341,
+   "src": "img/veil/veil-grounds-08.jpg",
+   "color": "#fdfdfd",
+   "_from": [
+    140,
+    220
+   ]
+  },
+  {
+   "x": 35.4167,
+   "y": 41.9173,
+   "w": 11.25,
+   "h": 5.2632,
+   "src": "img/veil/veil-grounds-09.jpg",
+   "color": "#eeeeee",
+   "_from": [
+    -97,
+    108
+   ]
+  },
+  {
+   "x": 30.4167,
+   "y": 58.6466,
+   "w": 14.5833,
+   "h": 5.2632,
+   "src": "img/veil/veil-grounds-10.jpg",
+   "color": "#e5e5e5",
+   "_from": [
+    -1,
+    90
+   ]
+  },
+  {
+   "x": 56.6667,
+   "y": 60.2757,
+   "w": 9.1667,
+   "h": 4.01,
+   "src": "img/veil/veil-grounds-11.jpg",
+   "color": "#fafafa",
+   "_from": [
+    46,
+    70
+   ]
+  },
+  {
+   "x": 16.6667,
+   "y": 55.5138,
+   "w": 9.1667,
+   "h": 6.6416,
+   "src": "img/veil/veil-grounds-12.jpg",
+   "color": "#f7f7f7",
+   "_from": [
+    26,
+    -112
+   ]
+  },
+  {
+   "x": 65.1667,
+   "y": 44.6115,
+   "w": 9.0,
+   "h": 2.5063,
+   "src": "img/veil/veil-grounds-13.jpg",
+   "color": "#f6f6f6",
+   "_from": [
+    -63,
+    148
+   ]
+  },
+  {
+   "x": 45.0,
+   "y": 83.5213,
+   "w": 9.1667,
+   "h": 4.198,
+   "src": "img/veil/veil-grounds-14.jpg",
+   "color": "#ebeceb",
+   "_from": [
+    100,
+    -18
+   ]
+  },
+  {
+   "x": 91.8333,
+   "y": 77.3183,
+   "w": 2.5,
+   "h": 1.5038,
+   "src": "img/veil/veil-grounds-15.jpg",
+   "color": "#e5e5e5",
+   "_from": "flat"
+  },
+  {
+   "x": 85.3333,
+   "y": 78.0075,
+   "w": 9.6667,
+   "h": 3.0702,
+   "src": "img/veil/veil-grounds-16.jpg",
+   "color": "#dadad9",
+   "_from": [
+    0,
+    -54
+   ]
+  },
+  {
+   "x": 70.4167,
+   "y": 64.4737,
+   "w": 7.0833,
+   "h": 11.9048,
+   "src": "img/veil/veil-grounds-17.jpg",
+   "color": "#fafafa",
+   "_from": [
+    -94,
+    135
+   ]
+  },
+  {
+   "x": 35.6667,
+   "y": 85.4637,
+   "w": 48.9167,
+   "h": 10.1504,
+   "src": "img/veil/veil-grounds-18.jpg",
+   "color": "#f7f7f7",
+   "_from": "flat"
+  },
+  {
+   "x": 38.0,
+   "y": 94.3609,
+   "w": 46.5833,
+   "h": 5.6391,
+   "src": "img/veil/veil-grounds-19.jpg",
+   "color": "#fbfbfb",
+   "_from": "flat"
+  }
+ ]
+}

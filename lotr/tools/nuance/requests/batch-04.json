@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak in a dark wood, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: shake slightly and continuously, from fear, cold or weakness, caption \"TREMBLE\". Top middle: shake with cold or with fear, caption \"SHIVER\". Top right: shake suddenly and violently, from disgust, fear or cold, caption \"SHUDDER\". Bottom left: tremble with a fine, rapid movement, like a leaf, caption \"QUIVER\". Bottom middle: make a sudden, small jump, from surprise or fright, caption \"START\". Bottom right: crouch down in fear, hiding oneself, caption \"COWER\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-tremble"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak sitting on a stone, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: shed tears, quietly and for a long time, caption \"WEEP\". Top middle: cry with short, loud, convulsive breaths, caption \"SOB\". Top right: cry in a weak, complaining way, like a child or an animal, caption \"WHIMPER\". Bottom left: make a long, low sound of pain or grief, caption \"MOAN\". Bottom middle: cry out loudly and continuously, in grief, caption \"WAIL\". Bottom right: cry out loudly and long, like a wolf or the wind, caption \"HOWL\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-cry"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak speaking, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: put something into words, caption \"SAY\". Top middle: speak very quietly, using the breath rather than the voice, caption \"WHISPER\". Top right: speak very loudly, caption \"SHOUT\". Bottom left: make a deep, loud sound, like a lion or a crowd, caption \"ROAR\". Bottom middle: shout sharply, like a dog, in short bursts, caption \"BARK\". Bottom right: speak very quietly and indistinctly, caption \"MURMUR\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-say"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak with a hand cupped to his ear, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: take in sounds with the ears, whether on purpose or not, caption \"HEAR\". Top middle: give attention to a sound, on purpose, caption \"LISTEN\". Top right: pay attention to advice or a warning, and act on it, caption \"HEED\". Bottom left: listen closely, caption \"HARK\". Bottom middle: listen secretly to a conversation, caption \"EAVESDROP\". Bottom right: hear something that was not meant for one, caption \"OVERHEAR\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-hear"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak sitting by the fire with his chin on his hand, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: use the mind, to form ideas or opinions, caption \"THINK\". Top middle: have something in the mind as true, from learning or experience, caption \"KNOW\". Top right: accept something as true, without proof, caption \"BELIEVE\". Bottom left: think that something is probably true, caption \"SUPPOSE\". Bottom middle: form an opinion without enough information, caption \"GUESS\". Bottom right: bring something back to mind, caption \"REMEMBER\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-think"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: the feeling that something bad is about to happen, caption \"FEAR\". Top middle: the feeling that something good may happen, caption \"HOPE\". Top right: the feeling that someone has done wrong, with a wish to strike back, caption \"ANGER\". Bottom left: deep sadness, especially for a loss, caption \"SORROW\". Bottom middle: great happiness, caption \"JOY\". Bottom right: reverent fear and wonder at something vast, caption \"AWE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-feel"
+  }
+ ]
+}

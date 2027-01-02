@@ -1,0 +1,375 @@
+/* Harry Potter and the Sorcerer's Stone — interactive bilingual study edition.
+
+   The text of the book carries no font, size or colour: the reading app's font,
+   text size and theme apply to it. Only the card brings its own colours, so that
+   it reads the same on every theme. */
+
+:root { color-scheme: light dark; }
+
+button { font: inherit; color: inherit; }
+
+h1 { margin: 0 0 0.4em; font-size: 1.5em; font-weight: 600; line-height: 1.25; }
+h2 { margin: 1.6em 0 0.6em; font-size: 1.1em; font-weight: 600; page-break-after: avoid; break-after: avoid; }
+
+p { margin: 0 0 0.9em; text-align: left; -webkit-hyphens: auto; hyphens: auto; }
+
+.chapter-head { margin: 1.2em 0 2em; text-align: center; page-break-after: avoid; break-after: avoid; }
+.kicker { margin: 0 0 0.4em; font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+.chapter-stats { margin: 0; font-size: 0.75em; opacity: 0.7; }
+
+/* The pictures the cards can show sit at the top of the page, out of sight, so that the
+   reading app loads them with the page. The script never moves them. */
+.pics { display: flex; flex-wrap: wrap; gap: 2px; max-height: 64px; margin: 0.8em 0 0; overflow: hidden; }
+.pics img { display: block; width: 44px; height: 30px; object-fit: cover; }
+.pics.done { display: none; }
+
+/* The covers of the map are in the page as well, so that the reading app loads them with
+   it, as it loads the map; they are not shown. */
+.pics img.veilpic { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+/* The diagnostic build writes what it finds on the screen into this line. */
+.diag { margin: 0.9em 0 0; font-size: 0.68em; line-height: 1.4; text-align: left; opacity: 0.85; }
+
+/* ---------- the text: an English paragraph with the Chinese under it ---------- */
+
+.para { margin: 0 0 1.4em; }
+.para .en { margin: 0 0 0.35em; }
+.para .zh { margin: 0; font-size: 0.92em; opacity: 0.78; }
+
+.zh { display: block; margin-top: 0.15em; opacity: 0.75; }
+.front h1 { text-align: center; margin-bottom: 0.2em; }
+.front .sub { margin: 0 0 1.6em; text-align: center; opacity: 0.7; }
+.front ul { margin: 0 0 1em; padding-left: 1.2em; }
+.front li { margin: 0 0 0.9em; }
+.front h2 { margin-top: 1.8em; }
+.front p { margin: 0 0 0.8em; }
+
+/* A sentence whose translation differs from the English original. */
+.sent.has-diff { border-bottom: 1px dotted rgba(140, 47, 57, 0.55); }
+
+/* The badges only show when the script runs; without it there is nothing to open. */
+.note-badge, .diff-badge { display: none; }
+html[data-js] .note-badge, html[data-js] .diff-badge {
+  display: inline-block;
+  margin: 0 0.15em;
+  padding: 0 0.45em;
+  border: 1px solid rgba(128, 128, 128, 0.6);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.7em;
+  line-height: 1.5;
+  vertical-align: 0.12em;
+  cursor: pointer;
+}
+html[data-js] .note-badge { color: #0f766e; border-color: #0f766e; }
+html[data-js] .diff-badge { color: #8c2f39; border-color: #8c2f39; }
+
+.notes { margin-top: 2em; padding-top: 1em; border-top: 1px solid rgba(128, 128, 128, 0.35); }
+.notes ul { margin: 0; padding-left: 1.3em; }
+.notes li { margin: 0 0 0.5em; font-size: 0.9em; }
+
+/* ---------- words ---------- */
+
+/* The padding gives a finger a little more to hit; on an inline box it moves nothing. */
+.w { border-radius: 3px; }
+html[data-js] .w { padding: 0.2em 0.08em; cursor: pointer; }
+html[data-js] .w.disc { border-bottom: 1px dashed #c68a2e; }
+.w.on { background: rgba(255, 190, 0, 0.38); }
+
+/* The parts of the page that a card covers are put out of sight while it is open; the rest of
+   the page stays as it is. A reading app may paint the text of the page over anything that is
+   merely positioned above it, and the words under the card are the only ones that could. */
+.under { visibility: hidden; }
+
+/* ---------- the card ---------- */
+
+/* The card is a child of this wrapper, which sits around the word that opened it. */
+.pop-anchor { position: relative; }
+
+.pop {
+  color: #1f2328;
+  background-color: #fffdf8;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 0.92em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.pop {
+  position: absolute;
+  z-index: 60;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6dfd2;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+.pop[hidden] { display: none; }
+
+/* The card is lifted into a layer of its own, above the text. */
+.layered { z-index: 2147483647; will-change: transform; }
+.pop-body { overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 12px 16px 14px; }
+
+.x-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* Above the scrolling body of the card: that body is a layer of its own (momentum scrolling
+     makes it one) and would otherwise cover this button and take every tap on it. */
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #6b7280;
+  font-size: 1em;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.card-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 30px 8px 0; }
+.card-word, .card-sec .title, .compare li b {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+}
+.card-word { font-size: 1.45em; font-weight: 600; line-height: 1.2; }
+.card-lemma { color: #6b7280; font-size: 0.78em; }
+.card-pos {
+  margin-left: auto;
+  padding: 1px 9px;
+  border: 1px solid #8c2f39;
+  border-radius: 999px;
+  color: #8c2f39;
+  font-size: 0.68em;
+  white-space: nowrap;
+}
+.card-rows { display: grid; gap: 8px; margin: 0 0 2px; }
+.card-row { font-size: 0.86em; }
+.card-row dt { margin-bottom: 1px; color: #6b7280; font-size: 0.76em; letter-spacing: 0.05em; text-transform: uppercase; }
+.card-row dd { margin: 0; }
+
+.card-sec { margin-top: 12px; padding-top: 10px; border-top: 1px solid #e6dfd2; }
+.card-sec h3 { margin: 0 0 6px; color: #7a4b12; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.card-sec .title { margin: 0 0 6px; font-size: 1.02em; font-weight: 600; }
+.card-sec figure { margin: 8px 0; text-align: left; }
+.card-sec .disc-pic { border: 1px solid #e6dfd2; border-radius: 8px; background-color: #fff; background-repeat: no-repeat; background-size: 100% 100%; }
+
+.compare { display: grid; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; font-size: 0.84em; }
+.compare li { display: grid; grid-template-columns: minmax(5.5em, max-content) 1fr; gap: 10px; }
+.compare li b { font-weight: 600; }
+.compare li.me { padding: 4px 6px; margin: -4px -6px; border-radius: 6px; background-color: #f6ecd9; }
+
+.note-kind { margin: 0 0 4px; color: #0f766e; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.note-title { margin: 0 0 8px; font-size: 1.05em; font-weight: 600; }
+.note-text { margin: 0; font-size: 0.9em; }
+
+.diff-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.diff-item { padding-left: 10px; border-left: 3px solid #8c2f39; }
+.diff-type { color: #8c2f39; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.diff-note { margin: 2px 0 4px; font-size: 0.9em; }
+.diff-span { margin: 0 0 2px; font-size: 0.84em; }
+.diff-span b { color: #6b7280; font-weight: 600; }
+
+/* A closed card is not shown: the card's own display would keep it on the page. */
+.pop:focus, .pop :focus { outline: none; }
+
+/* ---------- the dark theme: the script puts the class on the card when the reader's theme is dark ---------- */
+
+.dark { color: #e7e9ee; background-color: #1c1f26; }
+.dark .x-close, .dark .card-lemma, .dark .card-row dt, .dark .card-sec h3 { color: #9aa3b2; }
+.dark .card-pos { border-color: #e79299; color: #e79299; }
+.dark .card-sec { border-color: #2c313a; }
+.dark .card-sec h3 { color: #e2b872; }
+.dark .card-sec .disc-pic { border-color: #2c313a; }
+.dark .compare li.me { background-color: #2e2718; }
+.dark .note-kind { color: #6fc7b8; }
+.dark .diff-item { border-left-color: #e79299; }
+.dark .diff-type { color: #e79299; }
+.dark .diff-span b { color: #9aa3b2; }
+/* ---------- the places: a word that names one, and the map they are on ---------- */
+
+#mapsBtn { display: none; }
+html[data-js] #mapsBtn {
+  display: inline-block;
+  margin-top: 0.9em;
+  padding: 0.4em 1.1em;
+  border: 1px solid rgba(128, 128, 128, 0.7);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.82em;
+  cursor: pointer;
+}
+
+html[data-js] .w.place { border-bottom: 1px dotted #2a9d8f; }
+.card-sec.place h3 { color: #0f766e; }
+.card-sec.place p { margin: 0 0 6px; font-size: 0.9em; }
+
+.btn {
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 1px solid #e6dfd2;
+  border-radius: 10px;
+  background-color: #fffdf8;
+  color: #1f2328;
+  font-size: 0.82em;
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.5; cursor: default; }
+
+.card-sec figure.mini { margin: 10px 0 4px; }
+.mini-view { position: relative; overflow: hidden; padding-top: 62.5%; border: 1px solid #e6dfd2; border-radius: 10px; background-color: #fff; background-repeat: no-repeat; }
+.mini-pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -9px 0 0 -9px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #b3261e;
+  box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.mini .btn { margin-top: 8px; }
+
+/* ---------- the map ---------- */
+
+.map-overlay {
+  position: absolute;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+.map-overlay[hidden] { display: none; }
+.map-inner {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 900px;
+  max-height: 760px;
+  min-height: 0;
+  overflow: hidden;
+  padding: 12px 14px;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  color: #1f2328;
+  background-color: #fffdf8;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 0.92em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.map-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: none; margin: 0 34px 8px 0; }
+.sheet-title { margin: 0; font-size: 1.05em; font-weight: 600; }
+.map-tabs { margin-left: auto; }
+.seg { display: inline-flex; overflow: hidden; border: 1px solid #e6dfd2; border-radius: 10px; }
+.seg button { min-height: 36px; padding: 6px 10px; border: 0; background: transparent; font-size: 0.8em; cursor: pointer; }
+.seg button[aria-pressed="true"] { background-color: #8c2f39; color: #fffdf8; }
+
+.map-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 150px;
+  overflow: hidden;
+  border: 1px solid #e6dfd2;
+  border-radius: 10px;
+  background: #fff;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.map-stage.dragging { cursor: grabbing; }
+.map-canvas { box-sizing: border-box; padding: 16px; will-change: transform; }
+.map-fig { position: relative; background-color: #fff; background-repeat: no-repeat; background-size: 100% 100%; }
+
+.pin { position: absolute; width: 32px; height: 32px; margin: -16px 0 0 -16px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.pin::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -6px 0 0 -6px;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  background: #4b5563;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.pin.on { z-index: 2; }
+.pin.on::before {
+  width: 16px;
+  height: 16px;
+  margin: -10px 0 0 -10px;
+  border-color: #fff;
+  background: #b3261e;
+  box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.pin.on::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  margin-left: 2px;
+  transform: translateY(-50%);
+  padding: 1px 6px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2328;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.pin.on.left::after { left: auto; right: 100%; margin-left: 0; margin-right: 2px; }
+
+.map-tools { display: flex; align-items: center; gap: 8px; flex: none; margin-top: 8px; }
+.map-tools .btn { min-width: 44px; padding: 6px 12px; font-size: 1em; line-height: 1; }
+.map-count { margin-left: auto; color: #6b7280; font-size: 0.72em; }
+.map-below { flex: 0 1 auto; min-height: 0; max-height: 44%; margin-top: 4px; overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.place-card h3 { margin: 0 0 2px; font-size: 1.02em; }
+.place-card p { margin: 0 0 4px; font-size: 0.88em; }
+.map-none { margin: 2px 0 0; color: #6b7280; font-size: 0.8em; }
+.map-credit { margin: 10px 0 0; color: #6b7280; font-size: 0.66em; line-height: 1.45; }
+
+.dark .map-inner, .dark .btn { color: #e7e9ee; background-color: #1c1f26; }
+.dark .map-inner { box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6); }
+.dark .map-count, .dark .map-none, .dark .map-credit, .dark .place-card p.title.zh { color: #9aa3b2; }
+.dark .btn, .dark .seg, .dark .map-stage, .dark .mini-view { border-color: #2c313a; }
+.dark .seg button[aria-pressed="true"] { background-color: #e79299; color: #1c1f26; }
+.dark .card-sec.place h3 { color: #6fc7b8; }
+
+/* ---------- the parts of a map that belong to later books ---------- */
+
+/* Each is covered with a picture made from the map's own surroundings (tools/veil_make.py),
+   so the map reads as if those parts had never been drawn. */
+.veil { position: absolute; }
+.veil-layer { position: absolute; left: 0; top: 0; }
+
+/* ---------- an illustration of a scene ---------- */
+
+figure { margin: 1.6em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure img { max-width: 100%; height: auto; }
+.scene figcaption { margin-top: 6px; font-size: 0.8em; opacity: 0.75; }

@@ -1,0 +1,204 @@
+/* The Complete Yes Minister — interactive study edition.
+
+   The text of the book carries no font, size or colour: the reading app's font,
+   text size and theme apply to it. Only the card brings its own colours, so that
+   it reads the same on every theme. */
+
+:root { color-scheme: light dark; }
+
+button { font: inherit; color: inherit; }
+
+h1 { margin: 0 0 0.4em; font-size: 1.5em; font-weight: 600; line-height: 1.25; }
+h2 { margin: 1.6em 0 0.6em; font-size: 1.1em; font-weight: 600; page-break-after: avoid; break-after: avoid; }
+
+p { margin: 0 0 0.9em; text-align: left; -webkit-hyphens: auto; hyphens: auto; }
+
+.chapter-head { margin: 1.2em 0 2em; text-align: center; page-break-after: avoid; break-after: avoid; }
+.kicker { margin: 0 0 0.4em; font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+.chapter-stats { margin: 0; font-size: 0.75em; opacity: 0.7; }
+
+/* ---------- the book's own blocks ---------- */
+
+/* A diary entry's date. */
+p.date { margin: 1.4em 0 0.5em; font-style: italic; font-weight: 600; page-break-after: avoid; break-after: avoid; }
+
+/* An editorial interpolation of the editors. */
+p.ed { font-style: italic; }
+
+/* Bernard Woolley's recollections, set apart from the diary. */
+p.recalls {
+  margin: 1.6em 0 0.7em;
+  font-size: 0.85em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* The chapter's footnotes. */
+p.fn { margin: 0 0 0.5em; padding-left: 1.6em; text-indent: -1.6em; font-size: 0.85em; }
+p.fn .fn-n { display: inline-block; min-width: 1.6em; text-indent: 0; font-weight: 600; }
+
+/* The cartoons and the facsimile documents of the book. */
+figure.book-fig { margin: 1.4em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure.book-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+figure.book-fig figcaption { margin-top: 0.5em; font-size: 0.82em; font-style: italic; opacity: 0.85; }
+
+/* ---------- the title page and the front pages ---------- */
+
+.titlepage { margin: 18% 0 0; text-align: center; }
+.titlepage p { text-align: center; }
+.tp-series { margin: 0 0 0.2em; font-size: 0.95em; letter-spacing: 0.22em; text-transform: uppercase; opacity: 0.75; }
+.titlepage h1 { margin: 0 0 0.5em; font-size: 2.2em; letter-spacing: 0.08em; }
+.tp-sub { margin: 0 0 2.2em; font-size: 1.1em; font-style: italic; }
+.tp-author { margin: 0 0 0.4em; }
+.tp-ed { margin: 0; font-size: 0.9em; opacity: 0.8; }
+
+.zh { display: block; margin-top: 0.15em; opacity: 0.75; }
+.front h1 { text-align: center; margin-bottom: 0.2em; }
+.front .sub { margin: 0 0 1.6em; text-align: center; opacity: 0.7; }
+.front .byline { margin: 0 0 1.6em; text-align: center; font-style: italic; opacity: 0.8; }
+.front ul { margin: 0 0 1em; padding-left: 1.2em; }
+.front li { margin: 0 0 0.9em; }
+.front p { margin: 0 0 0.8em; }
+
+/* ---------- the note badges ---------- */
+
+/* A badge after a sentence opens a note on the humour, the culture or the wordplay of the
+   passage. It only shows when the script runs; without it there is nothing to open. */
+.note-badge { display: none; }
+html[data-js] .note-badge {
+  display: inline-block;
+  margin: 0 0.15em;
+  padding: 0 0.55em;
+  border: 1px solid #0f766e;
+  border-radius: 999px;
+  background: transparent;
+  color: #0f766e;
+  font-size: 0.62em;
+  line-height: 1.75;
+  vertical-align: 0.14em;
+  cursor: pointer;
+}
+html[data-js] .note-badge.k0 { border-color: #9a3412; color: #9a3412; }
+html[data-js] .note-badge.k1 { border-color: #0f766e; color: #0f766e; }
+html[data-js] .note-badge.k2 { border-color: #6d28d9; color: #6d28d9; }
+.note-kind { margin: 0 0 4px; color: #0f766e; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; }
+.note-kind.k0 { color: #9a3412; }
+.note-kind.k1 { color: #0f766e; }
+.note-kind.k2 { color: #6d28d9; }
+.note-title { margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.3; }
+.note-text { margin: 0; font-size: 0.92em; line-height: 1.65; }
+
+/* The diagnostic build writes what it finds on the screen into this line. */
+.diag { margin: 0.9em 0 0; font-size: 0.68em; line-height: 1.4; text-align: left; opacity: 0.85; }
+.diag-here { margin: 0 0 8px; font-size: 0.62em; line-height: 1.35; text-align: left; color: #b3261e; }
+
+/* ---------- words ---------- */
+
+/* The padding gives a finger a little more to hit; on an inline box it moves nothing. */
+.w { border-radius: 3px; }
+html[data-js] .w { padding: 0.2em 0.08em; cursor: pointer; }
+html[data-js] .w.g { text-decoration: underline dotted #2a9d8f; }
+.w.on { background: rgba(255, 190, 0, 0.38); }
+
+/* ---------- the card ---------- */
+
+/* The panel is a child of this wrapper, which sits around the word that opened it. */
+.pop-anchor { position: relative; }
+
+.pop {
+  color: #1f2328;
+  background-color: #fffdf8;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 0.92em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  position: absolute;
+  z-index: 60;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6dfd2;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+.pop[hidden] { display: none; }
+
+/* Without the top layer a panel is still lifted into a layer of its own, above the text. */
+.layered { z-index: 2147483647; will-change: transform; }
+
+/* The parts of the page that the card covers are put out of sight while it is open; the rest of
+   the page stays as it is. A reading app may paint the text of the page over anything that is
+   merely positioned above it, and the words under the card are the only ones that could. */
+.under { visibility: hidden; }
+.pop-body { overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 12px 16px 14px; }
+
+.x-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* Above the scrolling body of the card: that body is a layer of its own (momentum scrolling
+     makes it one) and would otherwise cover this button and take every tap on it. */
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #6b7280;
+  font-size: 1em;
+  line-height: 1;
+  cursor: pointer;
+}
+.pop :focus { outline: none; }
+
+.card-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 30px 8px 0; }
+.card-word, .card-def, .card-sec .title {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+}
+.card-word { font-size: 1.45em; font-weight: 600; line-height: 1.2; }
+.card-lemma { color: #6b7280; font-size: 0.78em; }
+.card-pos {
+  margin-left: auto;
+  padding: 1px 9px;
+  border: 1px solid #8c2f39;
+  border-radius: 999px;
+  color: #8c2f39;
+  font-size: 0.68em;
+  white-space: nowrap;
+}
+.card-def { margin: 0 0 8px; font-size: 1.02em; }
+.pop .zh { display: block; margin-top: 2px; color: #6b7280; font-size: 0.94em; opacity: 1; }
+.card-def.zh { margin: -4px 0 8px; font-family: inherit; font-size: 0.9em; }
+.title.zh { margin: -2px 0 6px; font-size: 0.9em; font-weight: 500; }
+.card-rows { display: grid; gap: 8px; margin: 0 0 2px; }
+.card-row { font-size: 0.86em; }
+.card-row dt { margin-bottom: 1px; color: #6b7280; font-size: 0.76em; letter-spacing: 0.05em; text-transform: uppercase; }
+.card-row dd { margin: 0; }
+
+.card-sec { margin-top: 12px; padding-top: 10px; border-top: 1px solid #e6dfd2; }
+.card-sec h3 { margin: 0 0 6px; color: #6b7280; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.card-sec.lore h3 { color: #0f766e; }
+.card-sec .title { margin: 0 0 6px; font-size: 1.02em; font-weight: 600; }
+.card-sec p { margin: 0 0 6px; font-size: 0.9em; line-height: 1.6; }
+
+/* ---------- the dark theme: the script puts the class on the card when the reader's theme is dark ---------- */
+
+.dark { color: #e7e9ee; background-color: #1c1f26; }
+.pop.dark { border-color: #2c313a; }
+.dark .x-close, .dark .card-lemma, .dark .zh, .dark .card-row dt, .dark .card-sec h3 { color: #9aa3b2; }
+.dark .card-pos { border-color: #e79299; color: #e79299; }
+.dark .note-kind.k0 { color: #f0a37a; }
+.dark .note-kind.k1 { color: #6fc7b8; }
+.dark .note-kind.k2 { color: #b79cf5; }
+.dark .card-sec.lore h3 { color: #6fc7b8; }
+.dark .card-sec { border-color: #2c313a; }

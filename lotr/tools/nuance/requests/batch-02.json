@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak beside a large sack and a rope, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: raise something from a lower to a higher place, caption \"LIFT\". Top middle: move something up, or to bring it to an upright position, caption \"RAISE\". Top right: lift something heavy up, often with a rope or a pulley, caption \"HOIST\". Bottom left: lift or pull something very heavy, with a great effort, caption \"HEAVE\". Bottom middle: draw something towards oneself, caption \"PULL\". Bottom right: pull something heavy along the ground, caption \"DRAG\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-lift"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak in a field, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: send something through the air with a movement of the arm, caption \"THROW\". Top middle: throw something with great force, caption \"HURL\". Top right: throw something carelessly or violently, with a wide movement, caption \"FLING\". Bottom left: throw something lightly, with a small movement of the hand, caption \"TOSS\". Bottom middle: throw something, especially a net, a line or a shadow, caption \"CAST\". Bottom right: throw something with a swinging movement, caption \"SLING\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-throw"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak with a short sword, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: hit something hard, with a weapon, a tool or the hand, caption \"STRIKE\". Top middle: hit with the flat of the hand, on the face or the body, caption \"SLAP\". Top right: hit with the foot, caption \"KICK\". Bottom left: hit repeatedly, with a stick or a whip, caption \"BEAT\". Bottom middle: push a pointed weapon into something, caption \"STAB\". Bottom right: cut with a long, sweeping stroke, caption \"SLASH\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-strike"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak beside a heavy barrel, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: press against something with the hands or the body, to move it away, caption \"PUSH\". Top middle: push roughly and carelessly, caption \"SHOVE\". Top right: push steadily on something, with the hand or a weight, caption \"PRESS\". Bottom left: press something hard, especially from both sides, caption \"SQUEEZE\". Bottom middle: press something so hard that it breaks or loses its shape, caption \"CRUSH\". Bottom right: make something move or happen by strength or by pressure, caption \"FORCE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-push"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak beside a tree stump, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: be upright on the feet, caption \"STAND\". Top middle: rest on the bottom, with the weight on the seat, caption \"SIT\". Top right: be flat on a surface, in a horizontal position, caption \"LIE\". Bottom left: bend from an upright position, or to rest against something for support, caption \"LEAN\". Bottom middle: bend the body forward and down, with the back curved, caption \"STOOP\". Bottom right: lower the body close to the ground, with the knees bent, caption \"CROUCH\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-stand"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak with a wrapped parcel, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: hand something to someone, so that it becomes theirs, caption \"GIVE\". Top middle: pass something to someone with the hand, caption \"HAND\". Top right: hold something out for someone to take, or to propose something, caption \"OFFER\". Bottom left: give something formally, often with ceremony, caption \"PRESENT\". Bottom middle: get hold of something and keep it, or to carry it away, caption \"TAKE\". Bottom right: take something that is given or sent, caption \"RECEIVE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-give"
+  }
+ ]
+}

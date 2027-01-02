@@ -1,0 +1,479 @@
+{
+  "_说明": "图上标出的每一个地点，连同它在图上的位置（百分比）和它第一次出现的书。生成 EPUB 时只写进 book 不大于 2 的地点，其余留在源数据里。forms 是正文里要标出来的写法：字符串全文都算；{\"t\": 写法, \"chapters\": [章号...]} 只在这些章里算。写法里的撇号按书里的弯撇号「’」写。",
+  "places": [
+    {
+      "id": "hogwarts",
+      "map": "grounds",
+      "x": 51.7,
+      "y": 49.5,
+      "book": 1,
+      "en": "Hogwarts Castle",
+      "zh": "霍格沃茨城堡",
+      "forms": [
+        "Hogwarts",
+        "the castle",
+        {
+          "t": "the school",
+          "chapters": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "note": "霍格沃茨魔法学校的主城堡。这学年城堡里接连发生学生和猫被石化的事件，墙上出现了「密室已经被打开」的字样。"
+    },
+    {
+      "id": "forbidden_forest",
+      "map": "grounds",
+      "x": 22.9,
+      "y": 32.9,
+      "book": 1,
+      "en": "The Forbidden Forest",
+      "zh": "禁林",
+      "forms": [
+        "Forbidden Forest",
+        {
+          "t": "the forest",
+          "chapters": [
+            7,
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "note": "城堡旁边的森林，学生不许进去。哈利和罗恩跟着一串蜘蛛走进禁林深处，去找海格从前养的大蜘蛛阿拉戈克。"
+    },
+    {
+      "id": "hagrids_hut",
+      "map": "grounds",
+      "x": 35.8,
+      "y": 31.6,
+      "book": 1,
+      "en": "Hagrid's Hut",
+      "zh": "海格小屋",
+      "forms": [
+        "Hagrid’s hut",
+        "Hagrid’s house",
+        {
+          "t": "the hut",
+          "chapters": [
+            14
+          ]
+        }
+      ],
+      "note": "海格在禁林边上的小木屋。密室事件重演后，魔法部长福吉和卢修斯·马尔福先后来到这里，把海格带去了阿兹卡班。"
+    },
+    {
+      "id": "quidditch_pitch",
+      "map": "grounds",
+      "x": 68.3,
+      "y": 29.4,
+      "book": 1,
+      "en": "The Quidditch Pitch",
+      "zh": "魁地奇赛场",
+      "forms": [
+        "Quidditch",
+        {
+          "t": "the field",
+          "chapters": [
+            7,
+            10,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "t": "the stands",
+          "chapters": [
+            7,
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "魁地奇比赛的场地。对斯莱特林那场里，一只游走球死死追着哈利不放，撞断了他的胳膊。"
+    },
+    {
+      "id": "greenhouses",
+      "map": "grounds",
+      "x": 65.8,
+      "y": 48.9,
+      "book": 1,
+      "en": "The Greenhouses",
+      "zh": "温室",
+      "forms": [
+        {
+          "t": "greenhouses",
+          "chapters": [
+            5,
+            6,
+            14,
+            15
+          ]
+        },
+        {
+          "t": "greenhouse",
+          "chapters": [
+            5,
+            6,
+            14,
+            15
+          ]
+        }
+      ],
+      "note": "草药课的地方，在城堡后面。斯普劳特教授在这里教学生给曼德拉草换盆。"
+    },
+    {
+      "id": "the_lake",
+      "map": "grounds",
+      "x": 48.3,
+      "y": 73.3,
+      "book": 1,
+      "en": "The Lake",
+      "zh": "湖",
+      "forms": [
+        "the lake"
+      ],
+      "note": "城堡前的大湖。哈利和罗恩开着飞车降落在湖边的草坡上。"
+    },
+    {
+      "id": "centaurs",
+      "map": "grounds",
+      "x": 37.9,
+      "y": 20.7,
+      "book": 1,
+      "en": "The Centaurs' Clearing",
+      "zh": "马人聚集处",
+      "forms": [
+        {
+          "t": "centaurs",
+          "chapters": [
+            15
+          ]
+        },
+        {
+          "t": "centaur",
+          "chapters": [
+            15
+          ]
+        }
+      ],
+      "note": "禁林深处马人待的地方。哈利去年在这里遇见过费伦泽。"
+    },
+    {
+      "id": "unicorn",
+      "map": "grounds",
+      "x": 46.7,
+      "y": 15.7,
+      "book": 1,
+      "en": "The Unicorn",
+      "zh": "独角兽",
+      "forms": [
+        {
+          "t": "unicorns",
+          "chapters": [
+            15
+          ]
+        },
+        {
+          "t": "unicorn",
+          "chapters": [
+            15
+          ]
+        }
+      ],
+      "note": "禁林里生活着独角兽。"
+    },
+    {
+      "id": "pumpkin_patch",
+      "map": "grounds",
+      "x": 31.7,
+      "y": 35.4,
+      "book": 1,
+      "en": "The Pumpkin Patch",
+      "zh": "南瓜地",
+      "forms": [
+        {
+          "t": "pumpkins",
+          "chapters": [
+            5,
+            7,
+            8,
+            10,
+            15
+          ]
+        },
+        {
+          "t": "pumpkin",
+          "chapters": [
+            5,
+            7,
+            8,
+            10,
+            15
+          ]
+        }
+      ],
+      "note": "海格小屋旁边的南瓜地，海格种的大南瓜有小车那么大。"
+    },
+    {
+      "id": "front_door",
+      "map": "grounds",
+      "x": 57.5,
+      "y": 45.7,
+      "book": 1,
+      "en": "The Front Door",
+      "zh": "城堡前门",
+      "forms": [
+        {
+          "t": "oak front doors",
+          "chapters": [
+            5,
+            14
+          ]
+        },
+        {
+          "t": "front doors",
+          "chapters": [
+            5,
+            14
+          ]
+        }
+      ],
+      "note": "城堡的橡木正门。"
+    },
+    {
+      "id": "hogwarts_express",
+      "map": "grounds",
+      "x": 25.0,
+      "y": 82.1,
+      "book": 1,
+      "en": "The Hogwarts Express",
+      "zh": "霍格沃茨特快线",
+      "forms": [
+        "Hogwarts Express",
+        {
+          "t": "the train",
+          "chapters": [
+            5,
+            9,
+            10,
+            11,
+            18
+          ]
+        }
+      ],
+      "note": "从国王十字车站开来的列车。多比封死了站台隔墙，哈利和罗恩没赶上它，只好开着韦斯莱家的飞车一路追到学校。"
+    },
+    {
+      "id": "grounds",
+      "map": "grounds",
+      "x": 42.0,
+      "y": 58.0,
+      "book": 1,
+      "en": "The Grounds",
+      "zh": "城堡场地",
+      "forms": [
+        "the grounds"
+      ],
+      "note": "霍格沃茨的场地：城堡、湖、禁林、魁地奇赛场和温室都在这片范围里，这张地图画的就是它。"
+    },
+    {
+      "id": "aragog",
+      "map": "grounds",
+      "x": 20.0,
+      "y": 3.8,
+      "book": 2,
+      "en": "Aragog",
+      "zh": "阿拉戈克",
+      "forms": [
+        "Aragog"
+      ],
+      "note": "海格学生时代在碗橱里孵出的巨型八眼巨蛛，住在禁林深处。哈利和罗恩来向它打听密室的事，它说五十年前打开密室的不是海格。"
+    },
+    {
+      "id": "whomping_willow",
+      "map": "grounds",
+      "x": 65.0,
+      "y": 39.5,
+      "book": 2,
+      "en": "The Whomping Willow",
+      "zh": "打人柳",
+      "forms": [
+        "Whomping Willow",
+        {
+          "t": "the willow",
+          "chapters": [
+            5,
+            6
+          ]
+        }
+      ],
+      "note": "种在城堡场地边上的大柳树，树枝会挥起来打人。哈利和罗恩的飞车失控后一头撞在了它上面。"
+    },
+    {
+      "id": "patronus",
+      "map": "grounds",
+      "x": 30.8,
+      "y": 45.7,
+      "book": 3,
+      "en": "Where the Patronus Was Cast",
+      "zh": "哈利发射守护神的地方",
+      "forms": []
+    },
+    {
+      "id": "lupin",
+      "map": "grounds",
+      "x": 56.7,
+      "y": 42.6,
+      "book": 3,
+      "en": "Where Lupin Transforms",
+      "zh": "卢平变形处",
+      "forms": []
+    },
+    {
+      "id": "shrieking_shack",
+      "map": "grounds",
+      "x": 51.7,
+      "y": 85.2,
+      "book": 3,
+      "en": "The Shrieking Shack",
+      "zh": "尖叫棚屋",
+      "forms": []
+    },
+    {
+      "id": "sirius_cavern",
+      "map": "grounds",
+      "x": 90.8,
+      "y": 79.6,
+      "book": 3,
+      "en": "Sirius's Cavern",
+      "zh": "小天狼星藏身的山洞",
+      "forms": []
+    },
+    {
+      "id": "hogsmeade",
+      "map": "grounds",
+      "x": 66.7,
+      "y": 89.0,
+      "book": 3,
+      "en": "Hogsmeade",
+      "zh": "霍格莫德村",
+      "forms": []
+    },
+    {
+      "id": "dragon_pavilion",
+      "map": "grounds",
+      "x": 12.5,
+      "y": 18.2,
+      "book": 4,
+      "en": "The Dragon Pavilion",
+      "zh": "龙馆",
+      "forms": []
+    },
+    {
+      "id": "beauxbatons",
+      "map": "grounds",
+      "x": 42.5,
+      "y": 37.0,
+      "book": 4,
+      "en": "The Beauxbatons Carriage",
+      "zh": "布里斯顿马车",
+      "forms": []
+    },
+    {
+      "id": "durmstrang",
+      "map": "grounds",
+      "x": 41.7,
+      "y": 45.1,
+      "book": 4,
+      "en": "The Durmstrang Ship",
+      "zh": "德姆斯特朗之船",
+      "forms": []
+    },
+    {
+      "id": "crouch",
+      "map": "grounds",
+      "x": 26.7,
+      "y": 40.4,
+      "book": 4,
+      "en": "Where Crouch Was Found",
+      "zh": "老克劳奇被发现的地方",
+      "forms": []
+    },
+    {
+      "id": "merpeople",
+      "map": "grounds",
+      "x": 37.5,
+      "y": 61.4,
+      "book": 4,
+      "en": "The Merpeople Village",
+      "zh": "人鱼聚居区",
+      "forms": []
+    },
+    {
+      "id": "grawp",
+      "map": "grounds",
+      "x": 37.5,
+      "y": 12.2,
+      "book": 5,
+      "en": "Grawp",
+      "zh": "格拉普",
+      "forms": []
+    },
+    {
+      "id": "thestrals",
+      "map": "grounds",
+      "x": 30.0,
+      "y": 29.1,
+      "book": 5,
+      "en": "The Thestrals",
+      "zh": "夜骐",
+      "forms": []
+    },
+    {
+      "id": "gatehouse",
+      "map": "grounds",
+      "x": 20.8,
+      "y": 57.6,
+      "book": 6,
+      "en": "The Gatehouse",
+      "zh": "大门",
+      "forms": []
+    },
+    {
+      "id": "kitchen",
+      "map": "grounds",
+      "x": 67.5,
+      "y": 50.8,
+      "book": 4,
+      "en": "The Kitchens",
+      "zh": "厨房",
+      "forms": []
+    },
+    {
+      "id": "vegetable_garden",
+      "map": "grounds",
+      "x": 70.8,
+      "y": 47.0,
+      "book": 6,
+      "en": "The Vegetable Garden",
+      "zh": "菜园",
+      "forms": []
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+ "_note": "英版（UK）与美版（US）常见异文。英文里出现美版用词时提示读者；中译一般据英版。",
+ "pairs": [
+  {
+   "uk": "Philosopher's Stone",
+   "us": "Sorcerer's Stone",
+   "zh": "魔法石"
+  },
+  {
+   "uk": "trainers",
+   "us": "sneakers",
+   "zh": "运动鞋"
+  },
+  {
+   "uk": "jumper",
+   "us": "sweater",
+   "zh": "毛衣"
+  },
+  {
+   "uk": "motorbike",
+   "us": "motorcycle",
+   "zh": "摩托车"
+  },
+  {
+   "uk": "holiday",
+   "us": "vacation",
+   "zh": "假期"
+  },
+  {
+   "uk": "football",
+   "us": "soccer",
+   "zh": "足球"
+  },
+  {
+   "uk": "pavement",
+   "us": "sidewalk",
+   "zh": "人行道"
+  },
+  {
+   "uk": "flat",
+   "us": "apartment",
+   "zh": "公寓"
+  },
+  {
+   "uk": "lift",
+   "us": "elevator",
+   "zh": "电梯"
+  },
+  {
+   "uk": "chemist",
+   "us": "drugstore",
+   "zh": "药店"
+  },
+  {
+   "uk": "timetable",
+   "us": "schedule",
+   "zh": "课程表"
+  },
+  {
+   "uk": "sweets",
+   "us": "candy",
+   "zh": "糖果"
+  },
+  {
+   "uk": "biscuit",
+   "us": "cookie",
+   "zh": "饼干"
+  },
+  {
+   "uk": "torch",
+   "us": "flashlight",
+   "zh": "手电筒"
+  },
+  {
+   "uk": "mum",
+   "us": "mom",
+   "zh": "妈妈"
+  },
+  {
+   "uk": "postman",
+   "us": "mailman",
+   "zh": "邮递员"
+  },
+  {
+   "uk": "sherbet lemon",
+   "us": "lemon drop",
+   "zh": "柠檬雪宝"
+  },
+  {
+   "uk": "blimey",
+   "us": "jiminy cricket",
+   "zh": ""
+  },
+  {
+   "uk": "trolley",
+   "us": "cart",
+   "zh": "推车"
+  },
+  {
+   "uk": "bank holiday",
+   "us": "holiday",
+   "zh": "公休日"
+  },
+  {
+   "uk": "fortnight",
+   "us": "two weeks",
+   "zh": "两星期"
+  },
+  {
+   "uk": "colour",
+   "us": "color",
+   "zh": ""
+  },
+  {
+   "uk": "favourite",
+   "us": "favorite",
+   "zh": ""
+  },
+  {
+   "uk": "neighbour",
+   "us": "neighbor",
+   "zh": ""
+  },
+  {
+   "uk": "sceptical",
+   "us": "skeptical",
+   "zh": ""
+  },
+  {
+   "uk": "grey",
+   "us": "gray",
+   "zh": ""
+  },
+  {
+   "uk": "centre",
+   "us": "center",
+   "zh": ""
+  },
+  {
+   "uk": "theatre",
+   "us": "theater",
+   "zh": ""
+  },
+  {
+   "uk": "marvellous",
+   "us": "marvelous",
+   "zh": ""
+  },
+  {
+   "uk": "defence",
+   "us": "defense",
+   "zh": ""
+  },
+  {
+   "uk": "travelling",
+   "us": "traveling",
+   "zh": ""
+  },
+  {
+   "uk": "pyjamas",
+   "us": "pajamas",
+   "zh": "睡衣"
+  },
+  {
+   "uk": "programme",
+   "us": "program",
+   "zh": ""
+  },
+  {
+   "uk": "realise",
+   "us": "realize",
+   "zh": ""
+  },
+  {
+   "uk": "apologise",
+   "us": "apologize",
+   "zh": ""
+  }
+ ]
+}

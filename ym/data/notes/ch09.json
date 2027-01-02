@@ -1,0 +1,401 @@
+{
+ "chapter": 9,
+ "notes": [
+  {
+   "anchor": "Whitehall is the most secretive square mile",
+   "kind": "culture",
+   "title": "「最神秘的一平方英里」",
+   "text": "the Square Mile 是伦敦金融城的别称，因为金融城的面积约一平方英里。哈克把这个称号挪到白厅（Whitehall，英国中央政府所在地），造出 the most secretive square mile in the world——既借了金融城的老梗，又把英国政府「什么都能保密」的传统夸到了极致。"
+  },
+  {
+   "anchor": "If no one knows what you’re doing, then no one knows what you’re doing wrong",
+   "kind": "humor",
+   "title": "文官系统的座右铭",
+   "text": "内阁秘书阿诺德这句名言是一句完美的同义反复：没人知道你在做什么，就没人知道你在做错什么。哈克说文官唯一的真正动力是 avoid error（不犯错），而不是把事做成——所以对他们来说，不留记录、不让人看见，比做事本身安全得多。这是理解全书白厅逻辑的一把钥匙。"
+  },
+  {
+   "anchor": "Forms are written to protect the person who is in charge",
+   "kind": "humor",
+   "title": "编者解释表格为什么难懂",
+   "text": "哈克想不通政府表格为什么总是让人看不懂，编者冷冷补了一句：表格是写来保护填表负责人的。言外之意——表格设计得越晦涩，出错时越能把责任推给填表的人，而不是制定表格的部门。编者这种一本正经说大实话的按语，是全书最稳定的笑点来源之一。"
+  },
+  {
+   "anchor": "chaps don’t like to leave other chaps out",
+   "kind": "culture",
+   "title": "chaps：白厅的「哥们儿」",
+   "text": "chap 是英国中上层男性之间随意的称呼（类似「伙计」「老兄」），在白厅和威斯敏斯特的圈子里尤其常见。伯纳德用它解释为什么公务员复印一切、抄送所有同事：表面上是「哥们儿之间不好意思漏掉谁」，实际上是谁都怕被排除在信息圈之外而担责任。"
+  },
+  {
+   "anchor": "The Treasury was rather more competent before the invention of Xerox",
+   "kind": "humor",
+   "title": "复印机毁掉了财政部",
+   "text": "Xerox（施乐）在英语里几乎成了「复印」的代名词。哈克一本正经地把财政部的低效归咎于复印机的发明：因为文件可以无限复制，官员们要读的东西暴增，于是被搞糊涂了。这种把体制问题推给一项技术发明的归因法，正是哈克式的冷幽默——读者一眼就能看出荒唐之处。"
+  },
+  {
+   "anchor": "only be revealed to their political ‘masters’",
+   "kind": "pun",
+   "title": "加了引号的 masters",
+   "text": "按宪政理论，公务员是仆人，大臣是他们的 political masters（政治主人）。哈克特意给 masters 加上引号——因为在白厅的现实里，主人和仆人的关系往往是反过来的：信息只在「绝对必要」时才给主人。引号一加，这句冠冕堂皇的官话就成了对整部小说的剧透。"
+  },
+  {
+   "anchor": "mustn’t assume that Ministers know more secrets than drivers",
+   "kind": "humor",
+   "title": "司机比大臣知道得多",
+   "text": "哈克下决心放下身段，不再假装自己比司机罗伊知道得多，还要告诉他「别以为大臣比司机掌握更多秘密」——紧接着自己补刀：其实不用我说，他早就知道了。这一章的笑点核心就在这里：在白厅，信息不是按职位高低流动的，而是按谁在走廊里、谁给谁开车流动的。"
+  },
+  {
+   "anchor": "one grapevine with even more knowledge and influence",
+   "kind": "culture",
+   "title": "白厅的「小道消息网」",
+   "text": "grapevine 指非正式的消息渠道。白厅有三张看不见的网：私人秘书的网、司机的网，以及权力最大的——各位常务次官（Permanent Secretaries）之间的网。正式文件还没送到大臣桌上，这三张网已经把消息传遍了；内阁大臣们反而信息最闭塞，因为他们彼此并不熟，只有开会和投票时才见面。"
+  },
+  {
+   "anchor": "hardly ever see each other except in Cabinet or in the Division Lobby",
+   "kind": "culture",
+   "title": "Division Lobby：投票走廊",
+   "text": "英国下议院表决时，议员不是按按钮，而是走进议场两侧的 Division Lobby（Aye 走廊或 No 走廊），由计票员清点人数。哈克说内阁同僚之间只有在开内阁会和投票走廊里才见面——一语道破英国内阁的真实状态：大臣们各管一摊、彼此提防，关系远不如常任公务员之间紧密。"
+  },
+  {
+   "anchor": "a former Permanent Secretary is always fixed up with a job",
+   "kind": "culture",
+   "title": "退休次官不会没人要",
+   "text": "在英国，常务次官退休后除了高额养老金（index-linked pension，随物价指数调整），通常还会被安排到某个公共机构挂个闲职——哈克讽刺地举了「运河与水道局」为例。这种「旋转门」是白厅心照不宣的福利：只要不闹出丑闻，高官退休后总有一份体面的去处。"
+  },
+  {
+   "anchor": "the possibility of his finding a cushy job in Brussels",
+   "kind": "culture",
+   "title": "布鲁塞尔的肥缺",
+   "text": "cushy 指轻松又报酬优厚的工作。1973 年英国加入欧洲共同体后，布鲁塞尔（共同体/欧盟总部所在地）成了英国政客和高级公务员退休后的热门去处——职位体面、薪水高、远离国内政治是非。哈克把「去布鲁塞尔」当成汉弗莱的退路，是 1980 年代英国政坛的常见说法。"
+  },
+  {
+   "anchor": "the more use he is to me the less use he is to them",
+   "kind": "humor",
+   "title": "太 loyal 就会被调走",
+   "text": "哈克发现伯纳德对自己太好，开始担心起来——不是担心别的，而是担心部门会觉得「他对大臣越有用，对我们就越没用」，然后把他调走。这是白厅的潜规则：私人秘书如果跟大臣走得太近，就会被上级视为「被驯化」，失去信任。哈克用「忠诚反成罪过」来夸伯纳德，逻辑荒诞却完全属实。"
+  },
+  {
+   "anchor": "held it away from me with my forefinger and thumb",
+   "kind": "humor",
+   "title": "像拎脏东西一样拎着杂志",
+   "text": "哈克听说《私家侦探》（Private Eye）登了自己的消息，吓得用拇指和食指捏着杂志、伸直手臂远远举着，连翻开的勇气都没有——仿佛那本杂志本身会传染瘟疫。一个堂堂内阁大臣对一本讽刺周刊怕成这样，喜剧效果全在这个夸张的动作里。"
+  },
+  {
+   "anchor": "that character reference I wrote for Dr Savundra",
+   "kind": "culture",
+   "title": "哈克的「案底」清单",
+   "text": "杂志还没翻开，哈克脑子里已经闪过三桩旧账：IOS（海外投资者服务公司，1960 年代著名的金融丑闻）、他替萨文德拉医生写的品格推荐信（萨文德拉因保险欺诈入狱），以及普尔森家的派对（约翰·普尔森是 1970 年代英国市政腐败案的核心人物）。这些都是 1970 年代英国尽人皆知的丑闻——哈克一紧张就自曝其短，偏偏自己还觉得「不敢跟伯纳德提」。"
+  },
+  {
+   "anchor": "I think it means “outstanding” .",
+   "kind": "pun",
+   "title": "egregious：夸还是骂？",
+   "text": "伯纳德说 egregious 的意思是「outstanding……在某种意义上的」（出色的、突出的），哈克听了松了口气，觉得《私家侦探》不至于这么大方。其实 egregious 在现代英语里专指「极其糟糕的、臭名昭著的」（词源是拉丁语「离开羊群的」，即异类）。伯纳德故意说得模棱两可——这是白厅式的委婉：用一个听起来像夸奖的词，传达「你完蛋了」。"
+  },
+  {
+   "anchor": "anyone actually supposes that you are a bu",
+   "kind": "pun",
+   "title": "bugger 与 bugging 的双关",
+   "text": "《私家侦探》的「bugger 笑话」玩的是 bugging（窃听）和 bugger（英国粗话「混蛋」，也指鸡奸者）的谐音双关。汉弗莱为了否认这个笑话，差点当着大臣的面把 bugger 说出口，硬生生咽了回去。英式喜剧最擅长在这种「差一点就出口」的尴尬上做文章——越不能说，越显得欲盖弥彰。"
+  },
+  {
+   "anchor": "disorganised crime too",
+   "kind": "pun",
+   "title": "「有组织犯罪」和「无组织犯罪」",
+   "text": "哈克质问汉弗莱是不是把政客说成 organised crime（有组织犯罪），汉弗莱笑着补了一句：也包括 disorganised crime（无组织犯罪）。一句话把整个政坛都装了进去：政客们既没有组织纪律，也没有道德底线。这个即兴的词形反转，是汉弗莱全书写得最刻薄、也最好笑的台词之一。"
+  },
+  {
+   "anchor": "While I was editor of Reform I wrote a leader",
+   "kind": "culture",
+   "title": "leader：报纸的社论",
+   "text": "在英国报界，leader 不指「领导者」，而是「社论」（通常代表报社立场、不署名）。哈克当大臣前是《改革》杂志的编辑，曾写社论猛烈抨击窃听和电话监听，还发起全国请愿——如今却发现自己主管着整套窃听设备。编者反复提这件事，是要让读者记住：哈克的「原则」从来都跟着职位变。"
+  },
+  {
+   "anchor": "came the inevitable answer, ‘you didn’t ask.’",
+   "kind": "humor",
+   "title": "白厅第一定律：你不问，我就不说",
+   "text": "哈克质问汉弗莱为什么不告诉他被窃听的事，汉弗莱的回答是「因为你没问」。这不是狡辩，而是文官系统的核心行为准则：向上司汇报是「有必要才给」，多嘴只会给自己惹麻烦。哈克每次都上同一个当，所以作者用「inevitable（必然的）」形容这个回答。"
+  },
+  {
+   "anchor": "expletive deleted",
+   "kind": "culture",
+   "title": "「脏话已删」：水门事件的梗",
+   "text": "[expletive deleted – Ed.] 借用的是美国水门事件调查时公布的录音文字记录：尼克松的粗口被逐字审查后以「expletive deleted」代替。编者在这里用同样手法删掉了哈克骂汉弗莱的脏话，既保持了日记的「体面」，又让读者自己脑补那个词——比直接印出来更有喜剧效果。"
+  },
+  {
+   "anchor": "for all the world like a Freudian psychoanalyst",
+   "kind": "humor",
+   "title": "弗洛伊德式的沉默",
+   "text": "哈克慷慨陈词完毕，等汉弗莱回应，汉弗莱却歪着头一言不发，像精神分析师听病人发泄一样。哈克等了很久才发现：汉弗莱根本没意识到「该他说话了」。这个比喻同时嘲笑两边：大臣像需要倾诉的神经症病人，次官像装深沉的心理医生——而且这位「医生」还会走神。"
+  },
+  {
+   "anchor": "Better than your country being invaded, Minister",
+   "kind": "pun",
+   "title": "你的隐私 vs 你的国家",
+   "text": "哈克说 my privacy was invaded（我的隐私被侵犯了），汉弗莱立刻回敬：总比你的国家被 invaded（入侵）强。同一个动词 invade，先用于个人隐私，再升格到国家安全——汉弗莱用这个偷换概念的类比，瞬间把「窃听大臣」变成了「保卫祖国」，还让哈克一时语塞。"
+  },
+  {
+   "anchor": "They were not Permanent Secretaries!",
+   "kind": "culture",
+   "title": "伯吉斯、麦克莱恩、菲尔比",
+   "text": "哈克提到三位剑桥间谍（盖伊·伯吉斯、唐纳德·麦克莱恩、金·菲尔比），他们都是英国高级公务员，却投奔了苏联。汉弗莱被戳到痛处，立刻反驳：他们不是常务次官！——仿佛只要官做到最高一级，就自动免疫了叛国。这个回答暴露了白厅精英对自身阶层的盲目自信。"
+  },
+  {
+   "anchor": "enviable intellectual suppleness and moral manoeuvrability",
+   "kind": "pun",
+   "title": "把「不可信」说成褒义词",
+   "text": "汉弗莱形容大臣拥有一系列耀眼的品质：令人羡慕的 intellectual suppleness（智识上的柔韧）和 moral manoeuvrability（道德上的机动性）。两个词听起来都是夸奖，实际意思却是「见风使舵、没有底线」。这是汉弗莱最拿手的修辞：用最高雅的形容词，说最刻薄的真话。"
+  },
+  {
+   "anchor": "selected completely at random – by Prime Ministerial whim",
+   "kind": "humor",
+   "title": "「完全随机」的三种方式",
+   "text": "汉弗莱说大臣是「完全随机」选出来的，接着一口气列出三种具体方式：首相一时兴起、酬谢来路不明的效劳、以及为了避开真正有本事、可能构成威胁的人。先说「随机」，再把最不随机的任人唯亲说出来——这种先立靶子再自己拆掉的句式，是典型的英式冷讽。"
+  },
+  {
+   "anchor": "You might almost be a civil servant yourself",
+   "kind": "humor",
+   "title": "终极赞美，还是「驯化」？",
+   "text": "汉弗莱对哈克说「你几乎可以当个公务员了」，编者立刻加注：在汉弗莱看来这大概是最高赞美，但对哈克来说，这等于在暗示他已经被「驯化」（house-trained）了。偏偏哈克最吃奉承，居然就消了气——读者看着他一步步走进圈套，笑点就落在他毫无察觉的那一刻。"
+  },
+  {
+   "anchor": "until they’ve signed a form saying that they agree to it",
+   "kind": "humor",
+   "title": "签了同意书才能窃听你",
+   "text": "汉弗莱讽刺哈克：是不是以后要窃听谁，得先请对方填张表签字同意？哈克竟然没听出这是在挖苦，还「从高处俯就」地回答：不，我的方案高级得多——成立一个两院联合专责委员会，由一名上议院法官主持，每个申请都要批，而且每两周重新申请一次。官僚主义的解药是更多的官僚程序。"
+  },
+  {
+   "anchor": "First law of political indiscretion",
+   "kind": "pun",
+   "title": "「政治不慎」第一定律",
+   "text": "indiscretion 本义是「不谨慎、轻率」，在这里却成了 leak（泄密）的体面说法。哈克说泄密前一定要先喝一杯——把蓄意泄密说成「一时失言」，仿佛只是酒后的无心之过。仿照「牛顿第一定律」式的口吻讲官场潜规则，也是作者惯用的戏仿手法。"
+  },
+  {
+   "anchor": "The Lobby was a uniquely British system",
+   "kind": "culture",
+   "title": "议会记者团（Lobby）制度",
+   "text": "编者借哈克见记者的机会，详细解释了英国特有的 Lobby 制度：约 150 名政治记者获准在议会走廊里自由接触议员和大臣，条件是自律——不得报道在走廊里看到或听到的任何事，所有吹风都不得署名（unattributable）。记者们用「自愿放弃新闻自由」换取了接触权力核心的特权，政客则借此把想放的风不露痕迹地放出去。"
+  },
+  {
+   "anchor": "sit on their bottoms in Annie’s Bar",
+   "kind": "culture",
+   "title": "Annie’s Bar：议会里的记者酒吧",
+   "text": "编者吐槽 Lobby 记者不用出去跑新闻，只需坐在 Annie’s Bar 等消息上门。Annie’s Bar 是威斯敏斯特宫内专门给记者留的酒吧，编者还补了一刀：它是宫内十三家酒吧里酒消耗量最高的——而那十三家酒吧本身就已经很能喝了。"
+  },
+  {
+   "anchor": "most budget leaks from ‘Number Eleven’",
+   "kind": "culture",
+   "title": "唐宁街 11 号：财相官邸",
+   "text": "唐宁街 10 号是首相官邸，11 号是财政大臣（Chancellor of the Exchequer）的官邸。编者说每次泄密都会成立调查组，但往往没有结果——因为大多数泄密就来自 10 号（首相府），而预算案泄密大多来自 11 号（财政部）。所谓「调查」不过是走个过场，演给公众看。"
+  },
+  {
+   "anchor": "MINISTER FIGHTS FOR PHONE-TAP SAFEGUARDS",
+   "kind": "humor",
+   "title": "自己给自己拟标题",
+   "text": "哈克在酒吧里向《每日快报》记者「泄密」，记者确认这能成一条新闻，顺口念出标题：MINISTER FIGHTS FOR PHONE-TAP SAFEGUARDS。哈克居然还有点失望，嫌不是头版——他完全忘了自己是在偷偷放风，还摆出了等表扬的架势。政治人物与记者互相喂料、彼此心照不宣的生态，全在这段对话里。"
+  },
+  {
+   "anchor": "“officially announced” or a “government spokesman”",
+   "kind": "culture",
+   "title": "英国政治新闻的「消息来源」黑话",
+   "text": "英国报纸在报道政府消息时，有一整套表明来源可靠程度的固定措辞：officially announced（官方宣布）和 a government spokesman（政府发言人）代表可以公开引用的正式口径；而「sources close to the Minister」「informed source」「unofficial spokesman」则是给匿名放风准备的不同马甲。级别越低、越含糊，说明消息来源越不方便见光。"
+  },
+  {
+   "anchor": "attribute it to a leading member of the sieve",
+   "kind": "pun",
+   "title": "「内阁要员」说成了「筛子要员」",
+   "text": "哈克说内阁 leaking like a sieve（漏得像个筛子），记者接着这个比喻问：能不能说是「筛子里的一位要员」（a leading member of the sieve）说的？说完自己也觉得不对，赶紧改口 Cabinet。这是个典型的口误式双关：把「a leading member of the Cabinet」这个新闻套话里的 Cabinet 换成了 sieve，讽刺内阁自己就是泄密的源头。"
+  },
+  {
+   "anchor": "when his Permanent Secretary is Sir Humphrey Appleby",
+   "kind": "humor",
+   "title": "「消息灵通人士」的反讽",
+   "text": "记者把哈克写成 informed source（消息灵通人士），然后笑着说：把一个顶头上司是汉弗莱·阿普尔比的人称作「消息灵通」，真是个笑话。哈克没笑，只是龇了龇牙。这句话戳中了全书的核心：哈克名义上是大臣，实际上是全白厅最蒙在鼓里的人。"
+  },
+  {
+   "anchor": "someone at MI5 knows just how boring our life is",
+   "kind": "humor",
+   "title": "安妮的反应：不是隐私，是无聊",
+   "text": "哈克以为妻子听说被窃听会和自己一样义愤填膺，安妮却觉得「丢人的是军情五处终于发现我们的日子有多无聊」。哈克满脑子是公民自由，安妮看到的却是这对夫妻的婚姻有多乏味。同一件事，两种视角一碰，笑点就出来了——而且安妮的版本显然更接近真相。"
+  },
+  {
+   "anchor": "that could bring the government down",
+   "kind": "humor",
+   "title": "「车钥匙在哪儿」能搞垮政府",
+   "text": "安妮模仿夫妻俩为车钥匙互相推诿的日常对话，然后惊呼：我的天，这能搞垮政府！她用这种极端的反讽挖苦丈夫：你们俩在家聊的跟在外面聊的一样，全是国民生产总值、公共部门借款需求、党代会日程——这种「机密」就算全录下来，也没人会有兴趣。"
+  },
+  {
+   "anchor": "Do you snore in code?",
+   "kind": "pun",
+   "title": "Do you snore in code?：间谍双关",
+   "text": "哈克压低声音说窃听者连他们「在床上」说的话都听见了，安妮故作惊讶地问：那你打呼噜是用密码打的吗？code 一语双关，既是情报人员的「密码」，又暗指夫妻床笫之间的「暗号」。哈克还浑然不觉，以为妻子在暗示什么国家大事——英式喜剧最经典的「只有一方听懂了」的双关。"
+  },
+  {
+   "anchor": "they asked her if the earth moved when she went to bed",
+   "kind": "culture",
+   "title": "Did the earth move?：性高潮的委婉语",
+   "text": "「大地有没有颤动？」是英语里形容性高潮的经典委婉语（源自海明威《丧钟为谁而鸣》）。小报问安妮和哈克上床时大地有没有颤动，安妮回答：没有，连床都没动。这句话把哈克在公众面前的脸面扫了个精光，也难怪他觉得这是妻子「有组织的抹黑行动」。"
+  },
+  {
+   "anchor": "effect of velocity of circulation on the net growth",
+   "kind": "humor",
+   "title": "蜜月里讲货币主义",
+   "text": "哈克连度蜜月的地方名字都忘了，只记得那是「你第一次给我讲货币流通速度对货币供给净增长影响的地方」。velocity of circulation（货币流通速度）是货币主义经济学的核心概念。把新婚蜜月和冷冰冰的货币公式绑在一起，既说明哈克的政治狂热，也解释了安妮为什么对他越来越不耐烦。"
+  },
+  {
+   "anchor": "Did you get that, boys?",
+   "kind": "humor",
+   "title": "对着床头灯汇报",
+   "text": "安妮转向床头灯，嘀咕了一句「都录下来了吗，小伙子们？」——她根本不信窃听已经停止，还在拿这件事挖苦丈夫。这个细节比任何解释都更有力地说明：在哈克家里，「国家大事」早就成了夫妻冷战的一部分。"
+  },
+  {
+   "anchor": "Perhaps that’s just as well",
+   "kind": "pun",
+   "title": "「像要死了一样」——那正好",
+   "text": "哈克抱怨没睡好、「感觉像要死了」（I feel like death），伯纳德压低声音对汉弗莱说：也许这样正好（Perhaps that’s just as well）。当时哈克听不懂，事后才明白伯纳德已经知道他上了暗杀名单——这句冷笑话的意思是「省得别人动手」。这是伯纳德少有的、拿上司性命开玩笑的时刻。"
+  },
+  {
+   "anchor": "the only type of ship that leaks from the top",
+   "kind": "pun",
+   "title": "「国家之船」从上往下漏",
+   "text": "编者加注：据说国家之船（ship of state，源自柏拉图、后来成为英语里指国家的固定比喻）是唯一一种「从顶部漏水」的船。字面上，船漏水都是从船底；这里说的是国家机密全从最高层往外泄。双关在于 leak 在政治语境里正是「泄密」——最高权力层既是掌舵人，也是最大的漏勺。"
+  },
+  {
+   "anchor": "generally the Civil Service way of asking me if I realised",
+   "kind": "culture",
+   "title": "官场黑话：「你考虑过全部影响吗」",
+   "text": "在白厅，大臣提出一个异想天开的方案时，公务员不会直说「你在胡说八道」，而会温和地问：Have you considered all the implications?（你考虑过所有可能的影响吗？）。哈克在这里亲自替读者翻译了这句官腔——这也是全书第一次由哈克自己点破汉弗莱的话术，说明他开始长进了。"
+  },
+  {
+   "anchor": "freedom is indivisible, whereas Ministers are expendable",
+   "kind": "humor",
+   "title": "「自由不可分割，大臣可以牺牲」",
+   "text": "还不知道自己上了死亡名单时，哈克慷慨激昂地宣称：自由不可分割，而大臣是可以牺牲的（expendable）。几分钟后听说有人要杀他，他立刻改口。这种「站着说话不腰疼」的英雄姿态，是政客最常见的毛病——作者让哈克把话说得越漂亮，随后的打脸就越响。"
+  },
+  {
+   "anchor": "Stalin didn’t write any memoirs",
+   "kind": "humor",
+   "title": "伯纳德的较真：斯大林没写过回忆录",
+   "text": "哈克引用「斯大林的回忆录」来攻击电话监听，伯纳德立刻纠正：斯大林根本没写过回忆录——他太爱保密了，生怕别人读。这句插科打诨既破坏了哈克的政治演说，又用「保密到连自己的回忆录都不写」把话题绕回了窃听和保密。伯纳德的喜剧功能就在这里：在最严肃的时刻抠最不相关的字眼。"
+  },
+  {
+   "anchor": "create a cabinet vacancy and precipitate a by-election",
+   "kind": "humor",
+   "title": "用议会术语说「你会被杀」",
+   "text": "哈克怎么都听不明白「死亡名单」是什么意思，汉弗莱只好换一套他熟悉的白厅语言：某些文件「一旦落实，将造成一个内阁席位空缺并引发一次补选」。不直接说「你会死」，而说「内阁会空出一个位置、伯明翰东区要补选」——把生死大事翻译成职位变动和选举程序，这就是文官系统的终极委婉。"
+  },
+  {
+   "anchor": "it’s always nice to be on a shortlist",
+   "kind": "pun",
+   "title": "shortlist：入围是好事？",
+   "text": "shortlist 在白厅和招聘语境里指「进入最后一轮候选名单」，通常是好事。伯纳德用它安慰哈克：至少上了名单说明他们知道你是谁。放到暗杀名单上，这个词瞬间变成了黑色幽默——而更扎心的是，哈克后来连这份「短名单」都被刷下来了。"
+  },
+  {
+   "anchor": "they do ensure that the assassin is brought to justice",
+   "kind": "humor",
+   "title": "「我们会替你抓到凶手」",
+   "text": "哈克说没人能挡住刺客的子弹，汉弗莱「安慰」他：即便侦探保护不了任何人，至少能保证在你中枪身亡之后把凶手绳之以法。逻辑上无懈可击，情感上冷血到家。这种「把最坏的结果用最平静的口气说出来」的英式冷幽默，是汉弗莱的标志性武器。"
+  },
+  {
+   "anchor": "Chin up, stiff upper lip, pull myself together",
+   "kind": "culture",
+   "title": "stiff upper lip：英国人的「硬汉脸」",
+   "text": "stiff upper lip（僵硬的上唇）是英国文化里最著名的国民 stereotype：在危险和逆境面前不表露情绪、保持镇定的克制。哈克在特别科警官面前努力演出这副硬汉姿态，好证明自己有「当官的材料」——可他心里怕得要命。"
+  },
+  {
+   "anchor": "Okay, shoot",
+   "kind": "pun",
+   "title": "「好，开枪吧」",
+   "text": "哈克强装镇定，对负责保护他的警官说：Okay, shoot（好，说吧/开枪吧）。shoot 在口语里是「说吧」，但在刚讨论完刺客和枪击的场合，这个词显然「用词不当」（unfortunate turn of phrase）。作者连哈克自己都承认这个双关煞风景——可见英式喜剧对时机和措辞的讲究。"
+  },
+  {
+   "anchor": "or else you’re a dead duck",
+   "kind": "pun",
+   "title": "dead duck：死鸭子",
+   "text": "汉弗莱赞同哈克「必须不惜一切保护民选代表」的宏论，补了一句：说得太漂亮了，不然您就是只死鸭子。dead duck 是英语习语，指「注定失败、完蛋了的人或事」。刚刚还在讨论暗杀名单，这个比喻显得格外应景——汉弗莱总有办法在恭维里藏一根针。"
+  },
+  {
+   "anchor": "I’m sure it would be best to file it",
+   "kind": "pun",
+   "title": "file：存档，还是处理掉？",
+   "text": "哈克下令把那两百二十五万人签名的请愿书销毁，「绝不能让任何人再找到它」。伯纳德回答：既然如此，我看最好还是把它存档（file it）。哈克说的是「让它消失」，伯纳德听成了「别弄丢」——公务员对「留档」的执念在这里赢了一回：东西没毁，只是进了档案柜。"
+  },
+  {
+   "anchor": "a general election had occurred between the launching and the presenting",
+   "kind": "culture",
+   "title": "自己驳回自己的请愿",
+   "text": "编者加注讲了 1965 年的真实先例：内政大臣拒绝重审蒂莫西·埃文斯冤案，而此前在野时曾为同一案件慷慨陈词、要求重审的反对党前座议员弗兰克·索斯基斯，在大选后自己当上了内政大臣。编者指出：哈克压制自己发起的请愿，并非没有先例——英国政治里，「立场随职位变」是一条老传统。"
+  },
+  {
+   "anchor": "the whole place was swarming with rozzers",
+   "kind": "culture",
+   "title": "rozzers / bluebottles：警察的俚语",
+   "text": "rozzer 是英国俚语（尤其流行于 1980 年代）里对警察的称呼；后文哈克还用了 bluebottles（蓝瓶子，既指绿头苍蝇，也戏称穿蓝制服的警察）。哈克满腹牢骚地记下这些俚语，把堂堂特别科保镖写得像一群闯进树林的乌鸦——日记体的好处就是能把这些口语原汁原味地留下来。"
+  },
+  {
+   "anchor": "we’ve chosen that table over there for the target",
+   "kind": "humor",
+   "title": "在蜜月餐厅里成了「目标」",
+   "text": "哈克和安妮好不容易想重温旧情去吃午饭，结果半个苏格兰场都跟来了。警长嫌窗边的两人桌不安全，说「我们给目标选了那边的桌子」。target（目标）是保镖的行话，但从一个大臣和妻子准备共进午餐的场合说出来，浪漫气氛瞬间变成了警匪片。"
+  },
+  {
+   "anchor": "a champagne bottle had just been opened",
+   "kind": "humor",
+   "title": "被香槟吓到钻桌子",
+   "text": "警官刚交代「听到枪声就钻到桌子底下」，哈克耳边就「砰」地一声巨响——他立刻扑到桌下。几秒钟后才尴尬地发现，那是邻桌开了瓶香槟，只好假装自己在「练习」。前面他还在大谈自由和勇气，这一扑就把所有豪言壮语都扑没了。"
+  },
+  {
+   "anchor": "almost rather be a famous man’s widow",
+   "kind": "humor",
+   "title": "安妮宁愿当寡妇",
+   "text": "哈克试图劝安妮「很快就会习惯当名人的妻子」，安妮一声不吭——哈克自己推测：她大概宁愿当名人的寡妇。这是全章最狠的一句夫妻对话：既回应了暗杀名单的黑色背景，又把安妮积压已久的怨气推到了顶点，而哈克还是用第三人称「分析」的方式写出来，浑然不觉。"
+  },
+  {
+   "anchor": "after the passing of the Freedom of Information Act, 1994",
+   "kind": "culture",
+   "title": "「1994 年信息自由法」：编者开的玩笑",
+   "text": "编者假装注明：附图是「1994 年信息自由法通过后」解密的哈克夫妇卧床照。英国直到 2000 年才真正通过《信息自由法》，所以这个年份是编的——编者在开玩笑：要是真有这样一部法律，白厅最想保密的东西（比如大臣夫妇的卧室）也会被公之于众。"
+  },
+  {
+   "anchor": "the last excuse of a desperate bureaucrat",
+   "kind": "humor",
+   "title": "记者用哈克自己的话堵他",
+   "text": "哈克拿「安全考虑」当挡箭牌拒绝请愿，记者立刻回敬：你自己说过，「安全」是走投无路的官僚最后的借口。这句话是哈克在野时写文章骂官僚的名言——如今他坐到了官僚的位置上，原话原封不动地砸回了自己脚上。"
+  },
+  {
+   "anchor": "MINISTER REJECTS HIS OWN PETITION",
+   "kind": "humor",
+   "title": "「大臣驳回自己的请愿」",
+   "text": "记者威胁要把这事写成更大的新闻：MINISTER REJECTS HIS OWN PETITION。这条标题之杀伤力在于它完全是事实——两百二十五万人签名要求限制窃听，发起人如今却把请愿书压了下来。政客最怕的不是做错事，而是做错事还被写成一条一眼就能看懂的标题。"
+  },
+  {
+   "anchor": "acute personnel establishment short-fall",
+   "kind": "humor",
+   "title": "「人员编制严重不足」",
+   "text": "汉弗莱用白厅官腔宣布撤走哈克的保镖：警方遭遇了「严重的人员编制短缺」（acute personnel establishment short-fall）。哈克第一反应居然是问「有人受伤了吗」，然后才反应过来：意思就是警力不够，所以你可以去死。把「人手不够」包装成五六个音节的官僚术语，是全书反复出现的经典笑料。"
+  },
+  {
+   "anchor": "there is a much more real and dangerous threat",
+   "kind": "culture",
+   "title": "契克斯庄园与苏联总理",
+   "text": "Chequers（契克斯庄园）是英国首相的乡间官邸，重要外宾来访时常安排在这里。1980 年代冷战背景下，苏联领导人访英被列为头号安保对象。哈克听说保镖被调去保护苏联总理，脱口而出的辩解是「他是俄国人，我是英国人！」——既孩子气，又精准地暴露了他把个人安危置于外交礼宾之上的心态。"
+  },
+  {
+   "anchor": "eliminate Hacker’s liquidation from their immediate agenda",
+   "kind": "humor",
+   "title": "一句话说五十个词的官腔巅峰",
+   "text": "伯纳德原原本本记下了汉弗莱的解释：鉴于哈克的职权范围相当模糊、他在政治核心决策中的影响力又边缘而外围，因此有理由调整行动优先级，将「对哈克实施清除」从近期议程中删除。翻译成人话只有一句：恐怖分子嫌你官太小，不值得杀。哈克没听懂，还要汉弗莱「用英语再说一遍」。"
+  },
+  {
+   "anchor": "even terrorist loonies doubt my value to the government",
+   "kind": "humor",
+   "title": "连恐怖分子都看不上他",
+   "text": "死里逃生的哈克本该高兴，却因为「连恐怖分子都怀疑我对政府的价值」而自尊受伤，决定立刻开始形象公关。哈克的荒唐在于：他在意的不是差点没命，而是自己在别人眼里不够重要。这种把面子看得比性命还重的政客心理，是作者对哈克最精准的刻画。"
+  },
+  {
+   "anchor": "Antennae, Bernard",
+   "kind": "humor",
+   "title": "「天线，伯纳德」",
+   "text": "哈克刚刚还下令把请愿书销毁，记者一逼问，他又让伯纳德把请愿书推出来展示。伯纳德一脸茫然，哈克只说了两个字：Antennae（天线）——提醒他「政治嗅觉要灵敏」。伯纳德居然一点就透，还补了一句「您是说我去拿您之前说很满意的那份请愿书？」——这孩子终于被教坏了。"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak on a country lane, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: move fast on foot, with both feet off the ground at times, caption \"RUN\". Top middle: run at full speed for a short distance, caption \"SPRINT\". Top right: run suddenly and quickly, for a short burst, caption \"DASH\". Bottom left: move with great haste, often carelessly or noisily, caption \"RUSH\". Bottom middle: move with short, quick steps, as a horse does at a slow pace, caption \"TROT\". Bottom right: move at a horse's fastest pace, with all four feet off the ground at times, caption \"GALLOP\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-run"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak in a meadow, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: push oneself off the ground with the legs, landing on both feet, caption \"JUMP\". Top middle: jump a long way or a high way, with a strong push, caption \"LEAP\". Top right: jump suddenly and lightly, as if released from a spring, caption \"SPRING\". Bottom left: jump on one foot, or in short light jumps, like a bird or a child, caption \"HOP\". Bottom middle: move with light, bouncing steps, alternating the feet, in a playful way, caption \"SKIP\". Bottom right: jump or run with long, springing strides, like a deer or a dog, caption \"BOUND\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-jump"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak on a hillside, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: drop down from a higher place, by accident or by the pull of gravity, caption \"FALL\". Top middle: let something fall, or to fall a short distance, caption \"DROP\". Top right: fall helplessly, rolling over and over, caption \"TUMBLE\". Bottom left: fall over slowly and heavily, as a tree or a tower does, caption \"TOPPLE\". Bottom middle: fall down suddenly and completely, as a building or a person gives way, caption \"COLLAPSE\". Bottom right: go down slowly below the surface of water or into something soft, caption \"SINK\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-fall"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak standing in a lane, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: change the direction in which one faces or moves, caption \"TURN\". Top middle: turn a part of the body sharply, or to wind something round, caption \"TWIST\". Top right: turn round and round quickly, with a wide, sweeping motion, caption \"WHIRL\". Bottom left: turn rapidly on one point, like a top, caption \"SPIN\". Bottom middle: turn round suddenly, or to turn about in a circle, as birds do in the air, caption \"WHEEL\". Bottom right: move back and forth from a fixed point, or to turn sharply on a curve, caption \"SWING\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-turn"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak on a road with a signpost, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: move from one place to another, caption \"GO\". Top middle: move towards the speaker or the place being talked about, caption \"COME\". Top right: go away from a place or a person, caption \"LEAVE\". Bottom left: come nearer to something, caption \"APPROACH\". Bottom middle: move back, away from an enemy or a danger, caption \"RETREAT\". Bottom right: disappear suddenly and completely, caption \"VANISH\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-go"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round hobbit's hands and arms, with a short sword, a ring and a sack, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: keep something in the hand or the arms, or to keep it in place, caption \"HOLD\". Top middle: take hold of something firmly, with the hand or with the mind, caption \"GRASP\". Top right: hold something very tightly, caption \"GRIP\". Bottom left: hold tightly, as if afraid of losing it, caption \"CLUTCH\". Bottom middle: take hold of something suddenly and forcefully, caption \"SEIZE\". Bottom right: take something quickly and roughly, with a sudden movement, caption \"SNATCH\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-hold"
+  }
+ ]
+}

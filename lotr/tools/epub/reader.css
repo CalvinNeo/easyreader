@@ -1,0 +1,391 @@
+/* The Fellowship of the Ring — interactive study edition.
+
+   The text of the book carries no font, size or colour: the reading app's font,
+   text size and theme apply to it. Only the two panels (the word card and the
+   map) bring their own colours, so that they read the same on every theme. */
+
+:root { color-scheme: light dark; }
+
+button { font: inherit; color: inherit; }
+
+h1 { margin: 0 0 0.4em; font-size: 1.5em; font-weight: 600; line-height: 1.25; }
+h2 { margin: 1.6em 0 0.6em; font-size: 1.1em; font-weight: 600; page-break-after: avoid; break-after: avoid; }
+
+p { margin: 0 0 0.9em; text-align: left; -webkit-hyphens: auto; hyphens: auto; }
+
+.chapter-head { margin: 1.2em 0 2em; text-align: center; page-break-after: avoid; break-after: avoid; }
+.kicker { margin: 0 0 0.4em; font-size: 0.75em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+.chapter-stats { margin: 0; font-size: 0.75em; opacity: 0.7; }
+
+/* The button only shows when the script runs; without it there is nothing to open. */
+#mapsBtn { display: none; }
+html[data-js] #mapsBtn {
+  display: inline-block;
+  margin-top: 0.9em;
+  padding: 0.4em 1.1em;
+  border: 1px solid rgba(128, 128, 128, 0.7);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.82em;
+  cursor: pointer;
+}
+
+/* A badge after a sentence opens a note on the culture or the humour of the passage. It only
+   shows when the script runs; without it there is nothing to open. */
+.note-badge { display: none; }
+html[data-js] .note-badge {
+  display: inline-block;
+  margin: 0 0.15em;
+  padding: 0 0.55em;
+  border: 1px solid #0f766e;
+  border-radius: 999px;
+  background: transparent;
+  color: #0f766e;
+  font-size: 0.62em;
+  line-height: 1.75;
+  vertical-align: 0.14em;
+  cursor: pointer;
+}
+.note-kind { margin: 0 0 4px; color: #0f766e; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; }
+.note-title { margin: 0 0 6px; font-size: 1.05em; font-weight: 600; line-height: 1.3; }
+.note-text { margin: 0; font-size: 0.92em; line-height: 1.6; }
+
+/* The pictures the cards can show sit at the top of the page, out of sight, so that the
+   reading app loads them with the page; the script moves them into the card or the map. */
+.pics { display: flex; flex-wrap: wrap; gap: 2px; max-height: 64px; margin: 0.8em 0 0; overflow: hidden; }
+.pics img { display: block; width: 44px; height: 30px; object-fit: cover; }
+.pics.done { display: none; }
+.diag-here { margin: 0 0 8px; font-size: 0.62em; line-height: 1.35; text-align: left; color: #b3261e; }
+.diag-pic { margin: 1em 0 0; }
+.diag-pic img { width: 60%; height: auto; }
+.diag-pic figcaption { font-size: 0.7em; opacity: 0.8; }
+
+/* The diagnostic build writes what it finds on the screen into this line. */
+.diag { margin: 0.9em 0 0; font-size: 0.68em; line-height: 1.4; text-align: left; opacity: 0.85; }
+
+.verse, .quote { margin: 0.9em 0 1em; }
+.ln { display: block; }
+.ln.brk { margin-top: 0.8em; }
+
+.note {
+  margin: 0.4em 0 1.1em;
+  padding-left: 0.8em;
+  border-left: 3px solid rgba(128, 128, 128, 0.35);
+  font-size: 0.85em;
+}
+.note .star { margin-right: 0.3em; }
+
+.break { margin: 1.3em 0; text-align: center; letter-spacing: 0.5em; opacity: 0.65; }
+
+figure { margin: 1.4em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure img { max-width: 100%; height: auto; }
+img.rune { height: 1em; width: auto; margin: 0 1px; vertical-align: -0.14em; }
+sup.fn { font-size: 0.7em; font-weight: 700; }
+
+/* ---------- the front page ---------- */
+
+.zh { display: block; margin-top: 0.15em; opacity: 0.75; }
+.front h1 { text-align: center; margin-bottom: 0.2em; }
+.front .sub { margin: 0 0 1.6em; text-align: center; opacity: 0.7; }
+.front ul { margin: 0 0 1em; padding-left: 1.2em; }
+.front li { margin: 0 0 0.9em; }
+.front h2 { margin-top: 1.8em; }
+.front p { margin: 0 0 0.8em; }
+
+/* ---------- words ---------- */
+
+/* The padding gives a finger a little more to hit; on an inline box it moves nothing. */
+.w { border-radius: 3px; }
+html[data-js] .w { padding: 0.2em 0.08em; cursor: pointer; }
+html[data-js] .w.lore { text-decoration: underline dotted #2a9d8f; }
+html[data-js] .w.nuance { text-decoration: underline dashed #c68a2e; }
+.w.on { background: rgba(255, 190, 0, 0.38); }
+
+/* ---------- the panels: the word card and the map ---------- */
+
+/* The panel is a child of this wrapper, which sits around the word that opened it. */
+.pop-anchor { position: relative; }
+
+.pop, .map-inner {
+  color: #1f2328;
+  background-color: #fffdf8;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 0.92em;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: left;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.pop {
+  position: absolute;
+  z-index: 60;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6dfd2;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+.pop[hidden] { display: none; }
+
+/* Without the top layer a panel is still lifted into a layer of its own, above the text. */
+.layered { z-index: 2147483647; will-change: transform; }
+
+/* The parts of the page that a panel covers are put out of sight while it is open; the rest of
+   the page stays as it is. A reading app may paint the text of the page over anything that is
+   merely positioned above it, and the words under the panel are the only ones that could. */
+.under { visibility: hidden; }
+.pop-body { overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 12px 16px 14px; }
+
+.x-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* Above the scrolling body of the card: that body is a layer of its own (momentum scrolling
+     makes it one) and would otherwise cover this button and take every tap on it. */
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #6b7280;
+  font-size: 1em;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.card-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 0 30px 8px 0; }
+.card-word, .card-def, .card-sec .title, .nuance-line b, .compare li b {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+}
+.card-word { font-size: 1.45em; font-weight: 600; line-height: 1.2; }
+.card-lemma { color: #6b7280; font-size: 0.78em; }
+.card-pos {
+  margin-left: auto;
+  padding: 1px 9px;
+  border: 1px solid #8c2f39;
+  border-radius: 999px;
+  color: #8c2f39;
+  font-size: 0.68em;
+  white-space: nowrap;
+}
+.card-def { margin: 0 0 8px; font-size: 1.02em; }
+.pop .zh, .map-inner .zh { display: block; margin-top: 2px; color: #6b7280; font-size: 0.94em; opacity: 1; }
+.card-def.zh { margin: -4px 0 8px; font-family: inherit; font-size: 0.9em; }
+.title.zh { margin: -2px 0 6px; font-size: 0.9em; font-weight: 500; }
+.card-rows { display: grid; gap: 8px; margin: 0 0 2px; }
+.card-row { font-size: 0.86em; }
+.card-row dt { margin-bottom: 1px; color: #6b7280; font-size: 0.76em; letter-spacing: 0.05em; text-transform: uppercase; }
+.card-row dd { margin: 0; }
+
+.card-sec { margin-top: 12px; padding-top: 10px; border-top: 1px solid #e6dfd2; }
+.card-sec h3 { margin: 0 0 6px; color: #6b7280; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.card-sec.lore h3 { color: #0f766e; }
+.card-sec.nuance h3 { color: #7a4b12; }
+.card-sec .title { margin: 0 0 6px; font-size: 1.02em; font-weight: 600; }
+.card-sec p { margin: 0 0 6px; font-size: 0.9em; }
+.card-sec figure { margin: 8px 0; text-align: left; }
+.card-sec figure .nuance-pic { border: 1px solid #e6dfd2; border-radius: 8px; background-color: #fff; background-repeat: no-repeat; background-size: 100% 100%; }
+.card-sec figcaption { margin-top: 5px; color: #6b7280; font-size: 0.7em; line-height: 1.4; }
+.nuance-line { margin: 0 0 8px; padding: 8px 10px; border-radius: 8px; background-color: #f6ecd9; font-size: 0.9em; }
+.compare { display: grid; gap: 6px; margin: 6px 0 0; padding: 0; list-style: none; font-size: 0.84em; }
+.compare li { display: grid; grid-template-columns: minmax(5.5em, max-content) 1fr; gap: 10px; }
+.compare li b { font-weight: 600; }
+details.more { margin-top: 8px; }
+details.more summary { padding: 6px 0; color: #7a4b12; font-size: 0.82em; cursor: pointer; }
+
+.btn {
+  min-height: 40px;
+  padding: 9px 14px;
+  border: 1px solid #e6dfd2;
+  border-radius: 10px;
+  background-color: #fffdf8;
+  color: #1f2328;
+  font-size: 0.82em;
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.5; cursor: default; }
+
+.card-sec figure.mini { margin: 10px 0 4px; }
+.mini-view { position: relative; overflow: hidden; padding-top: 62.5%; border: 1px solid #e6dfd2; border-radius: 10px; background-color: #fff; background-repeat: no-repeat; }
+.mini-pin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -9px 0 0 -9px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #b3261e;
+  box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.mini figcaption { margin-top: 6px; color: #6b7280; font-size: 0.72em; line-height: 1.4; }
+.mini figcaption .zh { display: inline; margin-left: 6px; }
+.mini figcaption .approx { display: block; }
+.mini .btn { margin-top: 8px; }
+
+.map-overlay {
+  position: absolute;
+  z-index: 70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* No dimming: the page's text is put out of sight while a panel is open, so there is nothing
+     left to dim — and a panel that fails to show must not leave a black screen behind. */
+  background: transparent;
+}
+.map-overlay[hidden] { display: none; }
+.map-inner {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 900px;
+  max-height: 760px;
+  min-height: 0;
+  overflow: hidden;
+  padding: 12px 14px;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+/* Not positioned: the close button is absolutely positioned and takes its box from the nearest
+   positioned ancestor — a positioned head would move the close button onto the tabs. */
+.map-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: none; margin: 0 34px 8px 0; }
+.sheet-title { margin: 0; font-size: 1.05em; font-weight: 600; }
+.map-tabs { margin-left: auto; }
+.seg { display: inline-flex; overflow: hidden; border: 1px solid #e6dfd2; border-radius: 10px; }
+.seg button { min-height: 36px; padding: 6px 10px; border: 0; background: transparent; font-size: 0.8em; cursor: pointer; }
+.seg button[aria-pressed="true"] { background-color: #8c2f39; color: #fffdf8; }
+
+.map-stage {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 150px;
+  overflow: hidden;
+  border: 1px solid #e6dfd2;
+  border-radius: 10px;
+  background: #fff;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.map-stage.dragging { cursor: grabbing; }
+.map-canvas { box-sizing: border-box; padding: 16px; will-change: transform; }
+.map-fig { position: relative; background-color: #fff; background-repeat: no-repeat; background-size: 100% 100%; }
+.map-failed { margin: 16px; color: #b3261e; }
+
+.pin { position: absolute; width: 32px; height: 32px; margin: -16px 0 0 -16px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.pin::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -6px 0 0 -6px;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  background: #4b5563;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.pin.here::before { background: #b3261e; }
+.pin.alt::before { border-color: #4b5563; background: #fff; }
+.pin.alt.here::before { border-color: #b3261e; }
+.pin.edge::before { border-radius: 2px; }
+.pin.on { z-index: 2; }
+.pin.on::before {
+  width: 16px;
+  height: 16px;
+  margin: -10px 0 0 -10px;
+  border-color: #fff;
+  background: #b3261e;
+  box-shadow: 0 0 0 4px rgba(179, 38, 30, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+.pin.on::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  margin-left: 2px;
+  transform: translateY(-50%);
+  padding: 1px 6px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2328;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.pin.on.left::after { left: auto; right: 100%; margin-left: 0; margin-right: 2px; }
+
+.map-tools { position: relative; z-index: 3; display: flex; align-items: center; gap: 8px; flex: none; margin-top: 8px; }
+.map-tools .btn { min-width: 44px; padding: 6px 12px; font-size: 1em; line-height: 1; }
+.map-count { margin-left: auto; color: #6b7280; font-size: 0.72em; }
+.map-below { flex: 0 1 auto; min-height: 0; max-height: 44%; margin-top: 4px; overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.place-card h3 { margin: 0 0 2px; font-size: 1.02em; }
+.place-card p { margin: 0 0 4px; font-size: 0.88em; }
+.place-card p.title.zh { margin: 0 0 4px; }
+.place-card p.place-note { color: #6b7280; font-size: 0.76em; }
+.place-links, .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px; }
+.chip {
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid #e6dfd2;
+  border-radius: 999px;
+  background-color: #fffdf8;
+  color: #1f2328;
+  font-size: 0.78em;
+  cursor: pointer;
+}
+.chip[aria-pressed="true"] { border-color: #8c2f39; background-color: #8c2f39; color: #fffdf8; }
+.map-label { margin: 10px 0 2px; color: #6b7280; font-size: 0.68em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.map-none { margin: 2px 0 0; color: #6b7280; font-size: 0.8em; }
+.map-credit { margin: 10px 0 0; color: #6b7280; font-size: 0.66em; line-height: 1.45; }
+
+/* A panel in the top layer is a dialog: it is placed against the page, not against the text. */
+dialog.pop, dialog.map-overlay {
+  position: fixed;
+  right: auto;
+  bottom: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  max-width: none;
+  max-height: none;
+}
+dialog.pop { border: 1px solid #e6dfd2; }
+/* Opening a panel moves the focus into it; no focus ring is drawn for that. */
+dialog.pop:focus, dialog.map-overlay:focus, .pop :focus, .map-inner :focus { outline: none; }
+/* A closed dialog is not shown: the panel's own display would keep it on the page. */
+dialog.pop:not([open]), dialog.map-overlay:not([open]) { display: none; }
+dialog.pop.dark { border-color: #2c313a; }
+dialog.pop::backdrop, dialog.map-overlay::backdrop { background: transparent; }
+
+/* ---------- the dark theme: the script puts the class on the panels when the reader's theme is dark ---------- */
+
+.dark, .dark .btn, .dark .chip { color: #e7e9ee; background-color: #1c1f26; }
+.pop.dark { border-color: #2c313a; }
+.dark .x-close, .dark .card-lemma, .dark .zh, .dark .card-row dt, .dark .card-sec h3, .dark .card-sec figcaption,
+.dark .mini figcaption, .dark .map-count, .dark .place-card p.place-note, .dark .map-label, .dark .map-none, .dark .map-credit { color: #9aa3b2; }
+.dark .card-pos { border-color: #e79299; color: #e79299; }
+.dark .note-badge, .dark .note-kind { border-color: #6fc7b8; color: #6fc7b8; }
+.dark .card-sec.lore h3 { color: #6fc7b8; }
+.dark .card-sec.nuance h3, .dark details.more summary { color: #e2b872; }
+.dark .nuance-line { background-color: #2e2718; }
+.dark .card-sec, .dark .card-sec figure img, .dark .btn, .dark .mini-view, .dark .seg, .dark .map-stage, .dark .chip { border-color: #2c313a; }
+.dark .seg button[aria-pressed="true"], .dark .chip[aria-pressed="true"] { border-color: #e79299; background-color: #e79299; color: #1c1f26; }

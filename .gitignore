@@ -1,0 +1,69 @@
+# 系统文件与虚拟环境
+.DS_Store
+.venv/
+.venv-llm/
+
+# 小说原文与成书产物
+*.pdf
+*.epub
+
+# 临时目录
+build/
+
+# ---- 《哈利·波特与魔法石》----
+# 从 PDF 到文本格式小说的链路（代码与工作数据）
+harry-potter-1/pipeline/
+harry-potter-1/sample/
+harry-potter-1/tools/check_notes.py
+harry-potter-1/tools/eval_alignment.py
+# 链路的工作数据；注释源数据（notes/、glossary.json、disc.json、variants.json）要提交
+harry-potter-1/data/dict/
+harry-potter-1/data/raw/
+harry-potter-1/data/work/
+# 其它产物：安卓 App、APK、网页版外壳；没用上的底纹与重画地图
+harry-potter-1/android/
+harry-potter-1/dist/
+harry-potter-1/app/index.html
+harry-potter-1/app/css/
+harry-potter-1/app/js/
+harry-potter-1/app/img/fill/
+harry-potter-1/app/img/map/hogwarts_grounds_clean.jpg
+
+# ---- 《哈利·波特与密室》----
+# 从 PDF 到文本格式小说的链路（代码与工作数据）；注释源数据（notes/、glossary.json、disc.json、variants.json）要提交
+harry-potter-2/pipeline/
+harry-potter-2/data/dict/
+harry-potter-2/data/raw/
+harry-potter-2/data/work/
+harry-potter-2/tools/check_notes.py
+harry-potter-2/tools/eval_alignment.py
+
+# ---- 《魔戒》----
+# 从 PDF 到文本格式小说的链路（代码与工作数据）；注释源数据与写它们的脚本要提交
+lotr/source/
+lotr/data/raw/
+lotr/tools/annotate.py
+lotr/tools/build.py
+lotr/tools/check_ingest.py
+lotr/tools/check_lore.py
+lotr/tools/ingest.py
+lotr/tools/lexicon.py
+lotr/tools/textsplit.py
+lotr/tools/dev/
+# 网页版外壳
+lotr/app/index.html
+lotr/app/sw.js
+lotr/app/manifest.webmanifest
+lotr/app/css/
+lotr/app/js/
+
+# ---- 《是，大臣》----
+# 从 PDF 到文本格式小说的链路（代码与工作数据）；注释源数据与词表要提交
+ym/source/
+ym/data/raw/
+ym/tools/annotate.py
+ym/tools/build.py
+ym/tools/ingest.py
+ym/tools/lexicon.py
+ym/tools/lore.py
+ym/tools/textsplit.py

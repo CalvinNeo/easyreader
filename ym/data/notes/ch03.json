@@ -1,0 +1,305 @@
+{
+  "chapter": 3,
+  "notes": [
+    {
+      "anchor": "first-class compartment is full of people reading The Times",
+      "kind": "culture",
+      "title": "头等车厢里的报纸等级",
+      "text": "英国报纸的等级在头等车厢里一目了然：《泰晤士报》是建制派的老牌大报，《每日电讯报》偏保守，《金融时报》给商界看，都是所谓 quality papers；哈克手里那份《每日邮报》则是发行量巨大的大众小报。满车厢的体面人今天偏偏都在读骂他的那份报纸——不用一句评论，阶层和尴尬一起写出来了。"
+    },
+    {
+      "anchor": "as if my suggested figures were an utterly outrageous overestimate",
+      "kind": "humor",
+      "title": "「四百万」的安慰",
+      "text": "哈克问《每日邮报》一天卖多少份，猜「两百万？三百万？」，伯纳德先是一副「您太夸张了」的口气，然后不情愿地报出「四百万」——比他的上限还高。哈克立刻自我安慰：那么只有一千两三百万人读过，而且「他们的读者很多不识字」。这是哈克式自欺的标准动作：用一个阶级优越感的玩笑，把一个坏消息在账面上化解掉。"
+    },
+    {
+      "anchor": "said Sir Humphrey coldly, after a brief pained silence",
+      "kind": "humor",
+      "title": "Abundantly：冷面回话",
+      "text": "哈克终于爆发，连喊三个 Yes，还用了 sodding、bloody 这样的粗话。汉弗莱先给他一段「痛苦的沉默」，再冷冷答一句 Abundantly, Minister——「清楚得很，大臣」。他一个字也没有反驳，却用停顿和语调把「我听清了您的措辞，并且不赞成」表达得滴水不漏。这就是白厅的礼貌武器：同意内容，同时惩罚态度。"
+    },
+    {
+      "anchor": "Twenty-three thousand administrators, all to administer other administrators",
+      "kind": "humor",
+      "title": "管理管理员的人",
+      "text": "哈克猜自己部门有两三千人，实际是两万三千。他的第一反应是把这个数字读成一句绕口令：两万三千个行政官，全都是用来管理别的行政官的。笑点在于这个部门叫「行政事务部」——它的工作就是行政本身，于是人越多就越显得名正言顺。哈克还没意识到，这个绕口令就是白厅的运行原理。"
+    },
+    {
+      "anchor": "We are the experts",
+      "kind": "humor",
+      "title": "「我们才是专家」",
+      "text": "汉弗莱反对设立「官僚监督办公室」，理由是公众根本不懂什么叫浪费公款——「我们才是专家」。这是一句不打自招的实话：公务员最懂浪费，因为那是他们的专业。哈克立刻笑着要求「把这句话写成书面」，汉弗莱马上改口。整章的喜剧结构就靠这类瞬间：汉弗莱每隔几分钟就说出自己的真实立场，然后又假装没说。"
+    },
+    {
+      "anchor": "I am fully seized of your requirements",
+      "kind": "humor",
+      "title": "seized of：听见了，不办",
+      "text": "I am seized of 是白厅公文里的固定套语，字面是「我已充分掌握您的要求」，实际含义接近「我听见了」。汉弗莱说完还加一句「我这就去推动」，然后什么也不会发生。哈克当时以为得到了承诺，读者却已经学会：越是完整的官腔，越是没有承诺；真正的拒绝从来不需要说「不」。"
+    },
+    {
+      "anchor": "like asking an alcoholic to blow up a distillery",
+      "kind": "humor",
+      "title": "让酒鬼炸酒厂",
+      "text": "弗兰克说，让汉弗莱去精简公务员，等于让一个酒鬼去炸掉一家酿酒厂。比喻的笑点全在错位：酒鬼对酒厂的感情是占有，不是憎恨；同样，汉弗莱对编制的感情也是占有。弗兰克用一句话把「请官僚机构自我削减」这个想法的荒谬性讲透，比任何数字都有效。"
+    },
+    {
+      "anchor": "I am merely aghast that it has got out",
+      "kind": "humor",
+      "title": "aghast：惊讶的是走漏",
+      "text": "伯纳德报告说，有位地区总监自己省下了三千二百万英镑。汉弗莱在备忘录里写道：他并不反对省钱，他只是「对这件事传出去感到 aghast（震惊）」。同一句话前面伯纳德也用过，用来表示「我不知情」；在这里却表示「我知道，只是不该让你们知道」。一个词在两个人嘴里各有一层意思，公务员的真实动机就这样被同一个词漏了出来。"
+    },
+    {
+      "anchor": "measure success by the size of our staff",
+      "kind": "humor",
+      "title": "预算越大越成功",
+      "text": "汉弗莱给伯纳德上课：企业用利润衡量成败，公务员不赚钱也不亏钱，所以「我们用编制和预算的大小来衡量成功」。逻辑荒谬却完全自洽，而且正是白厅的真实激励结构——省钱的部门会被削减，扩编的部门才受重视。他还觉得伯纳德没在公务员学院学过这条「整个制度的基石」是可耻的。"
+    },
+    {
+      "anchor": "it is their substitute for achievement",
+      "kind": "humor",
+      "title": "活动代替成就",
+      "text": "汉弗莱解释为什么不能不让大臣 panic：政客喜欢惊慌，需要活动，「那是他们用来代替成就的东西」。这是全章最刻薄的一句诊断：大臣忙得团团转，恰恰因为他们什么都没做成。哈克读到这里毫无反应——他正忙着搞一场「经济运动」，正是这句话的活样本。"
+    },
+    {
+      "anchor": "I offered the following possibilities",
+      "kind": "humor",
+      "title": "七种「其实没省钱」",
+      "text": "有人真省下了三千二百万，汉弗莱教伯纳德怎么向大臣解释这笔钱「不算数」：换了记账方法、重新划了辖区、只是纸面节余、工程延期所以明年会超支……一共七条，像菜谱一样整齐。荒诞之处在于：一个部门要花七种说法，才能把一件好事说成坏事；而这七条每一条都可能是真的。"
+    },
+    {
+      "anchor": "the designated office for the new Commission on the Environment",
+      "kind": "humor",
+      "title": "给新委员会预留的楼",
+      "text": "弗兰克拿出一份「人少楼大」的清单，第一栋 Chadwick House 就被汉弗莱挡回：这楼现在确实用得少，但它是「环境委员会」的指定办公地点，而且「等人员全部搬进来，还不知道够不够大」。这个委员会还没成立，编制已经先占了地方。哈克觉得「这很合理」，读者却看得见：每一栋空楼都有一份尚未存在的机构等着它。"
+    },
+    {
+      "anchor": "bad enough, without anarchy to make it even worse",
+      "kind": "humor",
+      "title": "毁灭已经够糟，别再加无政府",
+      "text": "汉弗莱解释为什么要保留地下应急总部：国家被摧毁了，政府也不能停摆——「毁灭已经够糟了，别再添上无政府状态」。这是典型的英式低调陈述：把核战后的世界说成一件「有点麻烦」的事，语气越轻描淡写，灾难的规模就越显得巨大。哈克完全没接住这个层级，只担心起「一堆叛逆的灰烬」。"
+    },
+    {
+      "anchor": "show great political courage for the government to sack staff",
+      "kind": "humor",
+      "title": "「政治勇气」是白厅的威胁",
+      "text": "汉弗莱提醒哈克：裁掉 Sunderland 那九十个人「会显示政府的政治勇气」——而 Sunderland 既是萧条地区，又是边缘选区。翻译过来就是：您要是敢裁，我就把罢工和丢选区的责任都记在您头上。「勇气」在白厅的词典里从来是反话，指的是「这件事千万别做」。哈克还觉得汉弗莱提醒得很够意思。"
+    },
+    {
+      "anchor": "At this moment, I have high hopes",
+      "kind": "humor",
+      "title": "此刻我很有希望",
+      "text": "哈克批准了汉弗莱的「以身作则」方案：撤掉公务车、司机、办公家具、酒柜和一半私人办公室人员，理由是「榜样的力量不可估量」，还能换来头版头条。日记写到这里，他真诚地写下「此刻我很有希望」。读者却已经在下一则日记里看到这场运动如何以罢工和头条丑闻收场——这种「当事人满怀信心、结果早已注定」的反讽，是哈克日记的固定结构。"
+    },
+    {
+      "anchor": "I’ve got rid of it",
+      "kind": "humor",
+      "title": "「我把它撤了」",
+      "text": "哈克深夜回到家，得意地告诉安妮：公务车、司机、家具、酒柜都没了。安妮的第一反应是「你被撤职了吧」——在她的经验里，只有丢了官的人才会一夜之间失去这些排场。哈克觉得这是「荒唐的惊慌结论」，读者却知道安妮的直觉方向是对的：他确实在一步步丢掉自己的权力工具，而且是自己亲手丢的。"
+    },
+    {
+      "anchor": "it was the Business Efficiency Conference",
+      "kind": "humor",
+      "title": "迟到的效率大会",
+      "text": "哈克为「经济运动」砍掉了一半私人办公室人员，结果当天早上就迟到一个半小时，去主持的偏偏是「商业效率大会」。更妙的是，因为取消了清洁工夜班，他只能在吸尘器声中对着伯纳德喊完整周的日程。削减的每一样东西都立刻以最丢脸的方式证明了自己的用处。"
+    },
+    {
+      "anchor": "spoken like this to a total stranger",
+      "kind": "humor",
+      "title": "对陌生人说实话",
+      "text": "哈克以为来人是东北区人力规划主任 Brough 的副手，于是把心里话全说了：工会协商只是走过场，工会分子「死脑筋、笨得像两块短木板」，还爱抢会员、上电视、藏不住话。他事后问自己「怎么能对一个陌生人说这些」。笑点在于：全场唯一不能听这番话的人，正是唯一听到的人。"
+    },
+    {
+      "anchor": "These measures cannot be taken by non-people",
+      "kind": "humor",
+      "title": "「非人」干不了活",
+      "text": "报纸刚说哈克在给部门增员，汉弗莱的解释是：您要全面调查、要数据、要图表，这些事「不能由非人来做」——要干活就得雇人。哈克为省钱而启动的运动，最终以增加四百个岗位告终；连他最得意的「官僚监督办公室」也要再添四百人。这不是帕金森定律的推论，而是它的现场演示。"
+    },
+    {
+      "anchor": "A government press release, in fact",
+      "kind": "humor",
+      "title": "「这叫政府新闻稿」",
+      "text": "哈克抗议说，宣布「裁掉八百个岗位」是造假、是在数字上做手脚、是在蒙蔽公众——那些岗位从来没人上过班。汉弗莱答：「这叫政府新闻稿。」一句话把全章的账结清：哈克花了一个月想做一个诚实的大臣，最后签字发布的正是他刚才指认的那类东西。他点了头，还觉得自己在实践「可能性的艺术」。"
+    },
+    {
+      "anchor": "saving money irresponsibly all over the place",
+      "kind": "humor",
+      "title": "「不负责任地」省钱",
+      "text": "汉弗莱最恐惧的不是浪费，而是有人真的省钱：「要是人人都这样不负责任地到处省钱，那还得了？」这句话把「省钱」和「不负责任」捆在一起，暴露出整套激励制度的底牌——省钱会减少下一年 PESC 评审时部里能拿到的预算，等于自断后路。伯纳德想省钱，在汉弗莱眼里是需要纠正的错误。"
+    },
+    {
+      "anchor": "actually going to slim down the Civil Service",
+      "kind": "humor",
+      "title": "问了一圈，答案还是茶 ladies",
+      "text": "整章结尾，哈克终于问出那个根本问题：公务员到底怎么精简？汉弗莱停了一下，给出和一个月前一模一样的答案：「大概可以裁掉一两个茶 lady。」茶 lady 是白厅里端茶倒水的女工，地位最低、人数最少、却人人看得见。整场「经济运动」从这句话出发，绕了罢工、头条、八百个岗位一圈，又回到同一个茶杯——官僚机构的答案永远不变。"
+    },
+    {
+      "anchor": "serve in the Inland Revenue than the Royal Navy",
+      "kind": "culture",
+      "title": "税务局比海军人多",
+      "text": "《每日邮报》那条攻击哈克的材料说：英国国内税务局（Inland Revenue，负责征税的部门）的人数比皇家海军还多。1980 年代英国所得税负担沉重，税务局扩编是政治敏感话题；报纸顺势推出那句俏皮话：政府大概认为「税是最好的国防」。哈克读到这里，伯纳德点头证实了数字——这条新闻的杀伤力在于它把「官僚膨胀」换成了人人都懂的海军对比。"
+    },
+    {
+      "anchor": "making a new Minister see things their way",
+      "kind": "culture",
+      "title": "house-training：驯化大臣",
+      "text": "编者注点破了白厅最重要的一条行规：让新大臣按公务员的方式看问题，术语叫 house-training（字面是「训练宠物在家排便」）。大臣被驯化到自动从公务员角度看一切，就叫 gone native——这个词原指殖民地官员「土著化」，反过来用在大臣身上。弗兰克骂哈克「已经被驯化了」，汉弗莱则把它当夸奖。理解这两个词，就理解了大臣与常务次官之间的真实关系。"
+    },
+    {
+      "anchor": "Organisation and Method Study",
+      "kind": "culture",
+      "title": "O & M：效率研究",
+      "text": "O & M（Organisation and Method，组织与方法研究）是英国公务员体系里专门「查流程、减冗员」的效率工具。哈克一听就抓住了这根救命稻草，结果汉弗莱淡淡地说：去年做过一次，结论是「还需要增加五百人」。工具本身没有立场，握在谁手里就为谁服务——这是哈克在整本书里反复学不会的一课。"
+    },
+    {
+      "anchor": "merely exists to implement legislation that is enacted by Parliament",
+      "kind": "culture",
+      "title": "「我们只是执行议会立法」",
+      "text": "汉弗莱为编制膨胀辩护：公务员「只是执行议会通过的法律」，只要议会不断立法管制社会生活，公务员就必须增加。这句话是白厅最常用的免责公式：把责任全部推给民选议员，自己只是被动执行。它同时也是一句实话——1980 年代英国政府职能扩张确实带来了行政人员增长。哈克作为立法者之一，反而被自己的立法成果堵住了嘴。"
+    },
+    {
+      "anchor": "which we found in the DAA Personnel Files at Walthamstow",
+      "kind": "culture",
+      "title": "Walthamstow 的档案",
+      "text": "编者说，汉弗莱这份备忘录是在 Walthamstow 的部门人事档案里找到的。往下几页哈克就会被告知：Walthamstow 的 Ladysmith 大楼「完全空着」，而且是「绝密」，问起来只得到一句「安全原因，无可奉告」。编者把档案的存放地点写在这里，读者难免会想到：所谓七层绝密大楼，多半就是放档案的地方。"
+    },
+    {
+      "anchor": "BL measured its failure by the size of its losses",
+      "kind": "culture",
+      "title": "British Leyland：亏损即成绩",
+      "text": "汉弗莱说英国莱兰汽车公司（British Leyland）用利润衡量成败，编者冷冷补一句：更准确地说，BL 是用亏损的规模衡量失败。BL 由几家英国汽车公司合并而成、1975 年被国有化，1980 年代靠政府巨额补贴维持，直接目的是保住西米德兰兹的就业——它成了「国家花钱买就业」的代名词。编者这种「补充更正」式的冷面脚注，是全书最稳定的笑点来源之一。"
+    },
+    {
+      "anchor": "The average Minister lasts less than eleven months",
+      "kind": "culture",
+      "title": "大臣平均待不满十一个月",
+      "text": "这是白厅权力关系的核心数字：大臣是政客，随内阁改组而来去，书中说平均任期不到十一个月；常务次官是常任公务员，可以在这个位置上待十年以上。哈克以为自己是部门的老板，实际上他只是流水线上的一任过客，而汉弗莱是固定资产。理解这个时间差，就理解了为什么公务员对大臣的「指示」永远有耐心。"
+    },
+    {
+      "anchor": "thirty-five men in grubby raincoats",
+      "kind": "culture",
+      "title": "选区党部的三十五个人",
+      "text": "汉弗莱拆解「民主授权」：议员不是「人民」选出来的，是选区党支部（constituency party）挑出来的，也就是「三十五个穿脏雨衣的男人，或三十五个戴蠢帽子的女人」。英国议员候选人确实由选区党组织投票决定，几十个人的小圈子就能决定谁进议会。这句话既刻薄又准确，白厅由此得出结论：大臣并不代表什么不可违抗的民意。"
+    },
+    {
+      "anchor": "a party with just over 300 MPs forms a government",
+      "kind": "culture",
+      "title": "630 席与 100 个大臣",
+      "text": "汉弗莱算了一笔账：下院只有 630 个议席（书中数字），拿到 300 多席就能组阁；这 300 人里，一百个太老太蠢、一百个太嫩太没经验，剩下约一百人填一百个政府职位——「实际上毫无选择」。账算得刻薄，但下院过半数组阁、内阁成员必须从本党议员里挑，这两点是真的。哈克自己正是那「一百个」之一。"
+    },
+    {
+      "anchor": "one of the most useful sources of information in Whitehall",
+      "kind": "culture",
+      "title": "司机是白厅的情报员",
+      "text": "编者用一整段脚注说明：给「麻烦的局外人」派公务车是标准做法，因为司机至少会报告车去了哪里；乘客在后座说话常常忘记前座能听见，大臣还经常把机密文件落在车上。信息是白厅最硬的通货，而司机是最划算的情报来源。汉弗莱给正在「调查」他的弗兰克派了一辆车——读者这才明白，那份帮助从一开始就是监视。"
+    },
+    {
+      "anchor": "We do not admit that M16 exists",
+      "kind": "culture",
+      "title": "「我们不承认它存在」",
+      "text": "哈克问那栋空楼是不是 MI6（书中排作 M16）的，汉弗莱答：We do not admit that MI6 exists——我们不承认它存在。1980 年代英国情报机构在法律上确实「不存在」：MI5 直到 1989 年《安全局法》才被正式承认，MI6 更晚。vetted（安全审查）一词也出自同一套语言。整套对话的笑点在于：全世界都知道的事，只有官方不能说。"
+    },
+    {
+      "anchor": "Emergency Government Headquarters, if and when",
+      "kind": "culture",
+      "title": "「紧急政府总部」",
+      "text": "汉弗莱说 3–17 Beaconsfield Street 地下三层钢筋混凝土地下室是「紧急政府总部」——「如果……而且当……」。这在现实中确有原型：冷战时期白厅地下建有供政府在核战后继续运转的掩体。哈克问「为什么要继续」，汉弗莱答「国家毁了不能连无政府状态一起毁」，这就是白厅的终极职业病：连末日都要维持运转。"
+    },
+    {
+      "anchor": "SAVE IT, SAYS JIM",
+      "kind": "culture",
+      "title": "小报标题的写法",
+      "text": "弗兰克替哈克想象报纸标题：THE MINISTER SHOWS THE WAY、SLIMLINE GOVERNMENT、HACKER SETS EXAMPLE，最后甚至来一句「SAVE IT, SAYS JIM」。英国小报标题的看家本领全在这里：全大写、押头韵、用姓氏或教名代替官衔，把政策包装成一句口号。Says 加教名尤其传神——读者被当成朋友，读者也就顺手把责任记在「Jim」头上。"
+    },
+    {
+      "anchor": "For twenty years as a backbencher you have complained",
+      "kind": "culture",
+      "title": "backbencher：后座议员",
+      "text": "安妮提醒哈克：他做了二十年 backbencher（后座议员），一直在抱怨没有设备、没有人手。后座议员指没有政府或影子内阁职务的普通议员，在下院只能坐在后排，没有公务车、没有私人办公室、连秘书都要自己解决。哈克奋斗二十年才换来这些排场，一当上大臣却主动把它们全扔了——安妮看到的正是这个荒谬。"
+    },
+    {
+      "anchor": "carrying three red boxes which are immensely heavy when filled",
+      "kind": "culture",
+      "title": "red box：大臣的公文箱",
+      "text": "哈克为了省车钱，改乘地铁去尤斯顿车站赶火车，怀里抱着三个 red box——大臣装文件的红色公文箱，装满时「重得惊人」。红箱是英国大臣的标志物，白天跟着人走，晚上大臣要在家批完，第二天一早交回。哈克这一夜既没车又没秘书，只剩箱子跟着他，喜剧效果来自道具的重量。"
+    },
+    {
+      "anchor": "protecting me from the outside world",
+      "kind": "culture",
+      "title": "私人办公室：挡人的",
+      "text": "哈克裁掉私人办公室一半人手后安慰自己：我是人民的代表，应该对所有人开放。其实私人办公室（Private Office）正是大臣的缓冲层——读信、回信、约见、接电话、起草答复，核心职能是「替大臣挡住外面的世界」。伯纳德的回忆印证了这一点：人手一少，工会领袖就能直接走进大臣办公室。哈克把护城河拆了，还以为自己更亲民。"
+    },
+    {
+      "anchor": "Watson was the General Secretary",
+      "kind": "culture",
+      "title": "司机工会的一把手",
+      "text": "走进哈克办公室的 Ron Watson，是「公务员交通及相关政府雇员工会」的总书记。1980 年代英国工会力量仍强，公务员工会也不例外；这个长名字本身就像在模仿英国工会惯用的「某某及 allied 行业工会」命名法。讽刺在于：哈克刚刚向他宣布要裁掉全部司机，还说司机「都在捞外快」，而这个工会正是负责让司机罢工的。"
+    },
+    {
+      "anchor": "HACKER TIRED AND EMOTIONAL AFTER EMBASSY RECEPTION",
+      "kind": "culture",
+      "title": "tired and emotional：醉了的代名词",
+      "text": "「tired and emotional」（又累又激动）是英国新闻界最著名的委婉语，1960 年代末由讽刺杂志《私家侦探》（Private Eye）首创，用来暗示「喝多了」而不至于吃官司。哈克躺在排水沟里找钥匙，被记者拍到，报纸却只写他「又累又激动」。更妙的是汉弗莱的评价：这标题「比上一条稍好——至少不一样」。"
+    },
+    {
+      "anchor": "How deep is the ocean, how high is the sky",
+      "kind": "culture",
+      "title": "欧文·柏林的一句歌词",
+      "text": "哈克连问五个无解的问题：他们是不是无能？我是不是？他们是假装帮忙吗？部里的政策和大臣的政策有区别吗？最后一句「海有多深，天有多高」出自美国作曲家欧文·柏林 1932 年的歌曲 How Deep Is the Ocean?。编者在方括号里注明出处，等于给哈克这串自我怀疑配了一首流行歌的伴奏。"
+    },
+    {
+      "anchor": "it sounds like something you do to cats",
+      "kind": "pun",
+      "title": "vet：审查还是看兽医",
+      "text": "汉弗莱说在座的并非人人都「被审查过」（vetted），哈克抱怨这个词太蠢，「听起来像是给猫做的事」——vet 作动词正是「给动物看病」，vet 也指兽医。同一词在白厅语境里是安全审查，在日常语境里是宠物医院。哈克无意中戳破了官腔的来源：大量公文用语其实都是被征用的日常词。"
+    },
+    {
+      "anchor": "Yes, but not ferrets, Minister",
+      "kind": "pun",
+      "title": "ferret：雪貂与搜查",
+      "text": "哈克说 vet 像是给猫做的，汉弗莱立刻接：「是的，但不给雪貂做，大臣」，同时看了弗兰克一眼。ferret 作名词是雪貂，作动词是「翻找、追查」——弗兰克这段时间一直在 ferreting（暗查）。汉弗莱用一句话把「安全审查」的猫狗话题转成对调查者的警告：你是雪貂，我们看得见。"
+    },
+    {
+      "anchor": "Her Majesty's Civil Servants are not easily inflamed",
+      "kind": "pun",
+      "title": "inflamed：着火还是被激怒",
+      "text": "弗兰克追问：政府大楼凭什么不需要消防安全许可？汉弗莱答：也许因为「女王陛下的公务员不容易被点燃」。inflamed 一层是「起火」，一层是「被激怒、激动」；Her Majesty's Civil Servants 又是公务员的正式称谓。两个正式词合成一句玩笑，弗兰克听得出被调侃，哈克只觉得这又是汉弗莱的一个「小玩笑」。"
+    },
+    {
+      "anchor": "I was on a very sticky wicket",
+      "kind": "pun",
+      "title": "sticky wicket：板球与泥地",
+      "text": "汉弗莱反问「我们不是相信公开调查吗」，哈克答不上来，承认自己「站在一个非常 sticky wicket 上」，上一句还说汉弗莱那记反问是个「googly」。两句都是板球术语：sticky wicket 指雨后泥泞、球弹跳不定的球道，比喻处境狼狈；googly 是欺骗性的旋转球。板球是英国政界的通用隐喻库，不懂板球就听不懂一半的挖苦。"
+    },
+    {
+      "anchor": "Edward Heath's phrase, originally applied to price reductions",
+      "kind": "pun",
+      "title": "at a stroke / at a strike",
+      "text": "弗兰克说裁掉九十个公务员「at a stroke」（一举）就能办到，汉弗莱接「或者 at a strike」（在一次罢工时）。两个短语只差一个字母，意思却从「干脆利落」变成「引发罢工」。编者又补一刀：at a stroke 原是希思用过的说法，指把物价一举降下来——结果当然从未发生。"
+    },
+    {
+      "anchor": "Economy begins at home",
+      "kind": "pun",
+      "title": "改写「慈善始于家庭」",
+      "text": "汉弗莱提议大臣和自己带头削减排场，理由是「Economy begins at home」（节约始于家庭）。这是把谚语 Charity begins at home（慈善始于家庭）里的 charity 换成 economy：原来劝人先顾自家，现在劝人先砍自家的排场。哈克当场觉得无法反驳——他要么接受以身作则，要么承认自己只想砍别人。"
+    },
+    {
+      "anchor": "Could I have been awarded the CBE",
+      "kind": "pun",
+      "title": "CBE：勋章还是「分身乏术」",
+      "text": "哈克追问伯纳德怎么会让工会领袖闯进办公室，伯纳德只答「CBE, Minister」。哈克一时拿不准：是我被授予了大英帝国司令勋章？还是他？答案是 Can't Be Everywhere（我不可能无处不在）。CBE 是英国荣誉制度里的 Commander of the Order of the British Empire，公务员生涯的常见奖赏；同一个缩写在白厅里被当成自嘲的借口。"
+    },
+    {
+      "anchor": "overwrought as a newt, actually",
+      "kind": "pun",
+      "title": "newt：蝾螈与醉鬼",
+      "text": "哈克觉得《每日快讯》说他 overwrought（过度紧张）比「tired and emotional」体面一点，汉弗莱立刻「澄清」：overwrought as a newt。英国人形容醉得厉害会说 as drunk as a newt（醉得像只蝾螈），newt 在这里没有任何深意，只是一只押韵的动物。哈克以为换了个词就体面了，汉弗莱用一个习语把它的真实含义补了回去。"
+    },
+    {
+      "anchor": "the Minister's policy and the Ministry's policy",
+      "kind": "pun",
+      "title": "Minister 与 Ministry 只差两个字母",
+      "text": "哈克最后问出全章最关键的一句：大臣的政策（the Minister's policy）和部的政策（the Ministry's policy）有区别吗？两个词只差两个字母，却分属两套利益：大臣的政策是选民和报纸要的，部的政策是编制和预算要的。哈克把这个问题问出来又自己走开，而读者第一次看清了整个「经济运动」为什么必然失败。"
+    }
+  ]
+}

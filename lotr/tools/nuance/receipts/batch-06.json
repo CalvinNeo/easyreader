@@ -1,0 +1,35 @@
+{
+ "code": 0,
+ "message": "ok",
+ "summary": "Batch processing completed: 6/6 succeeded",
+ "total_requested": 6,
+ "total_success": 6,
+ "total_failed": 0,
+ "success_items": [
+  {
+   "node_id": "471701421605291",
+   "file_name": "nuance-afraid.jpg"
+  },
+  {
+   "node_id": "471701119910522",
+   "file_name": "nuance-oldnew.jpg"
+  },
+  {
+   "node_id": "471701421605285",
+   "file_name": "nuance-light.jpg"
+  },
+  {
+   "node_id": "471701371326970",
+   "file_name": "nuance-temp.jpg"
+  },
+  {
+   "node_id": "471701606678938",
+   "file_name": "nuance-sound.jpg"
+  },
+  {
+   "node_id": "471701744775744",
+   "file_name": "nuance-speed.jpg"
+  }
+ ],
+ "failed_items": []
+}

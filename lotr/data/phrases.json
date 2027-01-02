@@ -1,0 +1,1733 @@
+{
+ "version": 1,
+ "phrases": {
+  "look up": {
+   "en": "to raise one's eyes; to search for a word or name",
+   "zh": "抬头看；查阅（单词、名字）"
+  },
+  "go out": {
+   "en": "to leave a place; to stop burning or shining, as a lamp",
+   "zh": "出去，离开；熄灭"
+  },
+  "come down": {
+   "en": "to move or fall from a higher place to a lower one",
+   "zh": "下来，落下；降临"
+  },
+  "come in": {
+   "en": "to enter a room or building; to arrive at a place",
+   "zh": "进来，进入；到达"
+  },
+  "spring up": {
+   "en": "to jump or rise to one's feet suddenly; to appear suddenly",
+   "zh": "跳起，跃起；突然出现"
+  },
+  "go up": {
+   "en": "to rise or be raised into the air; to travel to a place",
+   "zh": "上升；被搭建起来；前往（某地）"
+  },
+  "lie down": {
+   "en": "to put oneself flat on a bed or the ground",
+   "zh": "躺下"
+  },
+  "send out": {
+   "en": "to dispatch people or things from a place; to give off or emit",
+   "zh": "派出；发出（消息、光、气味）"
+  },
+  "cry out": {
+   "en": "to shout or call loudly, as in pain or fear",
+   "zh": "大声呼喊；喊叫"
+  },
+  "drive out": {
+   "en": "to force out of a place; to banish or get rid of something",
+   "zh": "驱逐，赶出；排除"
+  },
+  "ride up": {
+   "en": "to ride towards a place or person; to rise up, as the sun",
+   "zh": "骑马走近；升起"
+  },
+  "break off": {
+   "en": "to separate or be separated by breaking; to stop speaking suddenly",
+   "zh": "折断，断开；突然停住（话头）"
+  },
+  "ring out": {
+   "en": "to sound clearly and loudly, as a bell or voice",
+   "zh": "（钟声、喊声）响亮地响起"
+  },
+  "carry on": {
+   "en": "to continue an activity or task; to transport something on one's back",
+   "zh": "继续；把（东西）背在背上"
+  },
+  "pass out": {
+   "en": "to move out of a place into the open; to flow out into",
+   "zh": "走出，出去；（河流）流入"
+  },
+  "bring out": {
+   "en": "to fetch something and put it before others; to produce or take out",
+   "zh": "拿出，取出；端出"
+  },
+  "draw down": {
+   "en": "to move or stretch down to a lower place; to descend and settle",
+   "zh": "向下延伸；降临，低垂"
+  },
+  "give out": {
+   "en": "to announce or state publicly; to send out light, sound or smell",
+   "zh": "宣称，宣布；发出（光、气味、声音）"
+  },
+  "hurry up": {
+   "en": "to move quickly up a slope or path; to make haste",
+   "zh": "匆忙走上（上坡）；赶快"
+  },
+  "make off": {
+   "en": "to go away quickly; to leave with something stolen",
+   "zh": "逃走，溜走；偷走（某物）"
+  },
+  "rear up": {
+   "en": "to rise up on the hind legs; to rise steeply, as a cliff",
+   "zh": "（马）用后腿直立；高耸，陡立"
+  },
+  "run off": {
+   "en": "to run away or leave in a hurry; to be kept extremely busy",
+   "zh": "跑开，逃走；忙得不可开交"
+  },
+  "slip off": {
+   "en": "to leave quietly without being noticed; to come off accidentally, as a ring",
+   "zh": "悄悄溜走；（戒指等）滑落，脱落"
+  },
+  "thrust out": {
+   "en": "to stick out or project, as rock into a stream",
+   "zh": "伸出，突出；探出"
+  },
+  "arch over": {
+   "en": "to curve over something and join, forming an arch",
+   "zh": "在……上方拱起；成拱形覆盖"
+  },
+  "bend down": {
+   "en": "to lower one's head and body towards the ground",
+   "zh": "弯下腰；俯身"
+  },
+  "bring over": {
+   "en": "to carry or take something across a sea or water",
+   "zh": "（从海外）带来，运来"
+  },
+  "climb down": {
+   "en": "to go down a slope or cliff by climbing",
+   "zh": "爬下，攀下"
+  },
+  "crawl up": {
+   "en": "to move up slowly on hands and knees or belly",
+   "zh": "爬上去；爬上来"
+  },
+  "dig up": {
+   "en": "to break up and turn over the ground; to dig something out",
+   "zh": "挖掘，翻开（土地）；挖出"
+  },
+  "drive off": {
+   "en": "to leave in a vehicle; to force or chase away",
+   "zh": "驾车离开；赶走，驱散"
+  },
+  "fall in": {
+   "en": "to collapse inward; to meet and keep company with someone by chance",
+   "zh": "塌陷，垮塌；偶然遇上（with）"
+  },
+  "give in": {
+   "en": "to stop resisting and agree; to yield to someone",
+   "zh": "屈服，让步；勉强同意"
+  },
+  "lay down": {
+   "en": "to put something down; to store wine to mature",
+   "zh": "放下；把（酒）窖藏陈化"
+  },
+  "let off": {
+   "en": "to set off fireworks; to release or excuse someone from a duty",
+   "zh": "燃放（烟花）；放过，免除（责任）"
+  },
+  "pack up": {
+   "en": "to put things together into packs or bundles; to pack one's belongings",
+   "zh": "打包，收拾行装；把……包好"
+  },
+  "press on": {
+   "en": "to continue forward in spite of difficulty; to hurry on",
+   "zh": "继续前进；加紧赶路"
+  },
+  "raise up": {
+   "en": "to lift or hold something up high",
+   "zh": "举起，抬起"
+  },
+  "roll out": {
+   "en": "to sound out loudly and fully, as a voice or song",
+   "zh": "（歌声、声音）洪亮地响起"
+  },
+  "shine out": {
+   "en": "to shine brightly and become visible",
+   "zh": "照耀，闪耀；亮起来"
+  },
+  "spring forth": {
+   "en": "to leap forward; to appear suddenly, as stars",
+   "zh": "跃出，跳起；突然出现"
+  },
+  "step out": {
+   "en": "to walk out of a place into the open",
+   "zh": "走出，跨出"
+  },
+  "throw back": {
+   "en": "to pull a cloak or hood back off the face or body",
+   "zh": "把（斗篷、兜帽）向后掀开"
+  },
+  "tramp on": {
+   "en": "to keep walking with heavy steps",
+   "zh": "继续跋涉；迈着沉重的步子往前走"
+  },
+  "wear off": {
+   "en": "to become gradually weaker and disappear",
+   "zh": "（影响、感觉）逐渐消失，减弱"
+  },
+  "bind up": {
+   "en": "to tie up; to be closely connected with something",
+   "zh": "捆扎；与……密切相连"
+  },
+  "bound down": {
+   "en": "to move down with leaping or springing steps",
+   "zh": "跳跃着下来"
+  },
+  "bring along": {
+   "en": "to bring someone or something with you on a journey",
+   "zh": "随身带来"
+  },
+  "call on": {
+   "en": "to ask someone to provide something; to visit someone briefly",
+   "zh": "请（某人）提供；拜访"
+  },
+  "carve out": {
+   "en": "to form or hollow out by cutting, as water does",
+   "zh": "（被）冲刷出，凿出"
+  },
+  "cheer up": {
+   "en": "to become more cheerful; to make someone feel happier",
+   "zh": "振作起来；使……高兴起来"
+  },
+  "clear out": {
+   "en": "to leave a place quickly, especially to escape danger",
+   "zh": "迅速离开，撤离"
+  },
+  "cover up": {
+   "en": "to put something over oneself to hide or keep warm",
+   "zh": "（用毯子等）盖住，遮住"
+  },
+  "cut down": {
+   "en": "to make a tree fall by cutting; to reduce the amount of something",
+   "zh": "砍倒（树木）；削减"
+  },
+  "drag on": {
+   "en": "to continue for a long time in a slow, dull way",
+   "zh": "（时间）拖长，拖延"
+  },
+  "dress up": {
+   "en": "to wear unusual or special clothes; to put on fine clothes",
+   "zh": "穿上特别的衣服；盛装打扮"
+  },
+  "end up": {
+   "en": "to finish in a particular state or position, often unexpectedly",
+   "zh": "最终成为；结果却是"
+  },
+  "file out": {
+   "en": "to leave a place one after another in a line",
+   "zh": "鱼贯而出，依次走出"
+  },
+  "flash out": {
+   "en": "to shine or appear suddenly and brightly",
+   "zh": "突然闪耀；闪现"
+  },
+  "flow out": {
+   "en": "to move out steadily like a liquid or a beam of light",
+   "zh": "流出；（光）倾泻而出"
+  },
+  "fold up": {
+   "en": "to make something smaller by folding it",
+   "zh": "折叠起来"
+  },
+  "gaze up": {
+   "en": "to look up steadily for a long time",
+   "zh": "抬头凝视，仰望"
+  },
+  "go along": {
+   "en": "to move or travel along with someone; to agree with a suggestion",
+   "zh": "同行，跟着走；赞同（with）"
+  },
+  "gurgle down": {
+   "en": "to flow down with a low bubbling sound",
+   "zh": "潺潺流下，哗哗流下"
+  },
+  "hide up": {
+   "en": "to stay hidden in a place for a long time",
+   "zh": "躲藏起来，藏身"
+  },
+  "hunch up": {
+   "en": "to sit or bend with the back and shoulders curved",
+   "zh": "弓着背坐，蜷缩"
+  },
+  "hurry on": {
+   "en": "to continue or move on quickly, without delay",
+   "zh": "继续赶路；赶快往前走"
+  },
+  "journey on": {
+   "en": "to continue travelling onwards",
+   "zh": "继续旅行，继续赶路"
+  },
+  "labour up": {
+   "en": "to climb or move up with great effort",
+   "zh": "吃力地爬上，艰难地向上走"
+  },
+  "leave out": {
+   "en": "to not include something; to omit",
+   "zh": "省略，不包括；漏掉"
+  },
+  "let on": {
+   "en": "to reveal a secret or show that one knows something",
+   "zh": "透露，泄露（秘密）；表现出知道"
+  },
+  "look about": {
+   "en": "to look around in different directions",
+   "zh": "环顾，四下张望"
+  },
+  "nuzzle up": {
+   "en": "to press one's nose or face gently against someone",
+   "zh": "（用鼻子）蹭，偎依"
+  },
+  "pass within": {
+   "en": "to go inside, past the entrance",
+   "zh": "走进去，进入（门内）"
+  },
+  "peep through": {
+   "en": "to look quickly or secretly through a narrow opening",
+   "zh": "透过……窥视，偷看"
+  },
+  "pelt out": {
+   "en": "to rush out very quickly",
+   "zh": "飞奔而出，猛冲出来"
+  },
+  "point down": {
+   "en": "to show a direction below by pointing",
+   "zh": "向下指"
+  },
+  "pour out": {
+   "en": "to come out in large numbers or amounts",
+   "zh": "大量涌出；接连发出"
+  },
+  "puff up": {
+   "en": "to blow on a fire to make it burn brighter",
+   "zh": "吹旺（余烬），把火吹旺"
+  },
+  "put up": {
+   "en": "to build or erect a building; to raise something",
+   "zh": "建造，修建；搭起"
+  },
+  "read on": {
+   "en": "to continue reading",
+   "zh": "继续读下去"
+  },
+  "ripple out": {
+   "en": "to move out in waves or undulating movements",
+   "zh": "波动着伸出，起伏着探出"
+  },
+  "rush out": {
+   "en": "to run out quickly and suddenly",
+   "zh": "冲出去，奔出去"
+  },
+  "see up": {
+   "en": "to be seen far away, up in the north",
+   "zh": "被看到在远处（北方）出现"
+  },
+  "shoot out": {
+   "en": "to move out suddenly and very quickly",
+   "zh": "突然伸出；猛地窜出"
+  },
+  "shut up": {
+   "en": "to keep someone closed in a room; to close something securely",
+   "zh": "把……关起来；关闭"
+  },
+  "sit on": {
+   "en": "to continue sitting; to remain seated",
+   "zh": "继续坐着；留在座位上"
+  },
+  "slip in": {
+   "en": "to enter quietly and unnoticed",
+   "zh": "悄悄进入，溜进来"
+  },
+  "sort out": {
+   "en": "to separate things into groups; to arrange or organize",
+   "zh": "整理，分类；理清"
+  },
+  "splinter up": {
+   "en": "to break into splinters, from the tip back to the hilt",
+   "zh": "（剑）碎裂成碎片，一直裂到剑柄"
+  },
+  "stagger off": {
+   "en": "to walk away unsteadily, as if about to fall",
+   "zh": "踉跄着走开"
+  },
+  "stay on": {
+   "en": "to remain in a place longer than planned",
+   "zh": "继续留下，多待一段时间"
+  },
+  "step up": {
+   "en": "to walk up to something; to come closer",
+   "zh": "走近，上前"
+  },
+  "strap up": {
+   "en": "to fasten or secure something with straps",
+   "zh": "用带子捆好，扎紧"
+  },
+  "stretch on": {
+   "en": "to continue or extend further into the distance",
+   "zh": "延伸下去，连绵不断"
+  },
+  "strip off": {
+   "en": "to remove clothing, a covering or skin from something",
+   "zh": "脱下（衣服）；剥去"
+  },
+  "sweep down": {
+   "en": "to move down fast in a smooth curving path",
+   "zh": "俯冲而下；猛扑下来"
+  },
+  "swirl down": {
+   "en": "to move down in a twisting, circular motion",
+   "zh": "打着旋流下，回旋着流下"
+  },
+  "tear off": {
+   "en": "to remove something by pulling it roughly; to become detached",
+   "zh": "撕掉，扯下"
+  },
+  "thunder down": {
+   "en": "to fall or flow down with a loud roaring sound",
+   "zh": "轰鸣着倾泻而下"
+  },
+  "topple over": {
+   "en": "to fall over, losing one's balance",
+   "zh": "倒下，摔倒"
+  },
+  "tramp off": {
+   "en": "to walk away with heavy steps",
+   "zh": "迈着沉重的步子走开"
+  },
+  "truss up": {
+   "en": "to tie or bundle something up tightly",
+   "zh": "捆紧，扎好（包裹）"
+  },
+  "turn back": {
+   "en": "to go back the way one came; to reverse a decision",
+   "zh": "掉头返回；回头，放弃"
+  },
+  "wade across": {
+   "en": "to walk across shallow water",
+   "zh": "涉水而过"
+  },
+  "watch out": {
+   "en": "to be careful and alert for danger",
+   "zh": "小心，当心；提防"
+  },
+  "well up": {
+   "en": "to rise up and swell, as water or a grassy slope",
+   "zh": "涌起，升起；涌出"
+  },
+  "wind back": {
+   "en": "to curve away until it disappears from sight, as a road",
+   "zh": "（道路）蜿蜒伸向远方"
+  },
+  "come out": {
+   "en": "to emerge from hiding or a place; to appear, become visible",
+   "zh": "（从藏身处）出来；出现，显现"
+  },
+  "sit down": {
+   "en": "to take a seat; to be seated",
+   "zh": "坐下；入座"
+  },
+  "stand up": {
+   "en": "to rise to one's feet",
+   "zh": "站起来，起身"
+  },
+  "come on": {
+   "en": "to advance or keep going; to approach; used to urge someone to hurry",
+   "zh": "继续前进；（夜晚等）临近；快点，加油"
+  },
+  "lift up": {
+   "en": "to raise something or someone higher; to raise one's voice",
+   "zh": "举起，抬起；提高（嗓门）"
+  },
+  "keep up": {
+   "en": "to continue or maintain something, such as a custom, pretence or spirits",
+   "zh": "保持，继续维持（习俗、伪装、情绪）"
+  },
+  "run down": {
+   "en": "to go or move down quickly; to flow or stretch downwards",
+   "zh": "跑下去；向下流，延伸到低处"
+  },
+  "pass over": {
+   "en": "to cross or move over a place, especially overhead",
+   "zh": "越过，从上方经过，穿过"
+  },
+  "cut off": {
+   "en": "to block or intercept; to isolate; to shorten a journey by a shortcut",
+   "zh": "阻断，拦截；使隔绝；抄近路省掉（一段路）"
+  },
+  "hold up": {
+   "en": "to raise something high, especially to show it or give light",
+   "zh": "举起，举高（以示人或照明）"
+  },
+  "roll up": {
+   "en": "to arrive, as vehicles do; to move in like a mass; to undulate",
+   "zh": "（车辆）开到，抵达；滚滚而来；起伏"
+  },
+  "bring up": {
+   "en": "to raise and train a child; to raise a topic; to evoke memories",
+   "zh": "抚养，养育；提出（话题）；唤起（回忆）"
+  },
+  "run out": {
+   "en": "to flow or spread outwards; to extend out; to be used up",
+   "zh": "流出；向外延伸；用完，耗尽"
+  },
+  "cast down": {
+   "en": "to throw down or overthrow; to destroy, reduce to ruin",
+   "zh": "推翻，打倒；摧毁，使倒塌"
+  },
+  "pass through": {
+   "en": "to go through a place or opening to the other side",
+   "zh": "穿过，通过（门、通道）"
+  },
+  "carry off": {
+   "en": "to take something or someone away, often by force or theft",
+   "zh": "拿走，偷走，强行带走"
+  },
+  "draw up": {
+   "en": "to pull something up out of the water; to come to a stop",
+   "zh": "把（船）拉上岸；停下"
+  },
+  "go in": {
+   "en": "to enter a place, building or room",
+   "zh": "进去，进入"
+  },
+  "keep out": {
+   "en": "to prevent something or someone from entering",
+   "zh": "不让……进入，挡住（风、雾、寒气）"
+  },
+  "pass down": {
+   "en": "to travel or move downwards; to be handed on over time",
+   "zh": "向下行进；（世代）流传"
+  },
+  "ride down": {
+   "en": "to go down on horseback; to knock down or overrun by riding",
+   "zh": "骑马下（坡）；骑马撞倒，践踏"
+  },
+  "set down": {
+   "en": "to put something down; to write or record something",
+   "zh": "放下；写下，记录"
+  },
+  "spread out": {
+   "en": "to stretch out arms or hands; to open out into a wider area",
+   "zh": "张开，伸展（手臂）；展开，铺开"
+  },
+  "trudge along": {
+   "en": "to walk slowly and heavily, with effort",
+   "zh": "艰难地缓步前行"
+  },
+  "beat down": {
+   "en": "to crush or defeat by force; to overwhelm",
+   "zh": "击溃，压制；打垮"
+  },
+  "blaze up": {
+   "en": "to burst into flame; to flare up suddenly, as anger does",
+   "zh": "燃烧起来；（怒火等）突然燃起"
+  },
+  "carry up": {
+   "en": "to carry or transport something up a route or slope",
+   "zh": "把……运上去，搬上"
+  },
+  "climb out": {
+   "en": "to get out of a place by climbing, especially upwards",
+   "zh": "爬出来，爬到高处"
+  },
+  "curl up": {
+   "en": "to lie or sit with the body drawn into a curl",
+   "zh": "蜷缩着躺下或坐下"
+  },
+  "divide up": {
+   "en": "to share something out; to split into groups",
+   "zh": "分配，分掉；分成（几组）"
+  },
+  "drop off": {
+   "en": "to fall asleep",
+   "zh": "睡着，入睡"
+  },
+  "fill up": {
+   "en": "to make something full; to bring a total up to the number needed",
+   "zh": "填满；补足，凑足（数目）"
+  },
+  "go by": {
+   "en": "to pass, of time; to be past or over",
+   "zh": "（时间）流逝；过去"
+  },
+  "lead up": {
+   "en": "to go upwards towards a higher place, of a path",
+   "zh": "（小路等）向上通往，通向高处"
+  },
+  "look in": {
+   "en": "to direct one's eyes into a place, through a door or window",
+   "zh": "往里看，朝里面看"
+  },
+  "pick out": {
+   "en": "to choose or find something carefully among others",
+   "zh": "挑出，选出，辨认出"
+  },
+  "pull out": {
+   "en": "to take or draw something out from a place",
+   "zh": "拿出，抽出"
+  },
+  "ride on": {
+   "en": "to continue riding onward",
+   "zh": "继续骑行，继续赶路"
+  },
+  "scramble out": {
+   "en": "to get out of a place quickly and with effort, using one's hands",
+   "zh": "（手脚并用地）爬出来"
+  },
+  "shut off": {
+   "en": "to stop a light or supply from flowing; to switch off",
+   "zh": "关掉（灯）；切断，挡住"
+  },
+  "spy out": {
+   "en": "to explore or examine a place secretly in order to learn about it",
+   "zh": "侦察，窥探（土地、秘密）"
+  },
+  "stream down": {
+   "en": "to flow or fall down in a continuous stream",
+   "zh": "（雨水等）倾泻而下，潺潺流下"
+  },
+  "tick off": {
+   "en": "to mark items on a list as done or counted",
+   "zh": "在（日历、名单）上逐一标记"
+  },
+  "trot off": {
+   "en": "to go away quickly, at a trot",
+   "zh": "小跑着离开，匆匆走开"
+  },
+  "wind up": {
+   "en": "to curve or twist upwards along a route",
+   "zh": "（道路）蜿蜒而上"
+  },
+  "block out": {
+   "en": "to shut out light or view so that nothing can be seen",
+   "zh": "遮住，挡住（光线）"
+  },
+  "break away": {
+   "en": "to separate suddenly from a group and move off",
+   "zh": "（从群体中）突然脱离，挣脱"
+  },
+  "brush away": {
+   "en": "to remove something with a quick movement of the hand",
+   "zh": "拂去，抹去（泪水、灰尘）"
+  },
+  "call out": {
+   "en": "to shout loudly; to cry out",
+   "zh": "大声喊叫；呼喊"
+  },
+  "cast away": {
+   "en": "to throw away or discard something",
+   "zh": "丢弃，抛弃"
+  },
+  "chill up": {
+   "en": "to blow cold up a valley, of the wind",
+   "zh": "（风）带着寒意吹过山谷"
+  },
+  "cloud over": {
+   "en": "to become covered with cloud; to turn cloudy",
+   "zh": "（天气）转阴；乌云密布"
+  },
+  "creep up": {
+   "en": "to move slowly and quietly upwards along something",
+   "zh": "（小虫等）悄悄爬上去"
+  },
+  "dash down": {
+   "en": "to run or rush quickly downwards",
+   "zh": "猛冲下去，飞奔而下"
+  },
+  "drag out": {
+   "en": "to pull something out roughly or by force",
+   "zh": "拖出，拽出"
+  },
+  "drift on": {
+   "en": "to keep moving onward slowly, carried by water or wind",
+   "zh": "继续漂流，随波前行"
+  },
+  "fall off": {
+   "en": "to fall from a horse or other support",
+   "zh": "（从马等上面）摔下，跌落"
+  },
+  "fish out": {
+   "en": "to pull or bring something out from among other things",
+   "zh": "（从一堆东西中）掏出，摸出"
+  },
+  "fling down": {
+   "en": "to throw something down violently or carelessly",
+   "zh": "猛地扔下，摔下"
+  },
+  "fly down": {
+   "en": "to move down very fast, as if flying",
+   "zh": "飞奔而下，飞快地下来"
+  },
+  "follow on": {
+   "en": "to come after as a natural continuation",
+   "zh": "接续，接着发生"
+  },
+  "get along": {
+   "en": "to make progress; to move at a reasonable speed",
+   "zh": "进展顺利；走得动，继续前进"
+  },
+  "grope out": {
+   "en": "to reach out blindly, as a hand does in the dark",
+   "zh": "（像在黑暗中）摸索着伸向"
+  },
+  "hang up": {
+   "en": "to put clothes on a hook or hanger",
+   "zh": "把（衣物）挂起来"
+  },
+  "hold forth": {
+   "en": "to speak at length, often in a pompous way",
+   "zh": "高谈阔论，滔滔不绝地讲"
+  },
+  "hurry along": {
+   "en": "to move along quickly in a hurry",
+   "zh": "匆匆赶路"
+  },
+  "jog along": {
+   "en": "to move on at a slow, steady pace",
+   "zh": "（车马等）慢悠悠地前行"
+  },
+  "journey up": {
+   "en": "to travel up along a river or road",
+   "zh": "沿（河、路）向上游旅行"
+  },
+  "lead off": {
+   "en": "to go away from a main route, of a path",
+   "zh": "（小路）岔出去，通向别处"
+  },
+  "leer down": {
+   "en": "to look down in an unpleasant, menacing way",
+   "zh": "（不怀好意地）俯视，斜眼往下看"
+  },
+  "let through": {
+   "en": "to allow someone or something to pass",
+   "zh": "放行，让……通过"
+  },
+  "lug up": {
+   "en": "to carry something heavy up to a place with effort",
+   "zh": "费力地把（重物）拖上来"
+  },
+  "open on": {
+   "en": "to give access to a place, of a door or room",
+   "zh": "（门窗、房间）通向，面向"
+  },
+  "patter on": {
+   "en": "to keep making a light tapping sound",
+   "zh": "继续发出啪嗒声"
+  },
+  "peer down": {
+   "en": "to look closely down from a high place",
+   "zh": "（从高处）仔细往下看"
+  },
+  "plunge down": {
+   "en": "to fall or dive steeply downwards",
+   "zh": "猛然坠下，俯冲而下"
+  },
+  "polish up": {
+   "en": "to make something shine by rubbing it",
+   "zh": "擦亮，打磨"
+  },
+  "pour over": {
+   "en": "to rush across a place in large numbers",
+   "zh": "（人群）蜂拥而过，涌过"
+  },
+  "push back": {
+   "en": "to move something away by pushing",
+   "zh": "把……向后推开"
+  },
+  "puzzle out": {
+   "en": "to work out the answer by careful thought",
+   "zh": "苦思冥想出，弄明白"
+  },
+  "read out": {
+   "en": "to say written words aloud",
+   "zh": "朗读，念出声"
+  },
+  "roar up": {
+   "en": "to rise or leap up with a roaring sound",
+   "zh": "（火焰等）呼啸着升起"
+  },
+  "sail up": {
+   "en": "to move up through the sky smoothly, like a ship",
+   "zh": "（云等）缓缓升起，飘上天空"
+  },
+  "sell out": {
+   "en": "to sell all one's stock or possessions",
+   "zh": "卖光，全部卖掉"
+  },
+  "shout out": {
+   "en": "to shout loudly and suddenly",
+   "zh": "大声喊出，放声喊叫"
+  },
+  "singe out": {
+   "en": "to sing aloud while going on",
+   "zh": "边走边放声歌唱"
+  },
+  "slant up": {
+   "en": "to go upwards in a slanting direction",
+   "zh": "斜着向上走，斜向上延伸"
+  },
+  "slip on": {
+   "en": "to put on quickly; to slide onto the finger by accident",
+   "zh": "迅速穿上；戴上（戒指等）"
+  },
+  "speak out": {
+   "en": "to speak frankly and openly",
+   "zh": "直言不讳，坦率地说出来"
+  },
+  "spring away": {
+   "en": "to leap or bound away suddenly",
+   "zh": "猛地跃起跑开"
+  },
+  "stamp out": {
+   "en": "to put out a fire by stamping on it",
+   "zh": "踩灭，踩熄（火星、火）"
+  },
+  "stay up": {
+   "en": "to remain awake and out of bed late",
+   "zh": "熬夜，不睡"
+  },
+  "stir up": {
+   "en": "to rouse or arouse trouble, evil or feeling",
+   "zh": "激起，煽起（祸端、情绪）"
+  },
+  "stray down": {
+   "en": "to wander down from a place, often by chance",
+   "zh": "（从山谷等）游荡下来"
+  },
+  "stretch up": {
+   "en": "to extend upwards and away into the distance",
+   "zh": "向上延伸，绵延向上"
+  },
+  "stumble along": {
+   "en": "to walk along unsteadily, often tripping",
+   "zh": "踉跄前行，跌跌撞撞地走"
+  },
+  "sweep out": {
+   "en": "to draw a weapon out with a sweeping motion",
+   "zh": "（猛地）抽出，抡出（刀剑）"
+  },
+  "take down": {
+   "en": "to remove something from a higher place; to write down",
+   "zh": "取下；记下，写下"
+  },
+  "think out": {
+   "en": "to think carefully until one has worked something out",
+   "zh": "仔细想出，琢磨出"
+  },
+  "tidy up": {
+   "en": "to make a place neat and orderly",
+   "zh": "整理，收拾整齐"
+  },
+  "trail down": {
+   "en": "to hang or lie along a surface down into a place",
+   "zh": "（链条等）垂下，拖入"
+  },
+  "tramp over": {
+   "en": "to walk heavily across or around a place",
+   "zh": "徒步走遍，跋涉穿过"
+  },
+  "tuck away": {
+   "en": "to store or hide something in a safe place",
+   "zh": "把……藏好，收好，攒下（钱）"
+  },
+  "turn down": {
+   "en": "to go along a side road or path; to refuse",
+   "zh": "拐入（小路）；拒绝"
+  },
+  "walk on": {
+   "en": "to keep walking forward",
+   "zh": "继续往前走"
+  },
+  "wear on": {
+   "en": "to pass slowly, of time",
+   "zh": "（时间）慢慢流逝"
+  },
+  "whip up": {
+   "en": "to make a horse or pony go faster with the whip",
+   "zh": "挥鞭催马，策马加速"
+  },
+  "work on": {
+   "en": "to continue to operate or have an effect",
+   "zh": "继续起作用，持续产生影响"
+  },
+  "get up": {
+   "en": "to rise; to stand up; to leave bed; to organize something",
+   "zh": "起身；站起来；起床；组织、筹办"
+  },
+  "come up": {
+   "en": "to move up or along towards a place; to approach",
+   "zh": "走近；沿……上来；靠近、出现"
+  },
+  "find out": {
+   "en": "to discover or learn a fact, often by inquiry",
+   "zh": "查明；发现；弄清楚"
+  },
+  "look down": {
+   "en": "to direct your eyes downwards; to view from a higher place",
+   "zh": "向下看；俯瞰"
+  },
+  "take up": {
+   "en": "to pick something up; to adopt an activity; to absorb; to keep company with",
+   "zh": "拿起；开始从事；使全神贯注；与……交往"
+  },
+  "get off": {
+   "en": "to leave a place; to start a journey",
+   "zh": "动身；出发；离开"
+  },
+  "draw out": {
+   "en": "to pull or take something out, as from a pocket",
+   "zh": "抽出；拿出；拉出"
+  },
+  "stretch out": {
+   "en": "to extend an arm or hand; to reach outwards",
+   "zh": "伸出（手、臂）；伸展"
+  },
+  "flow down": {
+   "en": "to move downwards like running water",
+   "zh": "向下流；流下"
+  },
+  "pass on": {
+   "en": "to hand or give something to someone else; to move onward",
+   "zh": "传递；转交；继续前行"
+  },
+  "run on": {
+   "en": "to continue; to keep going; to extend onwards",
+   "zh": "继续；延伸；接着跑"
+  },
+  "give away": {
+   "en": "to give things to others as presents; to reveal a secret",
+   "zh": "赠送；分发；泄露（秘密）"
+  },
+  "run up": {
+   "en": "to come running towards someone; to move quickly upwards",
+   "zh": "跑上前；跑向；向上跑"
+  },
+  "come along": {
+   "en": "to come with someone; to hurry up",
+   "zh": "一起来；跟着来；快点"
+  },
+  "ride off": {
+   "en": "to ride away on horseback",
+   "zh": "骑马离开；策马而去"
+  },
+  "close in": {
+   "en": "to come nearer from all sides; to surround",
+   "zh": "逼近；围拢；（夜色）降临"
+  },
+  "fall down": {
+   "en": "to drop to the ground; to hang lower",
+   "zh": "跌倒；倒下；垂下"
+  },
+  "hold out": {
+   "en": "to stretch out a hand; to keep resisting; to last",
+   "zh": "伸出（手）；坚持；抵抗"
+  },
+  "leap up": {
+   "en": "to jump or spring upwards",
+   "zh": "跳起；跃起"
+  },
+  "point out": {
+   "en": "to show or indicate something; to draw attention to it",
+   "zh": "指出；指给……看；指出并介绍"
+  },
+  "rise up": {
+   "en": "to stand up; to move upwards; to sound out",
+   "zh": "起身；升起；（声音）响起"
+  },
+  "set up": {
+   "en": "to establish or put in place; to cause something to begin",
+   "zh": "建立；设立；引起、挑起"
+  },
+  "start off": {
+   "en": "to set out on a journey; to begin",
+   "zh": "出发；动身；开始"
+  },
+  "turn in": {
+   "en": "to turn round; to move round in a circle",
+   "zh": "转身；转向；旋转"
+  },
+  "beat off": {
+   "en": "to drive away an attacker; to repel an attack",
+   "zh": "击退；打退"
+  },
+  "blow out": {
+   "en": "to put out a flame or light by blowing",
+   "zh": "吹灭；熄灭"
+  },
+  "cast off": {
+   "en": "to throw away or take off clothing",
+   "zh": "脱下；甩掉；抛弃"
+  },
+  "come by": {
+   "en": "to obtain or get something",
+   "zh": "得到；弄到"
+  },
+  "dash off": {
+   "en": "to run away quickly; to hurry off",
+   "zh": "冲出去；飞奔而去"
+  },
+  "draw back": {
+   "en": "to pull something back; to move back",
+   "zh": "拉开；向后拉；后退"
+  },
+  "dry up": {
+   "en": "to stop speaking; to become dry; to disappear",
+   "zh": "住口；变得干燥；消散"
+  },
+  "flow in": {
+   "en": "to move inwards in a steady stream",
+   "zh": "流入；涌入"
+  },
+  "grow out": {
+   "en": "to extend outwards as it grows",
+   "zh": "长出；向外伸展"
+  },
+  "lean out": {
+   "en": "to extend or bend outwards over something",
+   "zh": "探出；向外倾斜；悬出"
+  },
+  "march on": {
+   "en": "to continue walking steadily",
+   "zh": "继续前进；大步向前"
+  },
+  "pile up": {
+   "en": "to heap things on top of each other; to accumulate",
+   "zh": "堆积；堆起"
+  },
+  "put down": {
+   "en": "to set something on a surface; to lower it",
+   "zh": "放下；放低；记下"
+  },
+  "ripple down": {
+   "en": "to fall or move down in gentle waves",
+   "zh": "（头发）呈波浪垂下；（声音）层层传下"
+  },
+  "shake off": {
+   "en": "to escape from or get rid of something",
+   "zh": "摆脱；甩掉"
+  },
+  "slope up": {
+   "en": "to rise gradually; to go up at a slant",
+   "zh": "向上倾斜；逐渐升高"
+  },
+  "stare down": {
+   "en": "to look fixedly downwards",
+   "zh": "向下凝视；俯视"
+  },
+  "struggle up": {
+   "en": "to climb upwards with difficulty",
+   "zh": "艰难地爬上；挣扎着上去"
+  },
+  "toss up": {
+   "en": "to throw something upwards",
+   "zh": "向上抛；抛起"
+  },
+  "vanish down": {
+   "en": "to disappear downwards or along a way",
+   "zh": "向下消失；消失在……尽头"
+  },
+  "back up": {
+   "en": "to go back towards a place; to move upwards again; to support",
+   "zh": "往回走；重新向上；支持"
+  },
+  "blot out": {
+   "en": "to cover completely so as to hide",
+   "zh": "遮蔽；抹去"
+  },
+  "break through": {
+   "en": "to force a way through a barrier",
+   "zh": "突破；冲破"
+  },
+  "build up": {
+   "en": "to make a fire bigger or stronger; to increase",
+   "zh": "使（火）更旺；增强；逐渐积累"
+  },
+  "call up": {
+   "en": "to shout to someone above; to telephone",
+   "zh": "向上喊；打电话"
+  },
+  "cast on": {
+   "en": "to throw or fling something onto something",
+   "zh": "抛到……上；投掷"
+  },
+  "clamber out": {
+   "en": "to climb out with difficulty, using hands and feet",
+   "zh": "爬出；攀爬而出"
+  },
+  "comb out": {
+   "en": "to remove tangles with a comb",
+   "zh": "梳开；梳理"
+  },
+  "curl down": {
+   "en": "to fall while turning in curves",
+   "zh": "旋转着落下；袅袅而下"
+  },
+  "do up": {
+   "en": "to do work up in a place; to repair or fasten something",
+   "zh": "在（某处）干活；修缮；系好、扣上"
+  },
+  "draw in": {
+   "en": "to move closer together; to pull inwards",
+   "zh": "向内收拢；收窄"
+  },
+  "drip down": {
+   "en": "to fall in drops",
+   "zh": "滴下；向下滴"
+  },
+  "fight off": {
+   "en": "to struggle against something; to repel an attack",
+   "zh": "抵抗；击退；驱赶"
+  },
+  "fit in": {
+   "en": "to suit or agree with a plan; to belong in a group",
+   "zh": "与……相符；适合；融入"
+  },
+  "float down": {
+   "en": "to move down a river on the current",
+   "zh": "顺流漂下；漂流而下"
+  },
+  "fly up": {
+   "en": "to move upwards quickly through the air",
+   "zh": "飞起；向上飞"
+  },
+  "gallop up": {
+   "en": "to come galloping towards a place",
+   "zh": "奔驰而来；飞奔上前"
+  },
+  "get away": {
+   "en": "to leave or escape from a place",
+   "zh": "离开；逃脱"
+  },
+  "grow on": {
+   "en": "to advance, as time does; to become gradually more appealing",
+   "zh": "（时间）流逝；逐渐讨人喜欢"
+  },
+  "hasten up": {
+   "en": "to hurry up or along towards a place",
+   "zh": "赶上去；匆忙走上"
+  },
+  "hold off": {
+   "en": "to keep an attacker back; to delay",
+   "zh": "抵挡；阻止；推迟"
+  },
+  "hurry back": {
+   "en": "to return quickly",
+   "zh": "匆忙返回；赶回来"
+  },
+  "jog on": {
+   "en": "to keep moving at a slow steady pace",
+   "zh": "慢跑前进；继续缓行"
+  },
+  "jut out": {
+   "en": "to stick out from a surface",
+   "zh": "突出；伸出"
+  },
+  "lead out": {
+   "en": "to go or point out towards a place",
+   "zh": "通向；引向外面"
+  },
+  "let down": {
+   "en": "to lower something; to disappoint someone",
+   "zh": "放下；使失望"
+  },
+  "live on": {
+   "en": "to continue to exist",
+   "zh": "继续存在；延续"
+  },
+  "mix up": {
+   "en": "to become involved with someone; to confuse things",
+   "zh": "与……混在一起；弄混"
+  },
+  "pass by": {
+   "en": "to go past without stopping",
+   "zh": "路过；经过"
+  },
+  "peep in": {
+   "en": "to look in quickly or shyly",
+   "zh": "向里窥视；探头看"
+  },
+  "peer over": {
+   "en": "to look over an edge with difficulty",
+   "zh": "从边缘探头俯看；越过……看"
+  },
+  "plunge off": {
+   "en": "to rush off hastily; to jump off",
+   "zh": "猛地冲出去；跳下"
+  },
+  "pop over": {
+   "en": "to appear suddenly above or over something",
+   "zh": "突然探出；冒出来"
+  },
+  "prick up": {
+   "en": "to raise the ears to listen",
+   "zh": "竖起耳朵（听）；警觉起来"
+  },
+  "put about": {
+   "en": "to turn a boat round to sail the other way",
+   "zh": "（船）掉头；转向"
+  },
+  "reach out": {
+   "en": "to stretch out towards something",
+   "zh": "伸出；向外延伸"
+  },
+  "reckon up": {
+   "en": "to calculate or work out carefully",
+   "zh": "推算；仔细计算"
+  },
+  "rout out": {
+   "en": "to find and fetch someone from somewhere",
+   "zh": "把……找出来；驱赶出来"
+  },
+  "scramble down": {
+   "en": "to climb down with difficulty, using hands and feet",
+   "zh": "爬下；攀爬而下"
+  },
+  "set forth": {
+   "en": "to start out on a journey",
+   "zh": "出发；启程"
+  },
+  "show up": {
+   "en": "to make something visible; to appear",
+   "zh": "使显现；显露；出现"
+  },
+  "singe up": {
+   "en": "to sing from a place above",
+   "zh": "在上方歌唱"
+  },
+  "sleep down": {
+   "en": "to sleep at a lower or further-off place",
+   "zh": "在（低处或远处）睡觉"
+  },
+  "slip out": {
+   "en": "to leave quietly or secretly",
+   "zh": "溜出去；悄悄离开"
+  },
+  "speak up": {
+   "en": "to say something openly; to speak more loudly",
+   "zh": "开口说出来；大声说"
+  },
+  "spring down": {
+   "en": "to jump or run down quickly",
+   "zh": "跳下；飞奔而下"
+  },
+  "stand out": {
+   "en": "to project or jut outwards; to be easily noticed",
+   "zh": "突出；伸出；显眼"
+  },
+  "steam up": {
+   "en": "to rise as steam or vapour",
+   "zh": "蒸汽升腾；冒起水汽"
+  },
+  "straighten up": {
+   "en": "to stand or sit upright",
+   "zh": "挺直身子；直起身"
+  },
+  "stream out": {
+   "en": "to pour out in a steady flow",
+   "zh": "涌出；倾泻而出；（光）射出"
+  },
+  "stride on": {
+   "en": "to keep walking with long steps",
+   "zh": "大步继续走；阔步向前"
+  },
+  "stump off": {
+   "en": "to walk away with heavy stiff steps",
+   "zh": "迈着沉重的步子走开"
+  },
+  "swim up": {
+   "en": "to move up through water",
+   "zh": "游上来；向上游"
+  },
+  "take in": {
+   "en": "to take or choose in the end",
+   "zh": "最终采取；最后选择"
+  },
+  "throw down": {
+   "en": "to knock or pull down violently",
+   "zh": "推倒；拆毁；扔下"
+  },
+  "toil along": {
+   "en": "to move along slowly with great effort",
+   "zh": "艰难前行；吃力地走着"
+  },
+  "trail off": {
+   "en": "to fade away gradually; to become quieter",
+   "zh": "逐渐减弱；渐远"
+  },
+  "trot down": {
+   "en": "to move down at a quick light pace",
+   "zh": "小跑着下去；快步走下"
+  },
+  "tumble down": {
+   "en": "to fall or flow down with a rolling motion",
+   "zh": "翻滚而下；跌落"
+  },
+  "turn over": {
+   "en": "to roll onto the other side; to think about",
+   "zh": "翻身；翻过来；仔细考虑"
+  },
+  "wander down": {
+   "en": "to move down in a winding, aimless way",
+   "zh": "蜿蜒流下；漫步而下"
+  },
+  "weigh up": {
+   "en": "to judge or consider carefully",
+   "zh": "权衡；仔细估量"
+  },
+  "whistle down": {
+   "en": "to move down with a whistling sound",
+   "zh": "呼啸而下；带着哨声飞过"
+  },
+  "write down": {
+   "en": "to record in writing",
+   "zh": "写下；记录下来"
+  },
+  "go off": {
+   "en": "to leave; to go away on a journey",
+   "zh": "离开；出发"
+  },
+  "make up": {
+   "en": "to decide firmly; to settle a question by deciding",
+   "zh": "决定；下定决心"
+  },
+  "sit up": {
+   "en": "to rise to a sitting position; to stay awake late",
+   "zh": "坐起来；熬夜"
+  },
+  "go down": {
+   "en": "to move or travel downward; (of the sun) to set",
+   "zh": "下去；下降；（太阳）落下"
+  },
+  "climb up": {
+   "en": "to move upward by climbing",
+   "zh": "爬上去；向上攀登"
+  },
+  "get out": {
+   "en": "to leave a place; to take or bring something out; (command) go away",
+   "zh": "出去；取出；拿出来；滚开"
+  },
+  "keep on": {
+   "en": "to continue; to go on without stopping",
+   "zh": "继续；不停地做"
+  },
+  "wake up": {
+   "en": "to stop sleeping; to rouse from sleep",
+   "zh": "醒来；唤醒"
+  },
+  "jump up": {
+   "en": "to spring to one's feet; to leap upward",
+   "zh": "跳起来；一跃而起"
+  },
+  "peer out": {
+   "en": "to look out carefully from a hidden place",
+   "zh": "向外窥视；探头张望"
+  },
+  "settle down": {
+   "en": "to begin a steady, quiet life; to become calm",
+   "zh": "安顿下来；定居；平静下来"
+  },
+  "loom up": {
+   "en": "to appear suddenly as a large, unclear shape",
+   "zh": "隐约出现；突然显现"
+  },
+  "stick out": {
+   "en": "to extend beyond a surface; to push out part of the body",
+   "zh": "伸出；突出；探出"
+  },
+  "get down": {
+   "en": "to move to a lower place; to climb down",
+   "zh": "下来；下去；下车"
+  },
+  "break in": {
+   "en": "to interrupt someone who is speaking",
+   "zh": "插话；打断"
+  },
+  "die down": {
+   "en": "to become less strong or active; to stop gradually",
+   "zh": "平息；减弱；逐渐消失"
+  },
+  "get in": {
+   "en": "to enter a place; to go inside",
+   "zh": "进入；进去"
+  },
+  "hurry off": {
+   "en": "to leave quickly; to rush away",
+   "zh": "匆匆离开；急忙赶去"
+  },
+  "let out": {
+   "en": "to make a sound; to reveal a secret",
+   "zh": "发出（声音）；泄露（秘密）"
+  },
+  "put in": {
+   "en": "to place or push inside; to interrupt with an opinion",
+   "zh": "放入；伸进；插嘴干涉"
+  },
+  "roll off": {
+   "en": "to fall off a surface by rolling",
+   "zh": "滚落；滚下"
+  },
+  "shut out": {
+   "en": "to keep out; to block from view",
+   "zh": "挡住；遮住；把……关在外面"
+  },
+  "take out": {
+   "en": "to remove or bring out from a container or place",
+   "zh": "取出；拿出"
+  },
+  "wander off": {
+   "en": "to move away without a fixed direction; to stray",
+   "zh": "漫无目的地走开；蜿蜒伸向远方"
+  },
+  "begin with": {
+   "en": "as a first step; at first, before anything else",
+   "zh": "首先；一开始；先从……入手"
+  },
+  "bring in": {
+   "en": "to carry or lead inside; to bring along as an offering",
+   "zh": "带进来；抬进来；带来（礼物）"
+  },
+  "clear up": {
+   "en": "to make clear or explain; to tidy a place",
+   "zh": "澄清；弄清；收拾整理"
+  },
+  "come over": {
+   "en": "to move across to where someone is",
+   "zh": "走过来；到……这边来"
+  },
+  "deal out": {
+   "en": "to give or distribute to others",
+   "zh": "分发；给予；施加"
+  },
+  "draw on": {
+   "en": "(of evening or night) to approach; to come nearer",
+   "zh": "（傍晚、夜晚）渐渐临近"
+  },
+  "dwell in": {
+   "en": "to live in a place",
+   "zh": "居住；住在……"
+  },
+  "gather up": {
+   "en": "to pick up and collect things together",
+   "zh": "捡起；收拾拢来"
+  },
+  "jump down": {
+   "en": "to leap down from a height",
+   "zh": "跳下；跳下去"
+  },
+  "leap down": {
+   "en": "to jump down; (of water) to fall down",
+   "zh": "跳下；（水流）飞泻而下"
+  },
+  "open out": {
+   "en": "to spread out before one; to speak freely of one's thoughts",
+   "zh": "展开；展现；敞开心扉"
+  },
+  "pop up": {
+   "en": "to appear suddenly and unexpectedly",
+   "zh": "突然出现；冒出来"
+  },
+  "put forth": {
+   "en": "to use or exert power or strength",
+   "zh": "使出；发挥（力量）"
+  },
+  "roll down": {
+   "en": "to move down a slope by rolling",
+   "zh": "滚下；滚落下来"
+  },
+  "shine down": {
+   "en": "to send light downward from above",
+   "zh": "（阳光）照下来；照耀"
+  },
+  "slow down": {
+   "en": "to become slower; to move at a lower speed",
+   "zh": "放慢；慢下来"
+  },
+  "stare up": {
+   "en": "to look fixedly upward",
+   "zh": "抬头凝视；仰望"
+  },
+  "sweep off": {
+   "en": "to carry away suddenly; to overwhelm someone emotionally",
+   "zh": "卷走；带走；使神魂颠倒"
+  },
+  "tower up": {
+   "en": "to rise very high above its surroundings",
+   "zh": "高耸；矗立"
+  },
+  "walk off": {
+   "en": "to leave on foot",
+   "zh": "走开；走去"
+  },
+  "bear down": {
+   "en": "to move quickly and threateningly toward someone",
+   "zh": "逼近；压过来；冲向"
+  },
+  "bolt off": {
+   "en": "to run away suddenly and quickly",
+   "zh": "猛然跑开；飞奔逃走"
+  },
+  "break up": {
+   "en": "to break into pieces; to smash",
+   "zh": "打碎；弄碎"
+  },
+  "burst out": {
+   "en": "to begin suddenly, as with laughter or shouting",
+   "zh": "突然开始（大笑、喊叫）"
+  },
+  "carry out": {
+   "en": "to take someone out of a place; to perform a task or order",
+   "zh": "抬出去；执行；完成（任务）"
+  },
+  "cast over": {
+   "en": "to throw something across to the other side",
+   "zh": "抛过；扔过（河）"
+  },
+  "clamber up": {
+   "en": "to climb with difficulty, using hands and feet",
+   "zh": "攀爬；艰难地爬上"
+  },
+  "come through": {
+   "en": "to get through a difficult place or time safely",
+   "zh": "穿过；顺利通过（困境）"
+  },
+  "cut along": {
+   "en": "to go quickly along a route; to hurry",
+   "zh": "沿着……快步走；赶快走"
+  },
+  "drag in": {
+   "en": "to introduce something irrelevant or unwelcome",
+   "zh": "把……硬拉进来；插入（不相关的话）"
+  },
+  "draw off": {
+   "en": "to move away; to retreat",
+   "zh": "撤退；退去；离开"
+  },
+  "eat up": {
+   "en": "to consume or destroy gradually; to eat all of something",
+   "zh": "吞噬；逐渐消耗；吃光"
+  },
+  "fight on": {
+   "en": "to continue fighting",
+   "zh": "继续战斗；坚持战斗"
+  },
+  "flame up": {
+   "en": "to rise suddenly and strongly, as a feeling",
+   "zh": "（感情）突然燃起；骤然升起"
+  },
+  "float up": {
+   "en": "to rise or drift upward",
+   "zh": "飘上来；浮升"
+  },
+  "foam down": {
+   "en": "to flow down with white foam",
+   "zh": "（水流）带着泡沫奔流而下"
+  },
+  "gaze out": {
+   "en": "to look out steadily into the distance",
+   "zh": "凝望；向远处眺望"
+  },
+  "get on": {
+   "en": "to make progress with a task; to continue doing something",
+   "zh": "继续做；进展；接着干"
+  },
+  "grow up": {
+   "en": "to become an adult",
+   "zh": "长大；成长"
+  },
+  "head off": {
+   "en": "to turn someone aside from a direction; to intercept",
+   "zh": "把……引开；拦阻；使转向"
+  },
+  "hood up": {
+   "en": "to pull a hood over one's head",
+   "zh": "戴上兜帽；拉起兜帽"
+  },
+  "hurry down": {
+   "en": "to move quickly down to a place",
+   "zh": "匆忙下去；赶下去"
+  },
+  "journey in": {
+   "en": "to travel in or within a place",
+   "zh": "在……中游历；游历"
+  },
+  "kneel down": {
+   "en": "to go down on one's knees",
+   "zh": "跪下；屈膝"
+  },
+  "lean up": {
+   "en": "to rise into view at an angle, as a star",
+   "zh": "（星辰）斜升；升起"
+  },
+  "let in": {
+   "en": "to allow someone to enter",
+   "zh": "让……进来；准许进入"
+  },
+  "lock up": {
+   "en": "to shut away and lock; to keep securely",
+   "zh": "锁好；锁起来收藏"
+  },
+  "mount up": {
+   "en": "to climb to a higher place",
+   "zh": "登上；爬上去"
+  },
+  "pass in": {
+   "en": "to go in through an entrance",
+   "zh": "进入；进去"
+  },
+  "peep out": {
+   "en": "to appear partly from behind something; to look out briefly",
+   "zh": "若隐若现；露出；探头看"
+  },
+  "peer up": {
+   "en": "to look upward with difficulty",
+   "zh": "向上凝视；抬头细看"
+  },
+  "point away": {
+   "en": "to indicate a direction at a distance",
+   "zh": "指向远方；指着远处"
+  },
+  "pour down": {
+   "en": "to pour liquid down over something",
+   "zh": "浇下；倒在……上"
+  },
+  "puff out": {
+   "en": "to blow in a short burst and then stop",
+   "zh": "（风）吹一阵就停；渐渐平息"
+  },
+  "put over": {
+   "en": "to put on clothing over what is already worn",
+   "zh": "套在外面；穿在最外面"
+  },
+  "reach up": {
+   "en": "to extend as far as; to stretch upward or along",
+   "zh": "延伸到；向上伸展"
+  },
+  "ride across": {
+   "en": "to cross a place on horseback",
+   "zh": "骑马穿过"
+  },
+  "ruffle up": {
+   "en": "to make something untidy or uneven; to rumple",
+   "zh": "弄乱；弄皱；弄蓬松"
+  },
+  "scramble off": {
+   "en": "to leave a place quickly and awkwardly",
+   "zh": "爬离；慌忙离开"
+  },
+  "shelve down": {
+   "en": "to slope downward gradually",
+   "zh": "向下倾斜；缓缓下倾"
+  },
+  "shut in": {
+   "en": "to enclose so that there is no way out",
+   "zh": "把……关在里面；围困"
+  },
+  "single out": {
+   "en": "to choose one person from a group for special treatment",
+   "zh": "单独挑出；区别对待"
+  },
+  "sleep in": {
+   "en": "to spend time asleep; to sleep later than usual",
+   "zh": "睡觉；睡懒觉"
+  },
+  "slope down": {
+   "en": "to go downward at an angle",
+   "zh": "向下倾斜；下坡"
+  },
+  "speed up": {
+   "en": "to move faster; to hurry along a route",
+   "zh": "加快；加速；沿路快走"
+  },
+  "spring out": {
+   "en": "to leap or shoot out suddenly",
+   "zh": "突然喷出；跃出"
+  },
+  "stare out": {
+   "en": "to look out fixedly into the distance",
+   "zh": "向外凝视；盯着远处"
+  },
+  "step down": {
+   "en": "to come down from a higher place; to leave an official post",
+   "zh": "走下来；下台阶；卸任"
+  },
+  "strain down": {
+   "en": "to stretch out with effort toward something below",
+   "zh": "用力向下伸；探向下方"
+  },
+  "stretch away": {
+   "en": "to extend far into the distance",
+   "zh": "延伸；绵延"
+  },
+  "stride up": {
+   "en": "to walk up with long steps",
+   "zh": "大步走上来；阔步走来"
+  },
+  "swallow up": {
+   "en": "to absorb completely; to make something disappear",
+   "zh": "吞没；淹没；使消失"
+  },
+  "swing off": {
+   "en": "to turn away and leave quickly",
+   "zh": "掉头离开；转身走开"
+  },
+  "take on": {
+   "en": "to become upset and agitated; to make a fuss",
+   "zh": "变得激动；大吵大闹；发愁"
+  },
+  "throw on": {
+   "en": "to put on or add quickly, as fuel or clothing",
+   "zh": "添上（柴火）；匆匆穿上"
+  },
+  "toil up": {
+   "en": "to climb or walk up with great effort",
+   "zh": "艰难地爬上；吃力地上坡"
+  },
+  "trail out": {
+   "en": "to come out slowly as a long thin stream",
+   "zh": "（烟）缓缓飘出；拖出"
+  },
+  "trot in": {
+   "en": "to come in at a quick, light pace",
+   "zh": "小跑进来"
+  },
+  "turn about": {
+   "en": "to turn around to face the other way",
+   "zh": "转身；掉头；转过身来"
+  },
+  "venture on": {
+   "en": "to dare to do or attempt something",
+   "zh": "敢于；冒险做；斗胆尝试"
+  },
+  "ward off": {
+   "en": "to keep away an attack or something unwanted",
+   "zh": "挡开；避开；抵御"
+  },
+  "welcome back": {
+   "en": "to greet someone who is returning",
+   "zh": "欢迎回来；迎接归来"
+  },
+  "win through": {
+   "en": "to reach a place or goal despite difficulty",
+   "zh": "成功到达；克服困难抵达"
+  },
+  "write out": {
+   "en": "to write something in full, by hand",
+   "zh": "写出；写好；誊写"
+  }
+ }
+}

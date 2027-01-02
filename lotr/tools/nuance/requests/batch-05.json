@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a big apple, plainly larger than ordinary, caption \"BIG\". Top middle: a large dog, tall and heavy, caption \"LARGE\". Top right: a great oak tree, wide and impressive, caption \"GREAT\". Bottom left: a huge boulder, far taller than the figure beside it, caption \"HUGE\". Bottom middle: a vast plain stretching to the horizon, caption \"VAST\". Bottom right: an enormous mountain filling the panel, caption \"ENORMOUS\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-large"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a small bird on a branch, caption \"SMALL\". Top middle: a little child holding a flower, caption \"LITTLE\". Top right: a tiny insect on a leaf, barely visible, caption \"TINY\". Bottom left: a minute speck of dust in a sunbeam, caption \"MINUTE\". Bottom middle: a slender reed bending in the wind, caption \"SLENDER\". Bottom right: a narrow path between two hedges, caption \"NARROW\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-small"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a good round loaf of bread, fresh and well baked, caption \"GOOD\". Top middle: an excellent loaf, golden and perfect, with a sprig of herbs, caption \"EXCELLENT\". Top right: a splendid feast on a long table with candles, caption \"SPLENDID\". Bottom left: a bad apple, bruised and rotten, caption \"BAD\". Bottom middle: an evil dagger with a dark, cursed blade, caption \"EVIL\". Bottom right: a terrible storm over a dark sea, caption \"TERRIBLE\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-goodbad"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a beautiful face, calm and perfectly proportioned, caption \"BEAUTIFUL\". Top middle: a lovely face, warm and kind, with a soft smile, caption \"LOVELY\". Top right: a pretty face, delicate and youthful, caption \"PRETTY\". Bottom left: a handsome face, strong and regular in feature, caption \"HANDSOME\". Bottom middle: a fair face, pale and radiant like a queen in a song, caption \"FAIR\". Bottom right: a plain face, ordinary and unremarkable, neither ugly nor beautiful, caption \"PLAIN\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-beauty"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a happy face with a gentle smile, caption \"HAPPY\". Top middle: a glad face, pleased at good news, caption \"GLAD\". Top right: a cheerful face, bright and lively, eyes crinkled, caption \"CHEERFUL\". Bottom left: a merry face, laughing with the mouth open, caption \"MERRY\". Bottom middle: a sad face with downturned mouth and lowered eyes, caption \"SAD\". Bottom right: a miserable face, wet with tears and drawn with grief, caption \"MISERABLE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-happy"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: an angry face, brows drawn down, mouth tight, caption \"ANGRY\". Top middle: a cross face, pouting and frowning over a small thing, caption \"CROSS\". Top right: an annoyed face, eyes rolling to one side, caption \"ANNOYED\". Bottom left: an indignant face, chin up, eyes wide with outrage at an injustice, caption \"INDIGNANT\". Bottom middle: a furious face, red, shouting, eyes blazing, caption \"FURIOUS\". Bottom right: a sullen face, turned away, lips pressed together, caption \"SULLEN\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-angry"
+  }
+ ]
+}

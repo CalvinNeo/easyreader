@@ -1,0 +1,721 @@
+{
+ "_note": "专名与术语对照表（人教版常见译名）。用于对齐锚点和术语差异检测；请按你手上的版本核对后再补充。 第二部的专名已逐个对照工作区内人教版译本核实；该电子文本正文中全名省略间隔号「·」，词卡仍显示规范译名。",
+ "terms": [
+  {
+   "en": "Harry Potter",
+   "zh": "哈利·波特"
+  },
+  {
+   "en": "Harry",
+   "zh": "哈利"
+  },
+  {
+   "en": "Hermione Granger",
+   "zh": "赫敏·格兰杰"
+  },
+  {
+   "en": "Hermione",
+   "zh": "赫敏"
+  },
+  {
+   "en": "Ron Weasley",
+   "zh": "罗恩·韦斯莱"
+  },
+  {
+   "en": "Ron",
+   "zh": "罗恩"
+  },
+  {
+   "en": "Neville Longbottom",
+   "zh": "纳威·隆巴顿"
+  },
+  {
+   "en": "Draco Malfoy",
+   "zh": "德拉科·马尔福"
+  },
+  {
+   "en": "Malfoy",
+   "zh": "马尔福"
+  },
+  {
+   "en": "Goyle",
+   "zh": "高尔"
+  },
+  {
+   "en": "Crabbe",
+   "zh": "克拉布"
+  },
+  {
+   "en": "Pansy Parkinson",
+   "zh": "潘西·帕金森"
+  },
+  {
+   "en": "Seamus Finnigan",
+   "zh": "西莫·斐尼甘"
+  },
+  {
+   "en": "Dean Thomas",
+   "zh": "迪安·托马斯"
+  },
+  {
+   "en": "Lavender Brown",
+   "zh": "拉文德·布朗"
+  },
+  {
+   "en": "Parvati Patil",
+   "zh": "帕瓦蒂·佩蒂尔"
+  },
+  {
+   "en": "Oliver Wood",
+   "zh": "奥利弗·伍德"
+  },
+  {
+   "en": "Lee Jordan",
+   "zh": "李·乔丹"
+  },
+  {
+   "en": "Angelina Johnson",
+   "zh": "安吉利娜·约翰逊"
+  },
+  {
+   "en": "Albus Dumbledore",
+   "zh": "阿不思·邓布利多"
+  },
+  {
+   "en": "Dumbledore",
+   "zh": "邓布利多"
+  },
+  {
+   "en": "Minerva McGonagall",
+   "zh": "米勒娃·麦格"
+  },
+  {
+   "en": "McGonagall",
+   "zh": "麦格"
+  },
+  {
+   "en": "Rubeus Hagrid",
+   "zh": "鲁伯·海格"
+  },
+  {
+   "en": "Hagrid",
+   "zh": "海格"
+  },
+  {
+   "en": "Severus Snape",
+   "zh": "西弗勒斯·斯内普"
+  },
+  {
+   "en": "Snape",
+   "zh": "斯内普"
+  },
+  {
+   "en": "Quirrell",
+   "zh": "奇洛"
+  },
+  {
+   "en": "Madam Hooch",
+   "zh": "霍琦夫人"
+  },
+  {
+   "en": "Hooch",
+   "zh": "霍琦"
+  },
+  {
+   "en": "Madam Pomfrey",
+   "zh": "庞弗雷夫人"
+  },
+  {
+   "en": "Professor Sprout",
+   "zh": "斯普劳特教授"
+  },
+  {
+   "en": "Professor Flitwick",
+   "zh": "弗立维教授"
+  },
+  {
+   "en": "Professor Binns",
+   "zh": "宾斯教授"
+  },
+  {
+   "en": "Filch",
+   "zh": "费尔奇"
+  },
+  {
+   "en": "Peeves",
+   "zh": "皮皮鬼"
+  },
+  {
+   "en": "Nearly Headless Nick",
+   "zh": "差点没头的尼克"
+  },
+  {
+   "en": "Fat Lady",
+   "zh": "胖夫人"
+  },
+  {
+   "en": "Bloody Baron",
+   "zh": "血人巴罗"
+  },
+  {
+   "en": "Vernon Dursley",
+   "zh": "弗农·德思礼"
+  },
+  {
+   "en": "Petunia Dursley",
+   "zh": "佩妮·德思礼"
+  },
+  {
+   "en": "Dudley Dursley",
+   "zh": "达力·德思礼"
+  },
+  {
+   "en": "Dursley",
+   "zh": "德思礼"
+  },
+  {
+   "en": "Mrs Figg",
+   "zh": "费格太太"
+  },
+  {
+   "en": "Hedwig",
+   "zh": "海德薇"
+  },
+  {
+   "en": "Norbert",
+   "zh": "诺伯"
+  },
+  {
+   "en": "Charlie Weasley",
+   "zh": "查理·韦斯莱"
+  },
+  {
+   "en": "Bill Weasley",
+   "zh": "比尔·韦斯莱"
+  },
+  {
+   "en": "Percy Weasley",
+   "zh": "珀西·韦斯莱"
+  },
+  {
+   "en": "Fred Weasley",
+   "zh": "弗雷德·韦斯莱"
+  },
+  {
+   "en": "George Weasley",
+   "zh": "乔治·韦斯莱"
+  },
+  {
+   "en": "Ginny Weasley",
+   "zh": "金妮·韦斯莱"
+  },
+  {
+   "en": "Molly Weasley",
+   "zh": "莫丽·韦斯莱"
+  },
+  {
+   "en": "Arthur Weasley",
+   "zh": "亚瑟·韦斯莱"
+  },
+  {
+   "en": "Nicolas Flamel",
+   "zh": "尼可·勒梅"
+  },
+  {
+   "en": "Flamel",
+   "zh": "勒梅"
+  },
+  {
+   "en": "Voldemort",
+   "zh": "伏地魔"
+  },
+  {
+   "en": "You-Know-Who",
+   "zh": "神秘人"
+  },
+  {
+   "en": "Lily Potter",
+   "zh": "莉莉·波特"
+  },
+  {
+   "en": "James Potter",
+   "zh": "詹姆斯·波特"
+  },
+  {
+   "en": "Ollivander",
+   "zh": "奥利凡德"
+  },
+  {
+   "en": "Madam Malkin",
+   "zh": "摩金夫人"
+  },
+  {
+   "en": "Fluffy",
+   "zh": "路威"
+  },
+  {
+   "en": "Hogwarts",
+   "zh": "霍格沃茨"
+  },
+  {
+   "en": "Gryffindor",
+   "zh": "格兰芬多"
+  },
+  {
+   "en": "Slytherin",
+   "zh": "斯莱特林"
+  },
+  {
+   "en": "Ravenclaw",
+   "zh": "拉文克劳"
+  },
+  {
+   "en": "Hufflepuff",
+   "zh": "赫奇帕奇"
+  },
+  {
+   "en": "Diagon Alley",
+   "zh": "对角巷"
+  },
+  {
+   "en": "Privet Drive",
+   "zh": "女贞路"
+  },
+  {
+   "en": "Gringotts",
+   "zh": "古灵阁"
+  },
+  {
+   "en": "Leaky Cauldron",
+   "zh": "破釜酒吧"
+  },
+  {
+   "en": "King's Cross",
+   "zh": "国王十字车站"
+  },
+  {
+   "en": "Platform Nine and Three-Quarters",
+   "zh": "九又四分之三站台"
+  },
+  {
+   "en": "Hogwarts Express",
+   "zh": "霍格沃茨特快列车"
+  },
+  {
+   "en": "Little Whinging",
+   "zh": "小惠金区"
+  },
+  {
+   "en": "Surrey",
+   "zh": "萨里郡"
+  },
+  {
+   "en": "Great Hall",
+   "zh": "礼堂"
+  },
+  {
+   "en": "Common Room",
+   "zh": "公共休息室"
+  },
+  {
+   "en": "Flourish and Blotts",
+   "zh": "丽痕书店"
+  },
+  {
+   "en": "Sorting Hat",
+   "zh": "分院帽"
+  },
+  {
+   "en": "Quidditch",
+   "zh": "魁地奇"
+  },
+  {
+   "en": "Muggle",
+   "zh": "麻瓜"
+  },
+  {
+   "en": "Philosopher's Stone",
+   "zh": "魔法石"
+  },
+  {
+   "en": "Sorcerer's Stone",
+   "zh": "魔法石"
+  },
+  {
+   "en": "Mirror of Erised",
+   "zh": "厄里斯魔镜"
+  },
+  {
+   "en": "Invisibility Cloak",
+   "zh": "隐形衣"
+  },
+  {
+   "en": "Chocolate Frog",
+   "zh": "巧克力蛙"
+  },
+  {
+   "en": "Bertie Bott's Every Flavour Beans",
+   "zh": "比比多味豆"
+  },
+  {
+   "en": "Devil's Snare",
+   "zh": "魔鬼网"
+  },
+  {
+   "en": "Troll",
+   "zh": "巨怪"
+  },
+  {
+   "en": "Goblin",
+   "zh": "妖精"
+  },
+  {
+   "en": "Centaur",
+   "zh": "马人"
+  },
+  {
+   "en": "Unicorn",
+   "zh": "独角兽"
+  },
+  {
+   "en": "Potter",
+   "zh": "波特"
+  },
+  {
+   "en": "Weasley",
+   "zh": "韦斯莱"
+  },
+  {
+   "en": "Granger",
+   "zh": "格兰杰"
+  },
+  {
+   "en": "Longbottom",
+   "zh": "隆巴顿"
+  },
+  {
+   "en": "Patil",
+   "zh": "佩蒂尔"
+  },
+  {
+   "en": "Finnigan",
+   "zh": "斐尼甘"
+  },
+  {
+   "en": "Dobby",
+   "zh": "多比"
+  },
+  {
+   "en": "Gilderoy Lockhart",
+   "zh": "吉德罗·洛哈特"
+  },
+  {
+   "en": "Gilderoy",
+   "zh": "吉德罗"
+  },
+  {
+   "en": "Lockhart",
+   "zh": "洛哈特"
+  },
+  {
+   "en": "Colin Creevey",
+   "zh": "科林·克里维"
+  },
+  {
+   "en": "Colin",
+   "zh": "科林"
+  },
+  {
+   "en": "Creevey",
+   "zh": "克里维"
+  },
+  {
+   "en": "Justin Finch-Fletchley",
+   "zh": "贾斯廷·芬列里"
+  },
+  {
+   "en": "Finch-Fletchley",
+   "zh": "芬列里"
+  },
+  {
+   "en": "Moaning Myrtle",
+   "zh": "哭泣的桃金娘"
+  },
+  {
+   "en": "Myrtle",
+   "zh": "桃金娘"
+  },
+  {
+   "en": "Tom Riddle",
+   "zh": "汤姆·里德尔"
+  },
+  {
+   "en": "Tom Marvolo Riddle",
+   "zh": "汤姆·马沃罗·里德尔"
+  },
+  {
+   "en": "Aragog",
+   "zh": "阿拉戈克"
+  },
+  {
+   "en": "Fawkes",
+   "zh": "福克斯"
+  },
+  {
+   "en": "Cornelius Fudge",
+   "zh": "康奈利·福吉"
+  },
+  {
+   "en": "Fudge",
+   "zh": "福吉"
+  },
+  {
+   "en": "Lucius Malfoy",
+   "zh": "卢修斯·马尔福"
+  },
+  {
+   "en": "Lucius",
+   "zh": "卢修斯"
+  },
+  {
+   "en": "Borgin",
+   "zh": "博金"
+  },
+  {
+   "en": "Madam Pince",
+   "zh": "平斯夫人"
+  },
+  {
+   "en": "Sinistra",
+   "zh": "辛尼斯塔"
+  },
+  {
+   "en": "Penelope Clearwater",
+   "zh": "佩内洛·克里瓦特"
+  },
+  {
+   "en": "Alicia Spinnet",
+   "zh": "艾丽娅·斯平内特"
+  },
+  {
+   "en": "Katie Bell",
+   "zh": "凯蒂·贝尔"
+  },
+  {
+   "en": "Dippet",
+   "zh": "迪佩特"
+  },
+  {
+   "en": "Godric Gryffindor",
+   "zh": "戈德里克·格兰芬多"
+  },
+  {
+   "en": "Helga Hufflepuff",
+   "zh": "赫尔加·赫奇帕奇"
+  },
+  {
+   "en": "Rowena Ravenclaw",
+   "zh": "罗伊纳·拉文克劳"
+  },
+  {
+   "en": "Salazar Slytherin",
+   "zh": "萨拉查·斯莱特林"
+  },
+  {
+   "en": "Merlin",
+   "zh": "梅林"
+  },
+  {
+   "en": "Ginny",
+   "zh": "金妮"
+  },
+  {
+   "en": "Mrs. Weasley",
+   "zh": "韦斯莱夫人"
+  },
+  {
+   "en": "Mr. Weasley",
+   "zh": "韦斯莱先生"
+  },
+  {
+   "en": "the Burrow",
+   "zh": "陋居"
+  },
+  {
+   "en": "Knockturn Alley",
+   "zh": "翻倒巷"
+  },
+  {
+   "en": "Chamber of Secrets",
+   "zh": "密室"
+  },
+  {
+   "en": "Heir of Slytherin",
+   "zh": "斯莱特林的继承人"
+  },
+  {
+   "en": "Whomping Willow",
+   "zh": "打人柳"
+  },
+  {
+   "en": "Ford Anglia",
+   "zh": "福特安格里亚"
+  },
+  {
+   "en": "Anglia",
+   "zh": "安格里亚"
+  },
+  {
+   "en": "Azkaban",
+   "zh": "阿兹卡班"
+  },
+  {
+   "en": "Ministry of Magic",
+   "zh": "魔法部"
+  },
+  {
+   "en": "Daily Prophet",
+   "zh": "预言家日报"
+  },
+  {
+   "en": "Dueling Club",
+   "zh": "决斗俱乐部"
+  },
+  {
+   "en": "Deathday Party",
+   "zh": "忌辰晚会"
+  },
+  {
+   "en": "Polyjuice Potion",
+   "zh": "复方汤剂"
+  },
+  {
+   "en": "Polyjuice",
+   "zh": "复方汤剂"
+  },
+  {
+   "en": "Mandrake",
+   "zh": "曼德拉草"
+  },
+  {
+   "en": "pixies",
+   "zh": "小精灵"
+  },
+  {
+   "en": "Basilisk",
+   "zh": "蛇怪"
+  },
+  {
+   "en": "Parseltongue",
+   "zh": "蛇佬腔"
+  },
+  {
+   "en": "Mudblood",
+   "zh": "泥巴种"
+  },
+  {
+   "en": "Mudbloods",
+   "zh": "泥巴种"
+  },
+  {
+   "en": "Squib",
+   "zh": "哑炮"
+  },
+  {
+   "en": "Muggle-born",
+   "zh": "麻瓜出身"
+  },
+  {
+   "en": "pure-blood",
+   "zh": "纯血统"
+  },
+  {
+   "en": "Howler",
+   "zh": "吼叫信"
+  },
+  {
+   "en": "Floo powder",
+   "zh": "飞路粉"
+  },
+  {
+   "en": "Floo",
+   "zh": "飞路"
+  },
+  {
+   "en": "Vanishing Cabinet",
+   "zh": "消失柜"
+  },
+  {
+   "en": "Phoenix",
+   "zh": "凤凰"
+  },
+  {
+   "en": "Kwikspell",
+   "zh": "快速念咒"
+  },
+  {
+   "en": "house-elf",
+   "zh": "家养小精灵"
+  },
+  {
+   "en": "house-elves",
+   "zh": "家养小精灵"
+  },
+  {
+   "en": "Nimbus Two Thousand",
+   "zh": "光轮2000"
+  },
+  {
+   "en": "Magical Me",
+   "zh": "《会魔法的我》"
+  },
+  {
+   "en": "Travels with Trolls",
+   "zh": "《与巨怪同行》"
+  },
+  {
+   "en": "Voyages with Vampires",
+   "zh": "《与吸血鬼同船旅行》"
+  },
+  {
+   "en": "Mrs. Norris",
+   "zh": "洛丽丝夫人"
+  },
+  {
+   "en": "Errol",
+   "zh": "埃罗尔"
+  },
+  {
+   "en": "Scabbers",
+   "zh": "斑斑"
+  },
+  {
+   "en": "Crookshanks",
+   "zh": "克鲁克山"
+  },
+  {
+   "en": "Expelliarmus",
+   "zh": "除你武器"
+  },
+  {
+   "en": "Rictusempra",
+   "zh": "咧嘴呼啦啦"
+  },
+  {
+   "en": "Serpensortia",
+   "zh": "乌龙出洞"
+  },
+  {
+   "en": "Obliviate",
+   "zh": "一忘皆空"
+  },
+  {
+   "en": "Lumos",
+   "zh": "荧光闪烁"
+  },
+  {
+   "en": "petrified",
+   "zh": "石化"
+  }
+ ]
+}

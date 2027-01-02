@@ -1,0 +1,420 @@
+{
+  "entries": [
+    {
+      "id": "times",
+      "t": "The Times",
+      "m": [
+        "The Times",
+        "Saturday’s Times"
+      ],
+      "nop": 1,
+      "x": "The oldest and most authoritative British daily, the paper of the establishment. A leak in it is what makes Hacker ask how The Times knew the wording of a report before he did."
+    },
+    {
+      "id": "daily_telegraph",
+      "t": "The Daily Telegraph",
+      "m": [
+        "Daily Telegraph",
+        "the Telegraph"
+      ],
+      "nop": 1,
+      "x": "The conservative broadsheet of the City and the shires. Even a television interviewer measures his words by it: 'what would the Daily Telegraph say?'"
+    },
+    {
+      "id": "daily_mail",
+      "t": "The Daily Mail",
+      "m": [
+        "Daily Mail",
+        "the Mail",
+        "Mail"
+      ],
+      "nop": 1,
+      "x": "The biggest-selling British daily, right-wing and shrill. Hacker courts it with interviews and counts his column inches, then dreads the personal attack it prints on him."
+    },
+    {
+      "id": "guardian",
+      "t": "The Guardian (the Grauniad)",
+      "m": [
+        "The Guardian",
+        "Grauniad",
+        "Guardian"
+      ],
+      "nop": 1,
+      "x": "A British daily, traditionally centre-left; 'Grauniad' is Private Eye's nickname for its supposed typographical errors, and the book duly prints one ('The bodgers have dwelt in it for in it for generators'). Hacker uses the nickname as a sneer."
+    },
+    {
+      "id": "financial_times",
+      "t": "The Financial Times",
+      "m": [
+        "Financial Times",
+        "FT"
+      ],
+      "nop": 1,
+      "x": "The City daily read by bankers and economists. Its story, taken from the French press, is what exposes the bribery behind the Qumran contract."
+    },
+    {
+      "id": "daily_express",
+      "t": "The Daily Express",
+      "m": [
+        "the Express"
+      ],
+      "nop": 1,
+      "x": "The right-wing popular daily whose Lobby correspondent, Walter Fowler, is the man Hacker takes for a drink in Annie's Bar when he wants a leak planted."
+    },
+    {
+      "id": "the_sun",
+      "t": "The Sun",
+      "m": [
+        "the Sun",
+        "Sun"
+      ],
+      "nop": 1,
+      "x": "The mass-circulation tabloid famous for its page-three girls. Hacker is photographed with baby donkeys at its request, and fears the Private Eye caption it will inspire."
+    },
+    {
+      "id": "daily_mirror",
+      "t": "The Daily Mirror",
+      "m": [
+        "Daily Mirror",
+        "the Mirror",
+        "Mirror"
+      ],
+      "nop": 1,
+      "x": "The left-leaning tabloid. Hacker fears it will say he is 'murdering unborn babies' if he lets the Propanol scheme go ahead."
+    },
+    {
+      "id": "observer",
+      "t": "The Observer",
+      "m": [
+        "Observer"
+      ],
+      "nop": 1,
+      "x": "The liberal-left Sunday newspaper. Hacker cites an article he wrote for it as proof that he has long cared about the subject."
+    },
+    {
+      "id": "sundays",
+      "t": "The Sundays (the Sunday newspapers)",
+      "m": [
+        "in the Sundays",
+        "Sunday papers"
+      ],
+      "nop": 1,
+      "x": "The Sunday newspapers, the heavyweight Sunday press. Hacker expects them to print hostile articles and letters once his scheme becomes known."
+    },
+    {
+      "id": "private_eye",
+      "t": "Private Eye",
+      "m": [
+        "Private Eye"
+      ],
+      "nop": 1,
+      "x": "The British satirical magazine, feared by politicians for its exposures and its jokes. Hacker calls it a 'squalid little rag' and is terrified of what it has found out about him."
+    },
+    {
+      "id": "william_hickey",
+      "t": "William Hickey",
+      "m": [
+        "William Hickey"
+      ],
+      "nop": 1,
+      "x": "The Daily Express's gossip columnist about the rich and famous. In the book he supplies the paper's euphemism for Hacker's drunkenness: Hacker was 'overwrought'."
+    },
+    {
+      "id": "fleet_street",
+      "t": "Fleet Street",
+      "m": [
+        "Fleet Street"
+      ],
+      "nop": 1,
+      "x": "The London street that housed most national newspapers, used as a byword for the British press. Hacker wants it on his side, and the journalists on the plane to Qumran are all 'from Fleet Street'."
+    },
+    {
+      "id": "socialist_worker",
+      "t": "The Socialist Worker",
+      "m": [
+        "Socialist Worker"
+      ],
+      "nop": 1,
+      "x": "The newspaper of the far-left Socialist Workers Party. Hacker's daughter Lucy picks up the Daily Mail in disgust because it is not the Socialist Worker."
+    },
+    {
+      "id": "pravda",
+      "t": "Pravda",
+      "m": [
+        "Pravda"
+      ],
+      "nop": 1,
+      "x": "The Soviet Communist Party's daily newspaper, mentioned as the other paper Lucy would rather read."
+    },
+    {
+      "id": "exchange_telegraph",
+      "t": "Exchange Telegraph and Press Association",
+      "m": [
+        "Exchange Telegraph and Press Association"
+      ],
+      "nop": 1,
+      "x": "The two British news agencies that supply copy to the papers. After a row, Hacker's wife threatens to ring them about him."
+    },
+    {
+      "id": "bbc",
+      "t": "The BBC",
+      "m": [
+        "BBC2",
+        "BBC",
+        "the Beeb"
+      ],
+      "nop": 1,
+      "x": "The British Broadcasting Corporation, publicly funded but editorially independent; 'the Beeb' is its slang name. Its refusal to give in to government pressure is the point of Hacker's censorship row."
+    },
+    {
+      "id": "panorama",
+      "t": "Panorama",
+      "m": [
+        "Panorama"
+      ],
+      "nop": 1,
+      "x": "The BBC's long-running current affairs television programme. Hacker wants his broadcast filmed for it, and fears being seen as a minister who censors the BBC."
+    },
+    {
+      "id": "world_at_one",
+      "t": "The World at One",
+      "m": [
+        "World at One"
+      ],
+      "nop": 1,
+      "x": "A popular BBC radio current affairs programme of the 1970s and 1980s, in which Ludovic Kennedy interviews Hacker."
+    },
+    {
+      "id": "today_nationwide",
+      "t": "Today and Nationwide",
+      "m": [
+        "Today and Nationwide",
+        "Nationwide"
+      ],
+      "nop": 1,
+      "x": "Two television programmes due to cover Hacker's scheme; he is later interviewed by Sue Lawley for Nationwide."
+    },
+    {
+      "id": "world_in_focus",
+      "t": "World in Focus",
+      "m": [
+        "World in Focus"
+      ],
+      "nop": 1,
+      "x": "A television current affairs programme on the rival network. Hacker is invited onto it after his Topic interview, and wins his first memorable victory over his officials there."
+    },
+    {
+      "id": "topic",
+      "t": "Topic",
+      "m": [
+        "Topic"
+      ],
+      "nop": 1,
+      "x": "A television interview programme on which Robert McKenzie questions Hacker about the National Data Base; the BBC's transcript of the interview is printed in the book."
+    },
+    {
+      "id": "itv",
+      "t": "ITV",
+      "m": [
+        "ITV"
+      ],
+      "nop": 1,
+      "x": "Independent Television, the commercial rival to the BBC. Sir Humphrey's suggestion that televised Parliament should be entrusted to it makes Hacker explode."
+    },
+    {
+      "id": "robert_mckenzie",
+      "t": "Robert McKenzie",
+      "m": [
+        "Robert McKenzie",
+        "Bob McKenzie",
+        "McKenzie"
+      ],
+      "nop": 1,
+      "x": "A Canadian-born political scientist at the London School of Economics and a BBC political interviewer. In the book he questions Hacker on television and comments on his chances of office."
+    },
+    {
+      "id": "robin_day",
+      "t": "Robin Day",
+      "m": [
+        "Robin Day"
+      ],
+      "nop": 1,
+      "x": "The BBC's best-known political interviewer. In the book he seems doubtful about Hacker's chances of a Cabinet post."
+    },
+    {
+      "id": "ludovic_kennedy",
+      "t": "Ludovic Kennedy",
+      "m": [
+        "Ludovic Kennedy",
+        "Ludo"
+      ],
+      "nop": 1,
+      "x": "A British broadcaster and journalist, known for his campaigns against the death penalty. In the book he is making a television documentary on Civil Defence that Hacker wants stopped."
+    },
+    {
+      "id": "the_lobby",
+      "t": "The Lobby (the parliamentary press lobby)",
+      "m": [
+        "Lobby Correspondents",
+        "the Lobby"
+      ],
+      "nop": 1,
+      "x": "The Lobby: the parliamentary correspondents who take unattributable briefings from the Prime Minister's press secretary in return for self-censorship. The book calls it the best way yet devised for taking the public into the government's confidence."
+    },
+    {
+      "id": "eec",
+      "t": "European Economic Community (EEC) / the Common Market",
+      "m": [
+        "Common Market",
+        "EEC"
+      ],
+      "nop": 1,
+      "x": "The European Economic Community, the 'Common Market'. Hacker is pro-Europe but anti-Brussels, and learns that the Civil Service joined it in order to make sure it did not work."
+    },
+    {
+      "id": "european_community",
+      "t": "European Community (EC)",
+      "m": [
+        "European Community"
+      ],
+      "nop": 1,
+      "x": "The European Community, the umbrella over the EEC and its sister bodies. The book names it as the body whose Committee of Permanent Representatives is COREPER."
+    },
+    {
+      "id": "brussels",
+      "t": "Brussels",
+      "m": [
+        "Brussels"
+      ],
+      "nop": 1,
+      "x": "The seat of the European Commission and the Community's administrative capital. In the book it stands for the whole Brussels bureaucracy: Hacker is 'pro-Europe but anti-Brussels'."
+    },
+    {
+      "id": "coreper",
+      "t": "COREPER",
+      "m": [
+        "COREPER"
+      ],
+      "nop": 1,
+      "x": "The Committee of Permanent Representatives to the European Community, the member states' ambassadors in Brussels (pronounced 'co-ray-pair'). Sir Humphrey uses it to bury Hacker in acronyms."
+    },
+    {
+      "id": "carecom",
+      "t": "CARECOM (the Caribbean Common Market)",
+      "m": [
+        "Caribbean Common Market",
+        "CARECOM"
+      ],
+      "nop": 1,
+      "x": "The Caribbean Common Market, another acronym in Sir Humphrey's barrage, explained by the editors in a footnote."
+    },
+    {
+      "id": "un",
+      "t": "United Nations (UN)",
+      "m": [
+        "United Nations",
+        "UN"
+      ],
+      "nop": 1,
+      "x": "The United Nations. Hacker and Sir Humphrey agree that the more members it has, the more arguments can be stirred up and the more futile it becomes."
+    },
+    {
+      "id": "ecosoc",
+      "t": "ECOSOC",
+      "m": [
+        "ECOSOC"
+      ],
+      "nop": 1,
+      "x": "The Economic and Social Council of the United Nations, one of the acronyms Sir Humphrey uses to confuse Hacker."
+    },
+    {
+      "id": "unido",
+      "t": "UNIDO",
+      "m": [
+        "UNIDO"
+      ],
+      "nop": 1,
+      "x": "The United Nations Industrial Development Organisation, another acronym in the same barrage."
+    },
+    {
+      "id": "ibrd",
+      "t": "IBRD (the World Bank)",
+      "m": [
+        "IBRD"
+      ],
+      "nop": 1,
+      "x": "The International Bank for Reconstruction and Development, the World Bank's proper name. It is half of the 'IBRD–OECD row' Sir Humphrey invokes."
+    },
+    {
+      "id": "oecd",
+      "t": "OECD",
+      "m": [
+        "OECD"
+      ],
+      "nop": 1,
+      "x": "The Organisation for Economic Co-operation and Development, the club of rich Western economies, invoked in the same acronym barrage."
+    },
+    {
+      "id": "nato",
+      "t": "NATO",
+      "m": [
+        "NATO"
+      ],
+      "nop": 1,
+      "x": "The North Atlantic Treaty Organisation, the Western military alliance. In the book it awards the fictional Napoleon Prize, and its summits are a good place to send the Prime Minister."
+    },
+    {
+      "id": "efta",
+      "t": "EFTA",
+      "m": [
+        "EFTA"
+      ],
+      "nop": 1,
+      "x": "The European Free Trade Association, the free-trade bloc Britain joined in 1960 and left in 1972, mentioned by the editors as a footnote to a failed policy."
+    },
+    {
+      "id": "seato",
+      "t": "SEATO",
+      "m": [
+        "SEATO"
+      ],
+      "nop": 1,
+      "x": "The South-East Asia Treaty Organisation, the Western alliance in Asia. It appears in Sir Humphrey's panicky list of allies and enemies."
+    },
+    {
+      "id": "commonwealth",
+      "t": "The Commonwealth",
+      "m": [
+        "the Commonwealth Secretariat",
+        "Commonwealth Education Centre",
+        "Commonwealth leaders",
+        "Commonwealth summits",
+        "in the Commonwealth"
+      ],
+      "nop": 1,
+      "x": "The Commonwealth, the association of Britain and its former territories. In the book its leaders press the Palace, its summits are another place to send the Prime Minister, and being 'Jailed by the British' is its highest honour."
+    },
+    {
+      "id": "buranda",
+      "t": "Buranda",
+      "m": [
+        "BURANDAN AIRWAYS",
+        "Burandan",
+        "Buranda"
+      ],
+      "nop": 1,
+      "x": "A fictional African state, formerly 'British Equatorial Africa', of which Hacker has never heard. He calls it a 'tin-pot little African country' while Sir Humphrey insists it is an LDC; its new President turns out to be his old university friend Charlie Umtali, and its cables come from Mungoville."
+    },
+    {
+      "id": "qumran",
+      "t": "Qumran",
+      "m": [
+        "Qumranis",
+        "Qumrani",
+        "Qumran"
+      ],
+      "nop": 1,
+      "x": "A fictional oil sheikhdom in the Persian Gulf, ruled by a King and Prince Mohammed, where alcohol is forbidden and contracts are won by bribery. Hacker's trade mission there ends in the rosewater-jar scandal."
+    }
+  ]
+}

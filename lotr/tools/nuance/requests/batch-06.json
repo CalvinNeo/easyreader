@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: an afraid figure, shoulders hunched, eyes wide, caption \"AFRAID\". Top middle: a frightened figure jumping back with a start, caption \"FRIGHTENED\". Top right: a terrified figure, trembling, hands raised to shield the face, caption \"TERRIFIED\". Bottom left: an uneasy figure, fidgeting and glancing sideways, caption \"UNEASY\". Bottom middle: a brave figure standing firm with a sword held steady, caption \"BRAVE\". Bottom right: a bold figure striding forward, chin high, caption \"BOLD\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-afraid"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: an old man with a white beard leaning on a stick, caption \"OLD\". Top middle: an ancient stone circle on a hill, worn by time, caption \"ANCIENT\". Top right: an aged tree, gnarled and hollow, caption \"AGED\". Bottom left: a venerable greybeard in a long robe, treated with respect, caption \"VENERABLE\". Bottom middle: a young child with a kite, caption \"YOUNG\". Bottom right: a new bud opening on a branch, caption \"NEW\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-oldnew"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a bright lamp lighting a whole room, caption \"BRIGHT\". Top middle: a brilliant star, dazzling in a clear sky, caption \"BRILLIANT\". Top right: glowing embers in a hearth, caption \"GLOWING\". Bottom left: a dim lantern that barely shows the path, caption \"DIM\". Bottom middle: a dark cave with no light at all, caption \"DARK\". Bottom right: a gloomy forest under a heavy sky, caption \"GLOOMY\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-light"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a cold snowy field under a grey sky, caption \"COLD\". Top middle: a chilly morning, a figure with breath steaming, caption \"CHILLY\". Top right: a cool stream running through a wood, caption \"COOL\". Bottom left: an icy pond with a figure skating, caption \"ICY\". Bottom middle: a hot sun beating down on a dry road, caption \"HOT\". Bottom right: a warm hearth with a figure sitting close to it, caption \"WARM\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-temp"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a loud drum being beaten hard, caption \"LOUD\". Top middle: a shrill whistle blown by a figure, caption \"SHRILL\". Top right: a soft voice, a figure speaking close to another's ear, caption \"SOFT\". Bottom left: a quiet library with a figure reading, caption \"QUIET\". Bottom middle: a silent snowfield with no sound at all, caption \"SILENT\". Bottom right: a still lake at dawn, without a ripple, caption \"STILL\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-sound"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a quick hare darting across a field, caption \"QUICK\". Top middle: a fast horse at full stretch, caption \"FAST\". Top right: a swift arrow in flight, caption \"SWIFT\". Bottom left: a rapid river foaming over rocks, caption \"RAPID\". Bottom middle: a sudden flash of lightning, caption \"SUDDEN\". Bottom right: a slow snail on a leaf, caption \"SLOW\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-speed"
+  }
+ ]
+}

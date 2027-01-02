@@ -1,0 +1,2146 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "walk",
+   "title": "Ways of walking",
+   "note": "The English verbs of walking differ in speed, in effort and in how the walker carries himself.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak on a country lane, seen from the side",
+   "same": true,
+   "panel": [
+    "stroll",
+    "walk",
+    "stride",
+    "march",
+    "trudge",
+    "creep"
+   ],
+   "show": {},
+   "img": "img/nuance/walk.jpg",
+   "cap": "Top row: stroll, walk, stride. Bottom row: march, trudge, creep.",
+   "w": {
+    "walk": "to move on foot at an ordinary pace, one foot always on the ground",
+    "stroll": "to walk slowly and easily, for pleasure, with no hurry",
+    "saunter": "to walk at a leisurely, unhurried pace, as if with time to spare",
+    "stride": "to walk with long, decisive steps",
+    "march": "to walk with regular, forceful steps, as soldiers do, in step with others",
+    "pace": "to walk back and forth, or to measure a distance with steady steps",
+    "trudge": "to walk with heavy, tired steps, as if against the ground or the weather",
+    "plod": "to walk with slow, heavy, dull steps, like a tired animal",
+    "tramp": "to walk long distances on foot, or to walk with heavy, noisy steps",
+    "wander": "to walk with no fixed course or destination",
+    "roam": "to wander widely over an area, freely and at will",
+    "ramble": "to wander for pleasure, with no set route, often in the country",
+    "stray": "to wander away from the right path or from the group",
+    "creep": "to move slowly and quietly, close to the ground, so as not to be noticed",
+    "tiptoe": "to walk on the toes, silently and carefully",
+    "limp": "to walk unevenly because one leg is hurt or stiff",
+    "hobble": "to walk with difficulty, dragging or favouring a leg",
+    "stagger": "to walk unsteadily, as if about to fall",
+    "totter": "to walk with weak, shaky steps, like a small child or an old person",
+    "strut": "to walk with a stiff, proud, self-important air",
+    "shamble": "to walk with a loose, shuffling, awkward gait",
+    "shuffle": "to walk without lifting the feet, sliding them along the ground",
+    "sidle": "to move sideways, shyly or furtively, along a wall or an edge",
+    "slink": "to move quietly and guiltily, with the body low, as if ashamed",
+    "file": "to walk in a line, one behind another",
+    "toddle": "to walk with short, unsteady steps, as a small child does"
+   }
+  },
+  {
+   "id": "run",
+   "title": "Running and haste",
+   "note": "These verbs differ in speed, in how sudden the movement is, and in whether the runner is a person or a horse.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak on a country lane, seen from the side",
+   "same": true,
+   "panel": [
+    "run",
+    "sprint",
+    "dash",
+    "rush",
+    "trot",
+    "gallop"
+   ],
+   "show": {},
+   "img": "img/nuance/run.jpg",
+   "cap": "Top row: run, sprint, dash. Bottom row: rush, trot, gallop.",
+   "w": {
+    "run": "to move fast on foot, with both feet off the ground at times",
+    "sprint": "to run at full speed for a short distance",
+    "dash": "to run suddenly and quickly, for a short burst",
+    "race": "to run against others, or to run as fast as possible",
+    "rush": "to move with great haste, often carelessly or noisily",
+    "hurry": "to move or act more quickly than usual, because time is short",
+    "hasten": "to move quickly, or to make something happen sooner; a more formal word",
+    "bolt": "to run away suddenly, like a startled horse",
+    "dart": "to move suddenly and swiftly, in a short, sharp movement",
+    "scamper": "to run with quick, light steps, like a child or a small animal",
+    "scurry": "to run with short, hurried steps, in a busy or frightened way",
+    "scuttle": "to run with quick, short steps close to the ground, like a crab or a mouse",
+    "flee": "to run away from danger or from an enemy",
+    "escape": "to get away from a place or a danger, by running or by other means",
+    "charge": "to run forward at speed, in order to attack",
+    "tear": "to run or move very fast, with a sense of wild haste; informal",
+    "jog": "to run at a slow, steady pace, for exercise",
+    "trot": "to move with short, quick steps, as a horse does at a slow pace",
+    "gallop": "to move at a horse's fastest pace, with all four feet off the ground at times",
+    "canter": "to move at a horse's easy, three-beat pace, slower than a gallop",
+    "course": "to move swiftly and continuously, like water or blood through the body",
+    "speed": "to move very fast, used of a person or a vehicle",
+    "fly": "to move through the air, or to move extremely fast"
+   }
+  },
+  {
+   "id": "jump",
+   "title": "Jumping and springing",
+   "note": "The difference lies in how high or how far the jump goes, how light it is, and how the feet leave the ground.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak in a meadow, seen from the side",
+   "same": true,
+   "panel": [
+    "jump",
+    "leap",
+    "spring",
+    "hop",
+    "skip",
+    "bound"
+   ],
+   "show": {},
+   "img": "img/nuance/jump.jpg",
+   "cap": "Top row: jump, leap, spring. Bottom row: hop, skip, bound.",
+   "w": {
+    "jump": "to push oneself off the ground with the legs, landing on both feet",
+    "leap": "to jump a long way or a high way, with a strong push; more energetic than jump",
+    "spring": "to jump suddenly and lightly, as if released from a spring",
+    "hop": "to jump on one foot, or in short light jumps, like a bird or a child",
+    "skip": "to move with light, bouncing steps, alternating the feet, in a playful way",
+    "bound": "to jump or run with long, springing strides, like a deer or a dog",
+    "vault": "to jump over something, often with a hand on it for support",
+    "bounce": "to jump up and down repeatedly, like a ball",
+    "pounce": "to jump suddenly on something in order to seize it, as a cat does",
+    "lunge": "to make a sudden forward thrust or jump, with the body stretched out",
+    "dive": "to jump head first into water, or to move quickly downward",
+    "plunge": "to jump or fall quickly and heavily into water or into something deep"
+   }
+  },
+  {
+   "id": "fall",
+   "title": "Falling and sinking",
+   "note": "These verbs differ in how fast the fall is, how heavy, and whether the thing falls, tips over or gives way.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak on a hillside, seen from the side",
+   "same": true,
+   "panel": [
+    "fall",
+    "drop",
+    "tumble",
+    "topple",
+    "collapse",
+    "sink"
+   ],
+   "show": {},
+   "img": "img/nuance/fall.jpg",
+   "cap": "Top row: fall, drop, tumble. Bottom row: topple, collapse, sink.",
+   "w": {
+    "fall": "to drop down from a higher place, by accident or by the pull of gravity",
+    "drop": "to let something fall, or to fall a short distance",
+    "tumble": "to fall helplessly, rolling over and over",
+    "topple": "to fall over slowly and heavily, as a tree or a tower does",
+    "collapse": "to fall down suddenly and completely, as a building or a person gives way",
+    "sink": "to go down slowly below the surface of water or into something soft",
+    "slump": "to fall or sit down heavily, with the body loose and tired",
+    "slip": "to slide a short distance by accident, losing one's footing",
+    "slide": "to move smoothly along a surface, keeping contact with it",
+    "crash": "to fall or strike something with a loud noise and great force",
+    "pitch": "to fall forward, head first"
+   }
+  },
+  {
+   "id": "turn",
+   "title": "Turning and rolling",
+   "note": "Turning may be slow or sudden, on one point or in a wide circle, and the object may be a person, a limb or a thing.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak standing in a lane, seen from the side",
+   "same": true,
+   "panel": [
+    "turn",
+    "twist",
+    "whirl",
+    "spin",
+    "wheel",
+    "swing"
+   ],
+   "show": {},
+   "img": "img/nuance/turn.jpg",
+   "cap": "Top row: turn, twist, whirl. Bottom row: spin, wheel, swing.",
+   "w": {
+    "turn": "to change the direction in which one faces or moves",
+    "twist": "to turn a part of the body sharply, or to wind something round",
+    "whirl": "to turn round and round quickly, with a wide, sweeping motion",
+    "spin": "to turn rapidly on one point, like a top",
+    "wheel": "to turn round suddenly, or to turn about in a circle, as birds do in the air",
+    "swing": "to move back and forth from a fixed point, or to turn sharply on a curve",
+    "pivot": "to turn on a single point, like a door on its hinge",
+    "swivel": "to turn freely round a fixed point, as a chair does",
+    "roll": "to turn over and over along a surface, or to move on wheels",
+    "wring": "to twist and squeeze something, or one's hands, hard"
+   }
+  },
+  {
+   "id": "go",
+   "title": "Coming and going",
+   "note": "The plain verbs go and come are distinguished by direction; the rest add manner, suddenness or completeness.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak on a road with a signpost, seen from the side",
+   "same": true,
+   "panel": [
+    "go",
+    "come",
+    "leave",
+    "approach",
+    "retreat",
+    "vanish"
+   ],
+   "show": {},
+   "img": "img/nuance/go.jpg",
+   "cap": "Top row: go, come, leave. Bottom row: approach, retreat, vanish.",
+   "w": {
+    "go": "to move from one place to another; the plainest word",
+    "come": "to move towards the speaker or the place being talked about",
+    "leave": "to go away from a place or a person",
+    "depart": "to leave, especially on a journey; a more formal word",
+    "pass": "to go by, or to go through or over a place",
+    "cross": "to go from one side of something to the other",
+    "enter": "to go into a place",
+    "approach": "to come nearer to something",
+    "advance": "to move forward, often in a purposeful or threatening way",
+    "retreat": "to move back, away from an enemy or a danger",
+    "withdraw": "to move back or away, often quietly or formally",
+    "return": "to come back to a place",
+    "arrive": "to reach a place at the end of a journey",
+    "vanish": "to disappear suddenly and completely",
+    "disappear": "to stop being visible, or to stop existing",
+    "fade": "to disappear slowly and gradually, like light or a sound",
+    "emerge": "to come out from a place into view"
+   }
+  },
+  {
+   "id": "hold",
+   "title": "Holding and carrying",
+   "note": "Holding may be firm or loose, gentle or violent, and carrying adds the weight and the effort.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round hobbit's hands and arms, with a short sword, a ring and a sack",
+   "same": true,
+   "panel": [
+    "hold",
+    "grasp",
+    "grip",
+    "clutch",
+    "seize",
+    "snatch"
+   ],
+   "show": {},
+   "img": "img/nuance/hold.jpg",
+   "cap": "Top row: hold, grasp, grip. Bottom row: clutch, seize, snatch.",
+   "w": {
+    "hold": "to keep something in the hand or the arms, or to keep it in place",
+    "keep": "to have something and not give it away or let it go",
+    "grasp": "to take hold of something firmly, with the hand or with the mind",
+    "grip": "to hold something very tightly",
+    "clutch": "to hold tightly, as if afraid of losing it",
+    "clasp": "to hold tightly with the hands, or to fasten with a clasp",
+    "seize": "to take hold of something suddenly and forcefully",
+    "snatch": "to take something quickly and roughly, with a sudden movement",
+    "grab": "to take something quickly and roughly; informal",
+    "wield": "to hold and use a weapon or a tool, with skill",
+    "carry": "to hold something and take it with one while moving",
+    "bear": "to carry something heavy, or to carry a burden, a child or a message; formal or literary",
+    "lug": "to carry something heavy, with effort",
+    "tote": "to carry something, especially on one's back or in one's arms; informal",
+    "haul": "to pull or carry something heavy, with great effort"
+   }
+  },
+  {
+   "id": "lift",
+   "title": "Lifting, pulling and dragging",
+   "note": "Lifting is about raising; pulling and dragging are about drawing something towards one, with more or less force.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak beside a large sack and a rope, seen from the side",
+   "same": true,
+   "panel": [
+    "lift",
+    "raise",
+    "hoist",
+    "heave",
+    "pull",
+    "drag"
+   ],
+   "show": {},
+   "img": "img/nuance/lift.jpg",
+   "cap": "Top row: lift, raise, hoist. Bottom row: heave, pull, drag.",
+   "w": {
+    "lift": "to raise something from a lower to a higher place",
+    "raise": "to move something up, or to bring it to an upright position",
+    "hoist": "to lift something heavy up, often with a rope or a pulley",
+    "heave": "to lift or pull something very heavy, with a great effort",
+    "pull": "to draw something towards oneself",
+    "tug": "to pull something with short, sharp jerks",
+    "yank": "to pull suddenly and roughly",
+    "drag": "to pull something heavy along the ground"
+   }
+  },
+  {
+   "id": "throw",
+   "title": "Throwing",
+   "note": "The difference is in the force, the size of the movement and how careless it is.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak in a field, seen from the side",
+   "same": true,
+   "panel": [
+    "throw",
+    "hurl",
+    "fling",
+    "toss",
+    "cast",
+    "sling"
+   ],
+   "show": {},
+   "img": "img/nuance/throw.jpg",
+   "cap": "Top row: throw, hurl, fling. Bottom row: toss, cast, sling.",
+   "w": {
+    "throw": "to send something through the air with a movement of the arm",
+    "hurl": "to throw something with great force",
+    "fling": "to throw something carelessly or violently, with a wide movement",
+    "toss": "to throw something lightly, with a small movement of the hand",
+    "cast": "to throw something, especially a net, a line or a shadow; literary",
+    "pitch": "to throw something, especially a ball, with a careful aim",
+    "sling": "to throw something with a swinging movement",
+    "shed": "to let something fall off, as a tree sheds its leaves"
+   }
+  },
+  {
+   "id": "strike",
+   "title": "Striking and cutting",
+   "note": "These verbs differ in the weapon or the part of the body used, in the force, and in whether the blow is repeated.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak with a short sword, seen from the side",
+   "same": true,
+   "panel": [
+    "strike",
+    "slap",
+    "kick",
+    "beat",
+    "stab",
+    "slash"
+   ],
+   "show": {},
+   "img": "img/nuance/strike.jpg",
+   "cap": "Top row: strike, slap, kick. Bottom row: beat, stab, slash.",
+   "w": {
+    "strike": "to hit something hard, with a weapon, a tool or the hand",
+    "hit": "to strike something; the plainest word",
+    "smite": "to strike hard; an old word used in the Bible and in old tales",
+    "slap": "to hit with the flat of the hand, on the face or the body",
+    "kick": "to hit with the foot",
+    "beat": "to hit repeatedly, with a stick or a whip",
+    "thrash": "to beat hard and repeatedly, or to move wildly",
+    "whip": "to hit with a whip, or to move suddenly and sharply",
+    "lash": "to hit with a whip or a rope, or to strike with a sudden movement",
+    "pound": "to hit repeatedly and heavily, with the fist or a tool",
+    "hammer": "to hit repeatedly with a hammer, or to hit very hard",
+    "stab": "to push a pointed weapon into something",
+    "pierce": "to make a hole through something with a sharp point",
+    "thrust": "to push something, especially a weapon, forward quickly and forcefully",
+    "cut": "to divide or open something with a sharp edge",
+    "slash": "to cut with a long, sweeping stroke",
+    "hew": "to cut something hard, such as wood or stone, with an axe; an old word",
+    "cleave": "to split something apart with a heavy blow; an old word",
+    "bite": "to cut into something with the teeth",
+    "snap": "to bite or break suddenly, with a sharp sound"
+   }
+  },
+  {
+   "id": "push",
+   "title": "Pushing and pressing",
+   "note": "Pushing moves something away; pressing holds it steady or squeezes it; crushing breaks it.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak beside a heavy barrel, seen from the side",
+   "same": true,
+   "panel": [
+    "push",
+    "shove",
+    "press",
+    "squeeze",
+    "crush",
+    "force"
+   ],
+   "show": {},
+   "img": "img/nuance/push.jpg",
+   "cap": "Top row: push, shove, press. Bottom row: squeeze, crush, force.",
+   "w": {
+    "push": "to press against something with the hands or the body, to move it away",
+    "shove": "to push roughly and carelessly",
+    "press": "to push steadily on something, with the hand or a weight",
+    "squeeze": "to press something hard, especially from both sides",
+    "crush": "to press something so hard that it breaks or loses its shape",
+    "squash": "to press something flat, or to silence someone; informal",
+    "force": "to make something move or happen by strength or by pressure",
+    "drive": "to force something into a place, or to make people or animals move",
+    "jam": "to force something into a space that is too small for it"
+   }
+  },
+  {
+   "id": "stand",
+   "title": "Standing, sitting and lying",
+   "note": "These verbs name the position of the body, and the small differences are in how low it goes and how it is supported.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak beside a tree stump, seen from the side",
+   "same": true,
+   "panel": [
+    "stand",
+    "sit",
+    "lie",
+    "lean",
+    "stoop",
+    "crouch"
+   ],
+   "show": {},
+   "img": "img/nuance/stand.jpg",
+   "cap": "Top row: stand, sit, lie. Bottom row: lean, stoop, crouch.",
+   "w": {
+    "stand": "to be upright on the feet",
+    "sit": "to rest on the bottom, with the weight on the seat",
+    "lie": "to be flat on a surface, in a horizontal position",
+    "lean": "to bend from an upright position, or to rest against something for support",
+    "stoop": "to bend the body forward and down, with the back curved",
+    "bend": "to curve the body or a limb, or to lean down",
+    "bow": "to bend the head or the body forward, as a sign of respect",
+    "crouch": "to lower the body close to the ground, with the knees bent",
+    "squat": "to sit with the knees fully bent and the feet flat on the ground",
+    "kneel": "to go down on one or both knees",
+    "rise": "to get up from sitting or lying, or to go up",
+    "recline": "to lie back in a relaxed way"
+   }
+  },
+  {
+   "id": "give",
+   "title": "Giving and taking",
+   "note": "Giving may be casual or formal, offered or forced; taking is the other side of the same act.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak with a wrapped parcel, seen from the side",
+   "same": true,
+   "panel": [
+    "give",
+    "hand",
+    "offer",
+    "present",
+    "take",
+    "receive"
+   ],
+   "show": {},
+   "img": "img/nuance/give.jpg",
+   "cap": "Top row: give, hand, offer. Bottom row: present, take, receive.",
+   "w": {
+    "give": "to hand something to someone, so that it becomes theirs",
+    "hand": "to pass something to someone with the hand",
+    "offer": "to hold something out for someone to take, or to propose something",
+    "present": "to give something formally, often with ceremony",
+    "deliver": "to take something to the person it is for",
+    "grant": "to give something that is asked for, as a favour or a right",
+    "bestow": "to give something as an honour; formal",
+    "yield": "to give way, to give up, or to produce a result",
+    "surrender": "to give oneself or something up to an enemy",
+    "take": "to get hold of something and keep it, or to carry it away",
+    "receive": "to take something that is given or sent",
+    "accept": "to take something that is offered, willingly"
+   }
+  },
+  {
+   "id": "touch",
+   "title": "Touching",
+   "note": "The hand may rest, move, press or scratch; the difference is in the motion and the force.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round hobbit's hand and a sleeping cat",
+   "same": true,
+   "panel": [
+    "touch",
+    "stroke",
+    "pat",
+    "rub",
+    "scratch",
+    "wipe"
+   ],
+   "show": {},
+   "img": "img/nuance/touch.jpg",
+   "cap": "Top row: touch, stroke, pat. Bottom row: rub, scratch, wipe.",
+   "w": {
+    "touch": "to put the hand or a part of the body against something",
+    "stroke": "to move the hand gently along something, as over a cat's fur",
+    "pat": "to touch something lightly and quickly, with the flat of the hand",
+    "rub": "to move the hand or something back and forth over a surface, with pressure",
+    "scratch": "to rub with the fingernails or something sharp, to relieve an itch",
+    "scrape": "to rub something hard against a surface, with a harsh sound",
+    "wipe": "to clean or dry something by rubbing it with a cloth or the hand",
+    "smooth": "to make a surface flat and even by rubbing it",
+    "handle": "to touch or move something with the hands, or to deal with a matter",
+    "fumble": "to touch or handle something clumsily, as if nervous",
+    "grope": "to feel about with the hands, as if in the dark",
+    "feel": "to touch something to learn about it, or to experience an emotion"
+   }
+  },
+  {
+   "id": "eat",
+   "title": "Eating and drinking",
+   "note": "These verbs differ in speed, in the size of the mouthful and in the pleasure or the need behind the act.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak at a table with a loaf, a bowl and a mug",
+   "same": true,
+   "panel": [
+    "eat",
+    "drink",
+    "gulp",
+    "sip",
+    "devour",
+    "nibble"
+   ],
+   "show": {},
+   "img": "img/nuance/eat.jpg",
+   "cap": "Top row: eat, drink, gulp. Bottom row: sip, devour, nibble.",
+   "w": {
+    "eat": "to take food into the mouth and swallow it",
+    "drink": "to take liquid into the mouth and swallow it",
+    "swallow": "to make food or liquid pass down the throat",
+    "gulp": "to swallow quickly and greedily, in big mouthfuls",
+    "sip": "to drink in very small amounts, slowly",
+    "devour": "to eat something quickly and eagerly, as if very hungry",
+    "consume": "to eat or drink something, or to use it up; formal",
+    "nibble": "to eat in very small bites, bit by bit",
+    "munch": "to eat with a steady, noisy chewing motion",
+    "gnaw": "to bite at something hard, repeatedly, as a rat does",
+    "chew": "to break food up with the teeth before swallowing",
+    "taste": "to eat a little of something to learn its flavour",
+    "feast": "to eat a large meal, with pleasure and in company",
+    "starve": "to suffer or die from lack of food",
+    "hunger": "to feel a strong need for food",
+    "thirst": "to feel a strong need for drink"
+   }
+  },
+  {
+   "id": "sleep",
+   "title": "Sleeping and waking",
+   "note": "Sleep may be deep or light, planned or accidental; waking may be gentle or sudden.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak in a bed with a patchwork quilt",
+   "same": true,
+   "panel": [
+    "sleep",
+    "doze",
+    "nap",
+    "drowse",
+    "wake",
+    "rouse"
+   ],
+   "show": {},
+   "img": "img/nuance/sleep.jpg",
+   "cap": "Top row: sleep, doze, nap. Bottom row: drowse, wake, rouse.",
+   "w": {
+    "sleep": "to rest with the eyes closed and the mind unconscious",
+    "slumber": "to sleep; a literary word",
+    "doze": "to sleep lightly and for a short time, without intending to",
+    "nap": "to sleep for a short time, in the daytime",
+    "drowse": "to be half asleep, in a lazy, dreamy state",
+    "rest": "to stop work and relax, awake or asleep",
+    "wake": "to stop sleeping",
+    "waken": "to wake up, or to make someone wake; more formal",
+    "rouse": "to wake someone, or to stir them to action",
+    "stir": "to move slightly, as a sleeper does",
+    "startle": "to frighten someone suddenly, so that they jump"
+   }
+  },
+  {
+   "id": "look",
+   "title": "Looking and seeing",
+   "note": "Looking is deliberate; seeing may be accidental. The rest differ in how long, how hard and how secretly the eyes are used.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak at a window, seen from the side",
+   "same": true,
+   "panel": [
+    "look",
+    "stare",
+    "gaze",
+    "glance",
+    "peer",
+    "squint"
+   ],
+   "show": {},
+   "img": "img/nuance/look.jpg",
+   "cap": "Top row: look, stare, gaze. Bottom row: glance, peer, squint.",
+   "w": {
+    "look": "to turn the eyes towards something, on purpose",
+    "see": "to take in things with the eyes, whether on purpose or not",
+    "watch": "to look at something for a time, with attention",
+    "stare": "to look fixedly at something for a long time, without moving the eyes",
+    "gaze": "to look steadily and for a long time, often with wonder or affection",
+    "glance": "to look at something quickly and briefly",
+    "glimpse": "to see something for only a moment, by chance",
+    "peer": "to look with difficulty, leaning forward or through a gap",
+    "peek": "to look quickly and secretly, often from hiding",
+    "peep": "to look through a small opening, or to look briefly",
+    "squint": "to look with the eyes half closed, because of light or to see better",
+    "scan": "to look over an area carefully, to find something",
+    "survey": "to look over a wide scene, taking it all in",
+    "notice": "to become aware of something, without looking for it",
+    "spot": "to pick out something small or far away, suddenly",
+    "spy": "to catch sight of something, often after watching for it",
+    "perceive": "to become aware of something through the senses or the mind",
+    "eye": "to look at something with interest, suspicion or desire"
+   }
+  },
+  {
+   "id": "laugh",
+   "title": "Laughing and smiling",
+   "note": "A smile is silent and may be false; laughter has a voice. The words differ in loudness, in honesty and in how the face is used.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "smile",
+    "grin",
+    "beam",
+    "smirk",
+    "laugh",
+    "chuckle"
+   ],
+   "show": {},
+   "img": "img/nuance/laugh.jpg",
+   "cap": "Top row: smile, grin, beam. Bottom row: smirk, laugh, chuckle.",
+   "w": {
+    "smile": "to show pleasure by turning up the corners of the mouth, without sound",
+    "grin": "to smile broadly, showing the teeth",
+    "beam": "to smile widely and happily, with the whole face",
+    "smirk": "to smile in a self-satisfied, knowing or mocking way",
+    "simper": "to smile in a silly, affected way",
+    "laugh": "to make sounds with the voice that show amusement",
+    "chuckle": "to laugh quietly, in a low voice",
+    "giggle": "to laugh in a light, high, childish way, often uncontrollably",
+    "snicker": "to laugh quietly and disrespectfully, at someone's mistake",
+    "titter": "to laugh in a nervous, restrained way",
+    "cackle": "to laugh loudly and harshly",
+    "guffaw": "to laugh loudly and heartily"
+   }
+  },
+  {
+   "id": "frown",
+   "title": "Frowning, flushing and paling",
+   "note": "The face shows anger, shame and fear in different ways: by the brows, by the colour of the skin, and by the set of the mouth.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "frown",
+    "scowl",
+    "glare",
+    "glower",
+    "pout",
+    "blush"
+   ],
+   "show": {},
+   "img": "img/nuance/frown.jpg",
+   "cap": "Top row: frown, scowl, glare. Bottom row: glower, pout, blush.",
+   "w": {
+    "frown": "to bring the eyebrows together and wrinkle the forehead, in anger, worry or thought",
+    "scowl": "to frown deeply and angrily, with a threatening look",
+    "glare": "to look fixedly and angrily at someone",
+    "glower": "to look darkly and angrily, with a sullen face",
+    "grimace": "to twist the face in pain, disgust or effort",
+    "pout": "to push the lips forward, in sulky annoyance",
+    "sulk": "to be silently bad-tempered, often with a pouting face",
+    "fume": "to show anger that is hard to control, as if smoke were coming out",
+    "bristle": "to show sudden anger or indignation, like an animal's raised hair",
+    "flush": "to turn red in the face, from anger, shame or heat",
+    "blush": "to turn red in the face, from shyness or embarrassment",
+    "pale": "to turn white in the face, from fear or shock",
+    "blanch": "to turn pale suddenly, from fear or shock"
+   }
+  },
+  {
+   "id": "tremble",
+   "title": "Trembling and shrinking",
+   "note": "Fear shows in the body as shaking, as a sudden start, or as a drawing back; the words differ in how strong the movement is.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak in a dark wood, seen from the side",
+   "same": true,
+   "panel": [
+    "tremble",
+    "shiver",
+    "shudder",
+    "quiver",
+    "start",
+    "cower"
+   ],
+   "show": {},
+   "img": "img/nuance/tremble.jpg",
+   "cap": "Top row: tremble, shiver, shudder. Bottom row: quiver, start, cower.",
+   "w": {
+    "tremble": "to shake slightly and continuously, from fear, cold or weakness",
+    "shiver": "to shake with cold or with fear",
+    "shudder": "to shake suddenly and violently, from disgust, fear or cold",
+    "shake": "to move quickly back and forth, or to make something do so",
+    "quiver": "to tremble with a fine, rapid movement, like a leaf",
+    "quake": "to shake violently, from fear or from an earthquake",
+    "start": "to make a sudden, small jump, from surprise or fright",
+    "flinch": "to draw back slightly from a blow or from something unpleasant",
+    "wince": "to tighten the face and draw back, from sudden pain",
+    "recoil": "to spring back, from fear or disgust",
+    "shrink": "to draw back or become smaller, from fear or dislike",
+    "cower": "to crouch down in fear, hiding oneself",
+    "cringe": "to shrink back in embarrassment or fear"
+   }
+  },
+  {
+   "id": "cry",
+   "title": "Crying out and weeping",
+   "note": "Weeping may be silent or loud, short or long; the voice may be high, low, broken or feeble.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak sitting on a stone, seen from the side",
+   "same": true,
+   "panel": [
+    "weep",
+    "sob",
+    "whimper",
+    "moan",
+    "wail",
+    "howl"
+   ],
+   "show": {},
+   "img": "img/nuance/cry.jpg",
+   "cap": "Top row: weep, sob, whimper. Bottom row: moan, wail, howl.",
+   "w": {
+    "weep": "to shed tears, quietly and for a long time",
+    "sob": "to cry with short, loud, convulsive breaths",
+    "whimper": "to cry in a weak, complaining way, like a child or an animal",
+    "moan": "to make a long, low sound of pain or grief",
+    "wail": "to cry out loudly and continuously, in grief",
+    "howl": "to cry out loudly and long, like a wolf or the wind",
+    "blubber": "to cry noisily, with the face wet and the voice broken",
+    "snivel": "to cry in a feeble, sniffling way"
+   }
+  },
+  {
+   "id": "say",
+   "title": "Speaking",
+   "note": "The verbs of speech differ in loudness, in the feeling behind the words, and in whether one is giving information or an order.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak speaking, seen from the side",
+   "same": true,
+   "panel": [
+    "say",
+    "whisper",
+    "shout",
+    "roar",
+    "bark",
+    "murmur"
+   ],
+   "show": {},
+   "img": "img/nuance/say.jpg",
+   "cap": "Top row: say, whisper, shout. Bottom row: roar, bark, murmur.",
+   "w": {
+    "say": "to put something into words; the plainest word",
+    "speak": "to use the voice to say words, or to talk in a language",
+    "tell": "to give someone information, in words",
+    "talk": "to use speech with someone, in conversation",
+    "utter": "to say or make a sound, with emphasis on its coming out",
+    "murmur": "to speak very quietly and indistinctly",
+    "mutter": "to speak low and unclearly, so that it is hard to hear",
+    "mumble": "to speak with the lips partly closed, so that the words are unclear",
+    "whisper": "to speak very quietly, using the breath rather than the voice",
+    "shout": "to speak very loudly",
+    "yell": "to shout loudly and sharply, in anger or excitement",
+    "scream": "to cry out loudly and shrilly, from fear or pain",
+    "shriek": "to cry out in a very high, piercing voice",
+    "bellow": "to shout in a deep, powerful voice, like a bull",
+    "roar": "to make a deep, loud sound, like a lion or a crowd",
+    "bark": "to shout sharply, like a dog, in short bursts",
+    "growl": "to make a low, rough sound in the throat, like an angry dog",
+    "snarl": "to speak in a low, harsh, angry voice, showing the teeth",
+    "hiss": "to make a sharp, hissing sound, in anger or contempt",
+    "exclaim": "to cry out suddenly, from surprise or emotion",
+    "declare": "to say something firmly and openly, as a statement",
+    "announce": "to say something publicly, to make it known",
+    "remark": "to say something briefly, as a passing comment",
+    "observe": "to say something as a comment; formal",
+    "reply": "to say something in answer",
+    "answer": "to say or do something in response to a question",
+    "retort": "to reply sharply and angrily",
+    "ask": "to put a question, or to make a request",
+    "inquire": "to ask for information; formal",
+    "wonder": "to ask oneself, or to say with curiosity",
+    "beg": "to ask earnestly, as a favour",
+    "plead": "to ask earnestly and emotionally, for mercy or for help",
+    "command": "to order someone to do something, with authority",
+    "order": "to tell someone to do something",
+    "warn": "to tell someone of a danger that may come",
+    "threaten": "to say that something bad will be done to someone",
+    "promise": "to say that one will certainly do something",
+    "swear": "to make a solemn promise, or to use an oath",
+    "boast": "to speak with too much pride about oneself",
+    "grumble": "to complain in a low, bad-tempered way",
+    "complain": "to say that one is unhappy about something"
+   }
+  },
+  {
+   "id": "hear",
+   "title": "Listening and hearing",
+   "note": "Hearing happens by itself; listening is a deliberate act of attention, and may be open or secret.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak with a hand cupped to his ear",
+   "same": true,
+   "panel": [
+    "hear",
+    "listen",
+    "heed",
+    "hark",
+    "eavesdrop",
+    "overhear"
+   ],
+   "show": {},
+   "img": "img/nuance/hear.jpg",
+   "cap": "Top row: hear, listen, heed. Bottom row: hark, eavesdrop, overhear.",
+   "w": {
+    "hear": "to take in sounds with the ears, whether on purpose or not",
+    "listen": "to give attention to a sound, on purpose",
+    "heed": "to pay attention to advice or a warning, and act on it",
+    "hark": "to listen closely; an old word",
+    "eavesdrop": "to listen secretly to a conversation",
+    "overhear": "to hear something that was not meant for one"
+   }
+  },
+  {
+   "id": "think",
+   "title": "Thinking and knowing",
+   "note": "Knowing is firmer than thinking; the rest differ in how much evidence there is and how much care is taken.",
+   "pos": [
+    "verb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak sitting by the fire with his chin on his hand",
+   "same": true,
+   "panel": [
+    "think",
+    "know",
+    "believe",
+    "suppose",
+    "guess",
+    "remember"
+   ],
+   "show": {},
+   "img": "img/nuance/think.jpg",
+   "cap": "Top row: think, know, believe. Bottom row: suppose, guess, remember.",
+   "w": {
+    "think": "to use the mind, to form ideas or opinions",
+    "know": "to have something in the mind as true, from learning or experience",
+    "believe": "to accept something as true, without proof",
+    "suppose": "to think that something is probably true",
+    "guess": "to form an opinion without enough information",
+    "imagine": "to form a picture in the mind of something not present",
+    "fancy": "to imagine, or to like the idea of; old or informal",
+    "consider": "to think about something carefully, before deciding",
+    "ponder": "to think deeply and for a long time about something",
+    "reflect": "to think quietly and seriously about something",
+    "muse": "to think dreamily, in a wandering way",
+    "brood": "to think anxiously and darkly about something",
+    "worry": "to think anxiously about something that may go wrong",
+    "understand": "to grasp the meaning of something",
+    "comprehend": "to understand something fully; formal",
+    "remember": "to bring something back to mind",
+    "recall": "to remember something, or to bring it back to mind deliberately",
+    "forget": "to fail to remember",
+    "judge": "to form an opinion about someone or something",
+    "deem": "to consider something to be so; formal"
+   }
+  },
+  {
+   "id": "feel",
+   "title": "Feelings",
+   "note": "The names of feelings differ in strength, in how long they last, and in whether they are turned on oneself or on others.",
+   "pos": null,
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "fear",
+    "hope",
+    "anger",
+    "sorrow",
+    "joy",
+    "awe"
+   ],
+   "show": {},
+   "img": "img/nuance/feel.jpg",
+   "cap": "Top row: fear, hope, anger. Bottom row: sorrow, joy, awe.",
+   "w": {
+    "fear": "the feeling that something bad is about to happen",
+    "dread": "a heavy fear of something that is coming",
+    "terror": "very great fear, that makes one unable to act",
+    "fright": "a sudden sharp fear",
+    "panic": "sudden, uncontrolled fear that makes people act wildly",
+    "alarm": "fear caused by a sudden danger",
+    "dismay": "a feeling of shock and disappointment",
+    "despair": "the feeling that there is no hope",
+    "hope": "the feeling that something good may happen",
+    "wish": "a desire for something",
+    "desire": "a strong wish for something",
+    "yearn": "to want something very much, with a steady ache",
+    "crave": "to want something very strongly, almost as a need",
+    "love": "a deep affection for someone",
+    "hate": "to dislike something very strongly",
+    "detest": "to hate something intensely",
+    "loathe": "to hate something with disgust",
+    "anger": "the feeling that someone has done wrong, with a wish to strike back",
+    "rage": "violent, uncontrolled anger",
+    "fury": "wild, violent anger",
+    "wrath": "deep anger, especially of a king or a god; literary",
+    "resentment": "bitter anger that is kept inside",
+    "envy": "discontent at someone else's good fortune, with a wish to have it",
+    "jealousy": "fear of losing someone's love to another",
+    "pride": "pleasure in one's own worth or in what one has done",
+    "shame": "a painful feeling of having done wrong",
+    "guilt": "the feeling that one is to blame for something",
+    "remorse": "deep regret for something one has done",
+    "pity": "sorrow for someone else's suffering",
+    "mercy": "kindness shown to someone in one's power",
+    "compassion": "deep sympathy with someone's suffering, and a wish to help",
+    "sorrow": "deep sadness, especially for a loss",
+    "grief": "great sorrow, especially at a death",
+    "sadness": "the feeling of being unhappy",
+    "melancholy": "a deep, lingering sadness, without a clear cause",
+    "gloom": "darkness of mind, a hopeless sadness",
+    "joy": "great happiness",
+    "delight": "great pleasure, often sudden",
+    "gladness": "a quiet happiness",
+    "mirth": "amusement, with laughter",
+    "glee": "lively, almost malicious delight",
+    "awe": "reverent fear and wonder at something vast",
+    "amazement": "great surprise",
+    "astonishment": "very great surprise, that leaves one speechless",
+    "shock": "a sudden, upsetting surprise",
+    "surprise": "the feeling caused by something unexpected",
+    "relief": "the feeling that a worry or a danger has passed",
+    "comfort": "ease and freedom from worry or pain"
+   }
+  },
+  {
+   "id": "large",
+   "title": "Large",
+   "note": "The adjectives of size rise in scale; they also differ in what they are used of, and in the feeling they carry.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel, drawn to scale",
+   "same": false,
+   "panel": [
+    "big",
+    "large",
+    "great",
+    "huge",
+    "vast",
+    "enormous"
+   ],
+   "show": {
+    "big": "a big apple, plainly larger than ordinary",
+    "large": "a large dog, tall and heavy",
+    "great": "a great oak tree, wide and impressive",
+    "huge": "a huge boulder, far taller than the figure beside it",
+    "vast": "a vast plain stretching to the horizon",
+    "enormous": "an enormous mountain filling the panel"
+   },
+   "img": "img/nuance/large.jpg",
+   "cap": "Top row: big, large, great. Bottom row: huge, vast, enormous.",
+   "w": {
+    "big": "of more than ordinary size; the plainest word, used of anything",
+    "large": "of more than ordinary size; more formal than big, and used of amounts and areas too",
+    "great": "large and impressive, or important; in old English it also means thick or swollen",
+    "huge": "very large, larger than big or large",
+    "vast": "very large in area or extent, like a plain or a sky",
+    "immense": "very large, so large that it cannot be measured",
+    "enormous": "very large, far beyond the ordinary; literally 'out of the norm'",
+    "gigantic": "as large as a giant; used of things that are unnaturally big",
+    "colossal": "so large that it dwarfs everything else, like a colossus",
+    "mighty": "large and powerful, used of people, nations and works",
+    "massive": "large, solid and heavy",
+    "towering": "so tall that it seems to rise above everything",
+    "broad": "wide from side to side, as a road or a river",
+    "wide": "of great width, from side to side",
+    "tall": "of great height, used of people, trees and buildings",
+    "high": "far above the ground; used of mountains, walls and prices",
+    "deep": "far down from the surface; used of water, caves and feelings",
+    "long": "of great length, from end to end"
+   }
+  },
+  {
+   "id": "small",
+   "title": "Small",
+   "note": "Smallness may be plain, affectionate or extreme; the words also differ in whether they describe size, width or thickness.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "small",
+    "little",
+    "tiny",
+    "minute",
+    "slender",
+    "narrow"
+   ],
+   "show": {
+    "small": "a small bird on a branch",
+    "little": "a little child holding a flower",
+    "tiny": "a tiny insect on a leaf, barely visible",
+    "minute": "a minute speck of dust in a sunbeam",
+    "slender": "a slender reed bending in the wind",
+    "narrow": "a narrow path between two hedges"
+   },
+   "img": "img/nuance/small.jpg",
+   "cap": "Top row: small, little, tiny. Bottom row: minute, slender, narrow.",
+   "w": {
+    "small": "of less than ordinary size; the plainest word",
+    "little": "small, and often also lovable or unimportant; 'a little' also means a small amount",
+    "tiny": "very small, smaller than small",
+    "minute": "so small that it is hard to see; pronounced my-NYOOT",
+    "diminutive": "small and delicate, or a form of a name that shows smallness",
+    "slight": "small in degree or in build; a slight person is slim and not strong",
+    "slender": "thin and graceful, used of people and of long things",
+    "slim": "thin in a healthy and graceful way; also small in amount",
+    "thin": "of little thickness, or of little fat on the body",
+    "narrow": "of little width, from side to side",
+    "short": "of little length or height",
+    "low": "not high, or not loud",
+    "shallow": "not deep; of little depth",
+    "petty": "small and unimportant, or small-minded",
+    "trifling": "so small as to be not worth notice",
+    "paltry": "small and mean, worth less than it should be",
+    "meager": "small and poor, less than is needed"
+   }
+  },
+  {
+   "id": "goodbad",
+   "title": "Good and bad",
+   "note": "Goodness may be a matter of quality, of character or of degree; badness ranges from poor quality to deliberate wrong.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "good",
+    "excellent",
+    "splendid",
+    "bad",
+    "evil",
+    "terrible"
+   ],
+   "show": {
+    "good": "a good round loaf of bread, fresh and well baked",
+    "excellent": "an excellent loaf, golden and perfect, with a sprig of herbs",
+    "splendid": "a splendid feast on a long table with candles",
+    "bad": "a bad apple, bruised and rotten",
+    "evil": "an evil dagger with a dark, cursed blade",
+    "terrible": "a terrible storm over a dark sea"
+   },
+   "img": "img/nuance/goodbad.jpg",
+   "cap": "Top row: good, excellent, splendid. Bottom row: bad, evil, terrible.",
+   "w": {
+    "good": "of the kind one wants; the plainest word",
+    "fine": "good in quality, or good enough; also thin and delicate, and of weather",
+    "excellent": "very good, of the highest quality",
+    "splendid": "magnificent and impressive; used of things and of people",
+    "noble": "good in character and high in rank; of a person or a deed",
+    "worthy": "deserving of respect or of something",
+    "admirable": "deserving admiration, because it is good or skilful",
+    "perfect": "without any fault at all",
+    "bad": "not good; the plainest word",
+    "evil": "morally bad, and wishing harm to others",
+    "wicked": "morally bad, deliberately doing wrong",
+    "vile": "morally bad and disgusting",
+    "foul": "dirty and disgusting, or morally bad; also of weather",
+    "base": "low and dishonourable; literary",
+    "mean": "unkind and petty; also 'average', and in old use 'of low birth'",
+    "poor": "not good in quality, or having little money",
+    "wretched": "very unhappy, or very bad in quality",
+    "awful": "very bad; in old use, 'inspiring awe'",
+    "terrible": "very bad, or causing great fear",
+    "horrible": "very bad, and causing horror",
+    "dreadful": "very bad, or inspiring dread",
+    "dire": "extremely serious and urgent"
+   }
+  },
+  {
+   "id": "beauty",
+   "title": "Beautiful and plain",
+   "note": "Beauty may be delicate, strong or radiant; plainness is not ugliness, and the words for ugliness differ in how frightening they are.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "beautiful",
+    "lovely",
+    "pretty",
+    "handsome",
+    "fair",
+    "plain"
+   ],
+   "show": {
+    "beautiful": "a beautiful face, calm and perfectly proportioned",
+    "lovely": "a lovely face, warm and kind, with a soft smile",
+    "pretty": "a pretty face, delicate and youthful",
+    "handsome": "a handsome face, strong and regular in feature",
+    "fair": "a fair face, pale and radiant like a queen in a song",
+    "plain": "a plain face, ordinary and unremarkable, neither ugly nor beautiful"
+   },
+   "img": "img/nuance/beauty.jpg",
+   "cap": "Top row: beautiful, lovely, pretty. Bottom row: handsome, fair, plain.",
+   "w": {
+    "beautiful": "giving great pleasure to the eye or the mind; the strongest word",
+    "lovely": "beautiful and pleasing, with warmth",
+    "pretty": "attractive in a delicate, pleasing way; used of small things and of women",
+    "handsome": "attractive in a strong, regular way; used of men, and of things well made",
+    "fair": "beautiful, in an old and poetic sense; also of hair and skin, and of weather and justice",
+    "comely": "pleasant to look at; an old word",
+    "graceful": "beautiful in movement or shape",
+    "elegant": "graceful and refined, in a simple way",
+    "radiant": "shining with beauty or joy",
+    "plain": "not beautiful, but not ugly; also simple and unadorned, and clear",
+    "homely": "simple and comfortable, or of a person, plain and ordinary",
+    "ugly": "unpleasant to look at",
+    "hideous": "very ugly, and frightening",
+    "loathsome": "so ugly or disgusting that it makes one sick",
+    "grotesque": "strangely ugly, like a caricature",
+    "monstrous": "so ugly or so wrong that it is shocking"
+   }
+  },
+  {
+   "id": "happy",
+   "title": "Happy and sad",
+   "note": "Happiness may be quiet or noisy, and may be a mood or a reaction; sadness has its own scale from mild to desolate.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "happy",
+    "glad",
+    "cheerful",
+    "merry",
+    "sad",
+    "miserable"
+   ],
+   "show": {
+    "happy": "a happy face with a gentle smile",
+    "glad": "a glad face, pleased at good news",
+    "cheerful": "a cheerful face, bright and lively, eyes crinkled",
+    "merry": "a merry face, laughing with the mouth open",
+    "sad": "a sad face with downturned mouth and lowered eyes",
+    "miserable": "a miserable face, wet with tears and drawn with grief"
+   },
+   "img": "img/nuance/happy.jpg",
+   "cap": "Top row: happy, glad, cheerful. Bottom row: merry, sad, miserable.",
+   "w": {
+    "happy": "feeling pleasure and contentment; the plainest word",
+    "glad": "pleased about something",
+    "cheerful": "bright and lively in manner, showing good spirits",
+    "merry": "full of laughter and good spirits, like a festival",
+    "jolly": "cheerful and friendly, in a noisy way",
+    "joyful": "full of joy, often about something that has happened",
+    "blithe": "carefree and light-hearted, without thinking of consequences",
+    "elated": "lifted up with joy, very proud and happy",
+    "delighted": "very pleased about something",
+    "content": "quietly satisfied with what one has",
+    "pleased": "satisfied with something that has happened",
+    "sad": "unhappy; the plainest word",
+    "sorrowful": "full of sorrow, a deep and serious sadness",
+    "unhappy": "not happy, often for a long time",
+    "miserable": "very unhappy, and uncomfortable",
+    "melancholy": "a deep, lingering sadness without a clear cause",
+    "gloomy": "dark and hopeless in mood",
+    "dismal": "dark, dreary and depressing",
+    "forlorn": "lonely and hopeless, as if abandoned",
+    "desolate": "very lonely, as if in an empty place",
+    "downcast": "with the eyes cast down, in sadness",
+    "dejected": "sad and discouraged",
+    "crestfallen": "suddenly disappointed, with the head lowered"
+   }
+  },
+  {
+   "id": "angry",
+   "title": "Angry",
+   "note": "Anger ranges from mild annoyance to rage; it may be shown openly, kept inside, or turned into a sulk.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "angry",
+    "cross",
+    "annoyed",
+    "indignant",
+    "furious",
+    "sullen"
+   ],
+   "show": {
+    "angry": "an angry face, brows drawn down, mouth tight",
+    "cross": "a cross face, pouting and frowning over a small thing",
+    "annoyed": "an annoyed face, eyes rolling to one side",
+    "indignant": "an indignant face, chin up, eyes wide with outrage at an injustice",
+    "furious": "a furious face, red, shouting, eyes blazing",
+    "sullen": "a sullen face, turned away, lips pressed together"
+   },
+   "img": "img/nuance/angry.jpg",
+   "cap": "Top row: angry, cross, annoyed. Bottom row: indignant, furious, sullen.",
+   "w": {
+    "angry": "feeling strong annoyance and a wish to strike back; the plainest word",
+    "cross": "annoyed, in a mild way",
+    "annoyed": "slightly angry, about a small thing",
+    "irritated": "made impatient and angry by something that keeps happening",
+    "indignant": "angry at something unjust or unfair",
+    "furious": "extremely angry, almost out of control",
+    "enraged": "made very angry, so that one is beside oneself",
+    "wrathful": "full of deep, solemn anger; literary",
+    "irate": "very angry, in a way that shows; formal",
+    "livid": "so angry that the face turns pale or bluish",
+    "mad": "very angry, informal; also 'insane'",
+    "wroth": "angry; an old word",
+    "bitter": "angry and resentful, kept in for a long time",
+    "resentful": "holding a grudge over an old injury",
+    "sulky": "silent and bad-tempered, refusing to be pleased",
+    "sullen": "silent, dark and bad-tempered",
+    "morose": "gloomy and sour, with no wish to speak",
+    "surly": "rude and bad-tempered, in a threatening way",
+    "testy": "quick to be annoyed, easily irritated",
+    "peevish": "irritable over small things, like a spoiled child",
+    "petulant": "childishly sulky and impatient"
+   }
+  },
+  {
+   "id": "afraid",
+   "title": "Afraid and brave",
+   "note": "Fear may be sudden or lasting, mild or paralysing; courage is the other side, and its words differ in how the courage shows.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak, seen from the side",
+   "same": true,
+   "panel": [
+    "afraid",
+    "frightened",
+    "terrified",
+    "uneasy",
+    "brave",
+    "bold"
+   ],
+   "show": {
+    "afraid": "an afraid figure, shoulders hunched, eyes wide",
+    "frightened": "a frightened figure jumping back with a start",
+    "terrified": "a terrified figure, trembling, hands raised to shield the face",
+    "uneasy": "an uneasy figure, fidgeting and glancing sideways",
+    "brave": "a brave figure standing firm with a sword held steady",
+    "bold": "a bold figure striding forward, chin high"
+   },
+   "img": "img/nuance/afraid.jpg",
+   "cap": "Top row: afraid, frightened, terrified. Bottom row: uneasy, brave, bold.",
+   "w": {
+    "afraid": "feeling fear; the plainest word",
+    "fearful": "full of fear; in old use also 'causing fear'",
+    "frightened": "made afraid by something that has just happened",
+    "scared": "afraid, in a sudden and childlike way; informal",
+    "terrified": "extremely afraid, almost unable to move",
+    "alarmed": "suddenly afraid because of a danger",
+    "apprehensive": "anxious about what may happen",
+    "uneasy": "not at ease, slightly anxious",
+    "nervous": "anxious and easily upset, about something one must do",
+    "timid": "shy and easily frightened, lacking confidence",
+    "shy": "nervous with other people, avoiding notice",
+    "cowardly": "lacking courage, running away from danger",
+    "craven": "cowardly; literary",
+    "bold": "not afraid to take risks, and confident",
+    "brave": "ready to face danger or pain; the plainest word",
+    "courageous": "brave, in a way that is shown by what one does",
+    "valiant": "brave in battle, in a knightly way",
+    "gallant": "brave and courteous, especially to women",
+    "daring": "bold enough to do something dangerous",
+    "intrepid": "fearless, not shaken by danger; formal",
+    "fearless": "without fear at all",
+    "dauntless": "not discouraged by danger or difficulty",
+    "heroic": "brave in the way a hero is, for the sake of others"
+   }
+  },
+  {
+   "id": "oldnew",
+   "title": "Old and new",
+   "note": "Age may be a matter of years, of the distant past, or of the respect an old thing earns; newness may be fresh or merely recent.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single figure or object in each panel",
+   "same": false,
+   "panel": [
+    "old",
+    "ancient",
+    "aged",
+    "venerable",
+    "young",
+    "new"
+   ],
+   "show": {
+    "old": "an old man with a white beard leaning on a stick",
+    "ancient": "an ancient stone circle on a hill, worn by time",
+    "aged": "an aged tree, gnarled and hollow",
+    "venerable": "a venerable greybeard in a long robe, treated with respect",
+    "young": "a young child with a kite",
+    "new": "a new bud opening on a branch"
+   },
+   "img": "img/nuance/oldnew.jpg",
+   "cap": "Top row: old, ancient, aged. Bottom row: venerable, young, new.",
+   "w": {
+    "old": "having lived or existed for a long time; the plainest word",
+    "aged": "old, used of people; formal",
+    "ancient": "very old, belonging to the distant past",
+    "antique": "old and valuable, from an earlier age",
+    "olden": "of old times; literary, as in 'the olden days'",
+    "elderly": "old, used politely of people",
+    "venerable": "old and respected",
+    "hoary": "white with age, like old hair or an old legend",
+    "grey": "grey-haired with age, or simply grey in colour",
+    "young": "having lived for only a short time",
+    "youthful": "having the freshness and energy of youth",
+    "boyish": "like a boy, in looks or manner",
+    "girlish": "like a girl",
+    "juvenile": "of or for young people; also childish",
+    "new": "recently made or come into existence",
+    "fresh": "new and not used, or newly made and still bright"
+   }
+  },
+  {
+   "id": "light",
+   "title": "Light and dark",
+   "note": "Light may be steady, flashing or dazzling; darkness may be merely dim, or heavy and hopeless.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "bright",
+    "brilliant",
+    "glowing",
+    "dim",
+    "dark",
+    "gloomy"
+   ],
+   "show": {
+    "bright": "a bright lamp lighting a whole room",
+    "brilliant": "a brilliant star, dazzling in a clear sky",
+    "glowing": "glowing embers in a hearth",
+    "dim": "a dim lantern that barely shows the path",
+    "dark": "a dark cave with no light at all",
+    "gloomy": "a gloomy forest under a heavy sky"
+   },
+   "img": "img/nuance/light.jpg",
+   "cap": "Top row: bright, brilliant, glowing. Bottom row: dim, dark, gloomy.",
+   "w": {
+    "bright": "giving out much light, or full of light",
+    "brilliant": "very bright, and striking",
+    "radiant": "shining with light, or with joy",
+    "luminous": "giving out a soft light of its own",
+    "shining": "bright with reflected light, or with a polished surface",
+    "gleaming": "shining with a faint, steady light, like metal",
+    "glowing": "shining with a steady, warm light, like embers",
+    "glittering": "shining with many small flashes, like gold or stars",
+    "sparkling": "shining with tiny points of light, like a fire or a stream",
+    "dazzling": "so bright that it hurts the eyes",
+    "dim": "not bright, hard to see by",
+    "dusky": "half dark, as at twilight",
+    "dark": "with little or no light; the plainest word",
+    "gloomy": "dark and depressing, with little light",
+    "murky": "dark and unclear, as if full of mist or mud",
+    "shadowy": "full of shadows, or dim and uncertain",
+    "obscure": "hidden in darkness, or hard to understand",
+    "black": "of the darkest colour, with no light at all",
+    "faint": "weak and hard to see or hear",
+    "pale": "light in colour, or drained of colour",
+    "wan": "pale and tired, without life"
+   }
+  },
+  {
+   "id": "temp",
+   "title": "Hot and cold",
+   "note": "Temperature words differ in degree, and in whether the cold or the heat is pleasant, sharp or fierce.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "cold",
+    "chilly",
+    "cool",
+    "icy",
+    "hot",
+    "warm"
+   ],
+   "show": {
+    "cold": "a cold snowy field under a grey sky",
+    "chilly": "a chilly morning, a figure with breath steaming",
+    "cool": "a cool stream running through a wood",
+    "icy": "an icy pond with a figure skating",
+    "hot": "a hot sun beating down on a dry road",
+    "warm": "a warm hearth with a figure sitting close to it"
+   },
+   "img": "img/nuance/temp.jpg",
+   "cap": "Top row: cold, chilly, cool. Bottom row: icy, hot, warm.",
+   "w": {
+    "cold": "of low temperature; the plainest word",
+    "chilly": "uncomfortably cold, but not severely so",
+    "cool": "pleasantly cold, or not warm",
+    "frigid": "extremely cold, like the polar regions",
+    "icy": "cold as ice, or covered with ice",
+    "frosty": "cold enough for frost, with a white sparkle",
+    "wintry": "cold and bleak, like winter",
+    "hot": "of high temperature; the plainest word",
+    "warm": "pleasantly hot, or between cool and hot",
+    "sultry": "hot and close, with no air moving",
+    "scorching": "so hot that it burns",
+    "blazing": "burning with a bright, fierce heat",
+    "fiery": "like fire, hot and fierce",
+    "burning": "hot enough to burn, or on fire",
+    "boiling": "as hot as boiling water"
+   }
+  },
+  {
+   "id": "sound",
+   "title": "Sound and silence",
+   "note": "Loudness may be pleasant or painful; silence may be peaceful, solemn or complete.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "loud",
+    "shrill",
+    "soft",
+    "quiet",
+    "silent",
+    "still"
+   ],
+   "show": {
+    "loud": "a loud drum being beaten hard",
+    "shrill": "a shrill whistle blown by a figure",
+    "soft": "a soft voice, a figure speaking close to another's ear",
+    "quiet": "a quiet library with a figure reading",
+    "silent": "a silent snowfield with no sound at all",
+    "still": "a still lake at dawn, without a ripple"
+   },
+   "img": "img/nuance/sound.jpg",
+   "cap": "Top row: loud, shrill, soft. Bottom row: quiet, silent, still.",
+   "w": {
+    "loud": "strong in sound, easy to hear",
+    "noisy": "making a lot of noise, often in a confusing way",
+    "thunderous": "as loud as thunder",
+    "deafening": "so loud that one cannot hear anything else",
+    "roaring": "loud and deep, like a fire or a waterfall",
+    "shrill": "high and piercing, like a whistle or a scream",
+    "piercing": "so sharp and high that it cuts through everything",
+    "soft": "quiet and gentle, or low in sound",
+    "quiet": "making little sound",
+    "silent": "making no sound at all",
+    "hushed": "made quiet, as a room is when something solemn happens",
+    "still": "without sound or movement",
+    "mute": "unable to speak, or deliberately silent",
+    "dumb": "unable to speak; also, informally, foolish"
+   }
+  },
+  {
+   "id": "speed",
+   "title": "Quick and slow",
+   "note": "Speed may be a matter of pace, of suddenness, or of how smoothly the movement goes.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single moving thing in each panel",
+   "same": false,
+   "panel": [
+    "quick",
+    "fast",
+    "swift",
+    "rapid",
+    "sudden",
+    "slow"
+   ],
+   "show": {
+    "quick": "a quick hare darting across a field",
+    "fast": "a fast horse at full stretch",
+    "swift": "a swift arrow in flight",
+    "rapid": "a rapid river foaming over rocks",
+    "sudden": "a sudden flash of lightning",
+    "slow": "a slow snail on a leaf"
+   },
+   "img": "img/nuance/speed.jpg",
+   "cap": "Top row: quick, fast, swift. Bottom row: rapid, sudden, slow.",
+   "w": {
+    "quick": "done or moving in a short time; the plainest word",
+    "fast": "moving at high speed; used of things and people",
+    "swift": "fast and smooth, with no wasted motion; literary",
+    "rapid": "fast, and often sudden; used of change and of movement",
+    "speedy": "fast, with an emphasis on getting somewhere or done soon",
+    "fleet": "swift and light, as a deer or a horse; literary",
+    "prompt": "done at once, without delay",
+    "hasty": "hurried, and careless because of it",
+    "hurried": "done in a rush",
+    "sudden": "happening all at once, with no warning",
+    "abrupt": "sudden and rather rude, breaking off sharply",
+    "slow": "moving at low speed; the plainest word",
+    "sluggish": "slow and heavy, as if unwilling to move",
+    "leisurely": "slow and relaxed, with no hurry",
+    "gradual": "happening slowly, bit by bit",
+    "lingering": "slow to go away, staying a long time"
+   }
+  },
+  {
+   "id": "distance",
+   "title": "Near and far",
+   "note": "Distance may be short or great; the words also differ in whether a place is empty or full of people.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "near",
+    "close",
+    "far",
+    "distant",
+    "remote",
+    "lonely"
+   ],
+   "show": {
+    "near": "a near cottage just across a field",
+    "close": "two figures standing close together, shoulder to shoulder",
+    "far": "a far mountain, small on the horizon",
+    "distant": "a distant tower, faint in the haze",
+    "remote": "a remote island alone in a wide sea",
+    "lonely": "a lonely tree on an empty hill"
+   },
+   "img": "img/nuance/distance.jpg",
+   "cap": "Top row: near, close, far. Bottom row: distant, remote, lonely.",
+   "w": {
+    "near": "at a short distance; the plainest word",
+    "close": "very near, with little space between",
+    "nigh": "near; an old word, also meaning 'almost'",
+    "neighbouring": "next to one, or nearby",
+    "adjacent": "right next to something, touching or sharing a border; formal",
+    "far": "at a great distance; the plainest word",
+    "distant": "far away, or far in the past",
+    "remote": "far away from everything, and hard to reach",
+    "lonely": "alone and longing for company; also of a place, empty",
+    "solitary": "alone, by oneself, with no one else",
+    "deserted": "empty because everyone has left",
+    "empty": "with nothing in it, or with no one there",
+    "void": "completely empty, a great emptiness",
+    "crowded": "full of people or things, pressed together",
+    "thronged": "crowded with people who have come together"
+   }
+  },
+  {
+   "id": "weight",
+   "title": "Weight, strength and hardness",
+   "note": "Weight and strength are matters of degree; hardness and softness are about how a thing yields to the touch, and also about character.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "heavy",
+    "light",
+    "strong",
+    "sturdy",
+    "weak",
+    "frail"
+   ],
+   "show": {
+    "heavy": "a heavy stone that a figure can barely lift",
+    "light": "a light feather floating on the air",
+    "strong": "a strong oak with deep roots",
+    "sturdy": "a sturdy stone wall, thick and well built",
+    "weak": "a weak reed bending almost to the ground",
+    "frail": "a frail flower with a thin stem"
+   },
+   "img": "img/nuance/weight.jpg",
+   "cap": "Top row: heavy, light, strong. Bottom row: sturdy, weak, frail.",
+   "w": {
+    "heavy": "of great weight, or hard to carry",
+    "weighty": "heavy and serious, in a physical or a moral sense",
+    "ponderous": "heavy and slow, and so clumsy",
+    "light": "of little weight; also bright, and not serious",
+    "strong": "having great strength, or hard to break",
+    "mighty": "very strong and powerful",
+    "powerful": "having great power or effect",
+    "sturdy": "strongly built, not easily broken or knocked over",
+    "robust": "strong and healthy, not likely to break",
+    "tough": "hard to break, cut or chew; also hard to endure",
+    "feeble": "weak, with little strength",
+    "weak": "lacking strength; the plainest word",
+    "frail": "thin and easily broken, in body or in strength",
+    "hard": "not soft, or difficult",
+    "soft": "yielding to pressure, not hard; also gentle",
+    "tender": "soft and delicate, or gentle and kind",
+    "gentle": "mild and careful, not rough",
+    "rough": "not smooth, or not gentle",
+    "harsh": "unpleasantly rough, severe on the senses or on people",
+    "severe": "strict and serious, allowing no leniency",
+    "stern": "strict and serious in look and manner",
+    "strict": "demanding that rules be followed exactly",
+    "mild": "gentle and not severe, of a person, a climate or a punishment"
+   }
+  },
+  {
+   "id": "taste",
+   "title": "Taste and smell",
+   "note": "Tastes are named by what they resemble; smells may be pleasant or unpleasant, and may tell of age or decay.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "sweet",
+    "sour",
+    "bitter",
+    "savoury",
+    "fragrant",
+    "musty"
+   ],
+   "show": {
+    "sweet": "a sweet honey cake on a plate",
+    "sour": "a sour lemon, cut in half",
+    "bitter": "a bitter cup of black coffee",
+    "savoury": "a savoury stew steaming in a bowl",
+    "fragrant": "a fragrant rose in bloom",
+    "musty": "a musty attic with old books and cobwebs"
+   },
+   "img": "img/nuance/taste.jpg",
+   "cap": "Top row: sweet, sour, bitter. Bottom row: savoury, fragrant, musty.",
+   "w": {
+    "sweet": "tasting like sugar or honey; also pleasant in sound or manner",
+    "sugary": "very sweet, like sugar",
+    "honeyed": "sweet and smooth, like honey; often of words",
+    "sour": "sharp and acid, like a lemon or vinegar",
+    "bitter": "sharp and not sweet, like strong coffee or bark",
+    "salty": "tasting of salt",
+    "savoury": "salty or spicy rather than sweet",
+    "spicy": "strongly flavoured with spice",
+    "fragrant": "having a pleasant smell",
+    "aromatic": "having a strong, pleasant, distinctive smell",
+    "rank": "strong and unpleasant in smell, like old sweat",
+    "rancid": "smelling or tasting bad because it has gone off",
+    "musty": "smelling of old, damp places",
+    "stale": "no longer fresh, dry and old"
+   }
+  },
+  {
+   "id": "character",
+   "title": "Character",
+   "note": "The words for character run from kindness to cruelty, from honesty to deceit, and from pride to humility.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same round, good-natured hobbit face, seen from the front",
+   "same": true,
+   "panel": [
+    "kind",
+    "gentle",
+    "cruel",
+    "honest",
+    "proud",
+    "humble"
+   ],
+   "show": {
+    "kind": "a kind face, smiling, offering a hand",
+    "gentle": "a gentle face, soft-eyed and careful",
+    "cruel": "a cruel face, sneering, with hard eyes",
+    "honest": "an honest face, open and steady",
+    "proud": "a proud face, chin lifted, eyes half closed",
+    "humble": "a humble face, head bowed, eyes lowered"
+   },
+   "img": "img/nuance/character.jpg",
+   "cap": "Top row: kind, gentle, cruel. Bottom row: honest, proud, humble.",
+   "w": {
+    "kind": "caring and helpful to others; the plainest word",
+    "gentle": "mild and careful, not rough",
+    "mild": "not severe, not strong",
+    "tender": "gentle and loving, or easily hurt",
+    "merciful": "ready to forgive and to spare, rather than punish",
+    "gracious": "kind and courteous, especially to those below one",
+    "courteous": "polite and respectful",
+    "polite": "having good manners",
+    "civil": "polite, at least in outward manner",
+    "rude": "not polite, offensive",
+    "boorish": "rude and clumsy, like someone with no manners",
+    "churlish": "rude and mean-spirited; an old word",
+    "cruel": "taking pleasure in another's pain, or not caring about it",
+    "brutal": "cruel and violent, like a brute",
+    "savage": "fierce and wild, without mercy",
+    "fierce": "violent and angry, like a wild animal",
+    "ferocious": "extremely fierce and cruel",
+    "grave": "serious and solemn, of a person or a manner",
+    "solemn": "very serious and dignified, as at a ceremony",
+    "serious": "not joking, and thinking about important things",
+    "earnest": "sincere and determined, in a serious way",
+    "sly": "clever in a secret, dishonest way",
+    "cunning": "clever at deceiving others, in a secret way",
+    "crafty": "cunning and skilled at trickery",
+    "wily": "cunning, with many tricks; literary",
+    "guileful": "full of guile, deceitful",
+    "honest": "truthful, not cheating or stealing",
+    "truthful": "telling the truth",
+    "sincere": "saying what one really feels, without pretence",
+    "faithful": "loyal, keeping one's promises",
+    "loyal": "true to a person, a cause or a country",
+    "true": "faithful and honest; also 'real'",
+    "false": "not true, or not faithful",
+    "treacherous": "betraying trust, in a way that endangers others",
+    "deceitful": "given to lying and misleading",
+    "faithless": "not keeping faith, disloyal",
+    "proud": "pleased with what one is or has done; also haughty",
+    "haughty": "proud in a way that looks down on others",
+    "arrogant": "proud and overbearing, sure of one's superiority",
+    "vain": "too proud of one's looks or worth; also 'useless'",
+    "humble": "not proud, not thinking oneself better than others",
+    "meek": "quiet and gentle, ready to yield",
+    "modest": "not boasting, not proud of oneself"
+   }
+  },
+  {
+   "id": "colour",
+   "title": "Colour",
+   "note": "Colour words differ in brightness and in the feeling they carry; many of them also have a second, figurative sense.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "white",
+    "grey",
+    "black",
+    "green",
+    "golden",
+    "red"
+   ],
+   "show": {
+    "white": "a white snowflake",
+    "grey": "a grey cloud in a rainy sky",
+    "black": "a black crow on a branch",
+    "green": "a green leaf",
+    "golden": "a golden coin shining",
+    "red": "a red rose"
+   },
+   "img": "img/nuance/colour.jpg",
+   "cap": "Top row: white, grey, black. Bottom row: green, golden, red.",
+   "w": {
+    "white": "of the colour of snow or milk",
+    "snowy": "white like snow",
+    "silver": "grey-white and shining, like silver",
+    "grey": "between black and white, like ash or a rainy sky",
+    "black": "of the darkest colour, like coal or night",
+    "dark": "of a deep colour, with little light in it",
+    "green": "of the colour of grass and leaves",
+    "golden": "yellow and shining, like gold",
+    "yellow": "of the colour of butter or the sun",
+    "red": "of the colour of blood or fire",
+    "crimson": "a deep, slightly bluish red",
+    "scarlet": "a bright, slightly orange red",
+    "ruddy": "red and healthy-looking, of a face",
+    "blue": "of the colour of a clear sky",
+    "azure": "a bright, clear blue; literary",
+    "brown": "of the colour of earth and wood",
+    "russet": "a reddish brown, like autumn leaves"
+   }
+  },
+  {
+   "id": "shape",
+   "title": "Shape",
+   "note": "Shape words describe length, outline and how a line runs; many of them are also used of character and of speech.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "long",
+    "short",
+    "round",
+    "straight",
+    "crooked",
+    "steep"
+   ],
+   "show": {
+    "long": "a long rope stretched out",
+    "short": "a short stick lying on the ground",
+    "round": "a round ball",
+    "straight": "a straight line drawn across the panel",
+    "crooked": "a crooked branch, bent in several places",
+    "steep": "a steep cliff path climbing sharply"
+   },
+   "img": "img/nuance/shape.jpg",
+   "cap": "Top row: long, short, round. Bottom row: straight, crooked, steep.",
+   "w": {
+    "long": "of great length from end to end",
+    "short": "of little length",
+    "round": "shaped like a circle or a ball",
+    "circular": "shaped like a circle, in a flat plane",
+    "square": "with four equal sides and four right angles",
+    "straight": "without a bend or a curve",
+    "crooked": "bent or twisted out of line",
+    "bent": "curved or turned from the straight",
+    "curved": "bending smoothly, like a bow",
+    "twisted": "turned out of its true shape, like a rope",
+    "hollow": "empty inside, with a space in the middle",
+    "solid": "filled through, with no hollow inside",
+    "flat": "level and smooth, with no bumps",
+    "level": "flat and even, parallel to the ground",
+    "steep": "rising or falling sharply",
+    "sheer": "so steep as to be almost vertical",
+    "sharp": "with a fine point or edge; also keen",
+    "blunt": "with a thick edge that does not cut; also plain-spoken",
+    "pointed": "with a point at the end",
+    "jagged": "with rough, uneven points, like broken rock"
+   }
+  },
+  {
+   "id": "quantity",
+   "title": "How many",
+   "note": "Quantity words differ in how many, in how sure the count is, and in whether the amount is enough.",
+   "pos": [
+    "adjective",
+    "determiner",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "many",
+    "numerous",
+    "countless",
+    "few",
+    "scarce",
+    "abundant"
+   ],
+   "show": {
+    "many": "many stars in a night sky",
+    "numerous": "numerous leaves on a branch",
+    "countless": "countless grains of sand on a shore",
+    "few": "a few coins in an open hand",
+    "scarce": "a scarce flower, one alone on a bare hillside",
+    "abundant": "an abundant harvest, baskets overflowing"
+   },
+   "img": "img/nuance/quantity.jpg",
+   "cap": "Top row: many, numerous, countless. Bottom row: few, scarce, abundant.",
+   "w": {
+    "many": "a large number of; the plainest word",
+    "numerous": "many, in a formal way",
+    "countless": "so many that they cannot be counted",
+    "innumerable": "too many to count; formal",
+    "numberless": "countless; literary",
+    "several": "more than two but not many",
+    "some": "an unspecified number or amount",
+    "few": "not many, a small number",
+    "scarce": "few, and hard to find",
+    "rare": "very uncommon",
+    "various": "of several different kinds",
+    "sundry": "various, of all sorts; an old word",
+    "all": "the whole number of",
+    "every": "each one of a group, without exception",
+    "each": "every one, considered separately",
+    "whole": "complete, with nothing missing",
+    "entire": "whole, with no part left out",
+    "complete": "having all its parts, finished",
+    "full": "holding as much as it can",
+    "ample": "more than enough",
+    "abundant": "present in great quantity",
+    "plentiful": "available in large amounts",
+    "scanty": "barely enough, too little",
+    "sparse": "thinly spread, with few in a large area"
+   }
+  },
+  {
+   "id": "difficulty",
+   "title": "Hard and easy",
+   "note": "Difficulty may be a matter of effort, of time, or of understanding; ease may be natural or merely simple.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single scene in each panel",
+   "same": false,
+   "panel": [
+    "hard",
+    "difficult",
+    "arduous",
+    "easy",
+    "simple",
+    "effortless"
+   ],
+   "show": {
+    "hard": "a hard climb up a rock face",
+    "difficult": "a difficult maze with many turnings",
+    "arduous": "an arduous mountain path, long and steep",
+    "easy": "an easy stroll down a gentle lane",
+    "simple": "a simple knot with one loop",
+    "effortless": "an effortless leap over a stream"
+   },
+   "img": "img/nuance/difficulty.jpg",
+   "cap": "Top row: hard, difficult, arduous. Bottom row: easy, simple, effortless.",
+   "w": {
+    "hard": "needing a lot of effort; the plainest word",
+    "difficult": "hard to do, understand or deal with",
+    "arduous": "needing great and long effort, as a journey or a task",
+    "laborious": "taking a lot of slow, careful work",
+    "easy": "needing little effort; the plainest word",
+    "simple": "easy to understand or do, with nothing complicated",
+    "effortless": "done with no effort at all, as if natural",
+    "troublesome": "causing trouble and worry",
+    "thorny": "full of difficulties, like a thicket of thorns",
+    "perplexing": "puzzling, hard to understand",
+    "puzzling": "confusing, hard to explain",
+    "baffling": "so confusing that one cannot understand it at all",
+    "bewildering": "confusing in a way that makes one lose one's bearings"
+   }
+  },
+  {
+   "id": "truth",
+   "title": "True and certain",
+   "note": "Truth may be real, genuine or only seeming; certainty may be sure, likely or doubtful.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "true",
+    "real",
+    "false",
+    "obvious",
+    "certain",
+    "doubtful"
+   ],
+   "show": {
+    "true": "a true coin, solid and genuine",
+    "real": "a real flower growing in the ground",
+    "false": "a false coin, thin and counterfeit",
+    "obvious": "an obvious signpost with a clear arrow",
+    "certain": "a certain path, straight and well lit",
+    "doubtful": "a doubtful signpost with a question mark"
+   },
+   "img": "img/nuance/truth.jpg",
+   "cap": "Top row: true, real, false. Bottom row: obvious, certain, doubtful.",
+   "w": {
+    "true": "in agreement with fact; the plainest word",
+    "real": "existing in fact, not imagined",
+    "actual": "existing in fact, as opposed to what was expected",
+    "genuine": "real and not fake, of the true kind",
+    "authentic": "real and original, not a copy",
+    "false": "not true, or not real",
+    "untrue": "not true",
+    "fictitious": "invented, not real",
+    "feigned": "pretended, not real",
+    "pretended": "feigned, put on for show",
+    "sham": "false, made to look real",
+    "counterfeit": "made as a false copy of something real",
+    "seeming": "appearing to be so, but perhaps not",
+    "apparent": "seeming, or clearly visible",
+    "obvious": "so clear that it cannot be missed",
+    "plain": "clear and easy to see or understand",
+    "clear": "easy to see, hear or understand",
+    "evident": "plainly true, shown by the facts",
+    "manifest": "evident, shown openly; formal",
+    "certain": "sure, with no doubt",
+    "sure": "confident that something is so",
+    "doubtful": "uncertain, unlikely to be true",
+    "uncertain": "not sure, not settled",
+    "dubious": "doubtful, of questionable quality",
+    "questionable": "open to doubt",
+    "likely": "probably true or probably to happen",
+    "probable": "likely; formal",
+    "possible": "that may happen or may be true",
+    "unlikely": "not likely",
+    "improbable": "not probable"
+   }
+  },
+  {
+   "id": "value",
+   "title": "Value",
+   "note": "Value may be a matter of price, of worth to the heart, or of what one owns.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "a single object in each panel",
+   "same": false,
+   "panel": [
+    "precious",
+    "valuable",
+    "priceless",
+    "dear",
+    "rich",
+    "poor"
+   ],
+   "show": {
+    "precious": "a precious gem held in the palm",
+    "valuable": "a valuable ring in a small box",
+    "priceless": "a priceless crown in a glass case",
+    "dear": "a dear locket on a chain, worn at the heart",
+    "rich": "a rich treasure chest full of coins",
+    "poor": "a poor empty purse turned inside out"
+   },
+   "img": "img/nuance/value.jpg",
+   "cap": "Top row: precious, valuable, priceless. Bottom row: dear, rich, poor.",
+   "w": {
+    "precious": "of great value, or greatly loved",
+    "valuable": "worth a lot, or very useful",
+    "priceless": "so valuable that no price can be set on it",
+    "inestimable": "too great to be measured; formal",
+    "dear": "much loved, or costly in old use",
+    "costly": "costing a lot, in money or in effort",
+    "expensive": "costing a lot of money",
+    "rich": "having a lot of money or goods; also full and strong in quality",
+    "wealthy": "rich, with a comfortable life",
+    "affluent": "rich and prosperous; formal",
+    "poor": "having little money or goods; also not good",
+    "needy": "poor and in want of the necessities",
+    "destitute": "so poor as to have nothing at all",
+    "beggarly": "as poor as a beggar; also mean and small",
+    "worthless": "of no value at all",
+    "valueless": "worthless",
+    "cheap": "low in price, or of low quality"
+   }
+  },
+  {
+   "id": "tired",
+   "title": "Tired and lively",
+   "note": "Tiredness ranges from a need for rest to complete exhaustion; liveliness may be quick, light or merely busy.",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "subject": "the same small, round, barefoot hobbit in a green cloak, seen from the side",
+   "same": true,
+   "panel": [
+    "tired",
+    "weary",
+    "exhausted",
+    "lazy",
+    "brisk",
+    "nimble"
+   ],
+   "show": {
+    "tired": "a tired figure yawning, shoulders drooping",
+    "weary": "a weary traveller leaning on a staff",
+    "exhausted": "an exhausted figure collapsed on the ground",
+    "lazy": "a lazy figure lounging in the sun, half asleep",
+    "brisk": "a brisk walker, upright, arms swinging",
+    "nimble": "a nimble figure balancing on a fence post"
+   },
+   "img": "img/nuance/tired.jpg",
+   "cap": "Top row: tired, weary, exhausted. Bottom row: lazy, brisk, nimble.",
+   "w": {
+    "tired": "needing rest, from work or from lack of sleep",
+    "weary": "tired and worn out, often in spirit as well as body",
+    "exhausted": "so tired that there is no strength left",
+    "fatigued": "tired from long effort; formal",
+    "spent": "used up, with nothing left",
+    "faint": "weak and dizzy, almost unable to stand",
+    "lazy": "not willing to work or to make an effort",
+    "idle": "doing nothing, with no work or purpose",
+    "listless": "without energy or interest",
+    "brisk": "quick and energetic, in a businesslike way",
+    "lively": "full of life and energy",
+    "nimble": "quick and light in movement, able to turn easily",
+    "agile": "able to move quickly and gracefully",
+    "spry": "lively and active, especially of an old person",
+    "active": "moving and doing things, not idle"
+   }
+  }
+ ]
+}

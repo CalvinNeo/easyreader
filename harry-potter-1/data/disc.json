@@ -1,0 +1,294 @@
+{
+  "_note": "近义词辨析词库。pos 限定只给该词性的词挂辨析（避免把名词 minute、watch 误挂上）。img 相对 app/ 目录。",
+  "groups": {
+    "run": {
+      "title": "跑",
+      "pos": "VERB",
+      "img": "img/disc-run.jpg",
+      "words": [
+        ["run", "最普通的「跑」，不强调快慢"],
+        ["sprint", "全力冲刺，身体前倾、摆臂很猛"],
+        ["jog", "慢跑，姿势放松、步子小"],
+        ["dash", "突然向前冲一下，距离短、爆发力强"],
+        ["hurry", "赶时间，脚步碎、身体前倾——也可以是走"],
+        ["scurry", "小碎步快跑，像老鼠一样"]
+      ]
+    },
+    "walk": {
+      "title": "走",
+      "pos": "VERB",
+      "img": "img/disc-walk.jpg",
+      "words": [
+        ["walk", "最普通的「走」"],
+        ["stroll", "悠闲地慢慢走"],
+        ["stride", "大步流星地走"],
+        ["march", "齐步走，步伐僵硬、像在列队"],
+        ["tiptoe", "踮着脚走，怕出声"],
+        ["creep", "猫着腰、悄悄走"]
+      ]
+    },
+    "jump": {
+      "title": "跳与落",
+      "pos": "VERB",
+      "img": "img/disc-jump.jpg",
+      "words": [
+        ["jump", "最普通的「跳」，双脚离地"],
+        ["leap", "向前或向上跨出一大步"],
+        ["hop", "单脚小跳"],
+        ["spring", "突然弹起"],
+        ["bound", "一蹦一蹦地大步跳"],
+        ["fall", "往下掉（失去平衡）"],
+        ["drop", "垂直落下"],
+        ["collapse", "瘫倒在地上"]
+      ]
+    },
+    "look": {
+      "title": "看",
+      "pos": "VERB",
+      "img": "img/disc-look.jpg",
+      "words": [
+        ["look", "最普通的「看」"],
+        ["gaze", "长时间盯着看（出神）"],
+        ["stare", "目不转睛地看（惊讶，或不礼貌）"],
+        ["glare", "怒视"],
+        ["glance", "匆匆一瞥"],
+        ["peek", "偷看"],
+        ["peer", "凑近了眯着眼看"],
+        ["watch", "持续观察（看会动的东西）"]
+      ]
+    },
+    "speak": {
+      "title": "说",
+      "pos": "VERB",
+      "img": "img/disc-speak.jpg",
+      "words": [
+        ["say", "说（最普通，侧重说的内容）"],
+        ["speak", "说话（侧重开口，或说某种语言）"],
+        ["talk", "交谈（两人以上你来我往）"],
+        ["tell", "告诉（把信息传给别人）"],
+        ["whisper", "耳语"],
+        ["murmur", "低声咕哝，很轻柔"],
+        ["mutter", "自言自语，带点不满"],
+        ["mumble", "含糊地说，嘴里像含着话"]
+      ]
+    },
+    "shout": {
+      "title": "喊",
+      "pos": "VERB",
+      "img": "img/disc-shout.jpg",
+      "words": [
+        ["shout", "大声喊（想让远处听见）"],
+        ["yell", "吼叫（带情绪）"],
+        ["scream", "尖叫（恐惧或疼痛）"],
+        ["shriek", "尖声叫（更高、更刺耳）"],
+        ["bellow", "粗声大吼（像公牛）"],
+        ["roar", "咆哮（愤怒，或像狮子）"],
+        ["bark", "短促地吼一声（像狗叫）"],
+        ["snap", "不耐烦地厉声说"]
+      ]
+    },
+    "laugh": {
+      "title": "笑",
+      "pos": "VERB",
+      "img": "img/disc-laugh.jpg",
+      "words": [
+        ["smile", "微笑，不出声"],
+        ["grin", "咧嘴笑，露出牙齿"],
+        ["beam", "笑逐颜开，满脸喜悦"],
+        ["smirk", "得意地歪嘴笑"],
+        ["laugh", "出声大笑"],
+        ["chuckle", "低声轻笑"],
+        ["giggle", "咯咯笑，忍不住、用手捂着"],
+        ["cackle", "放声尖笑，有点难听"]
+      ]
+    },
+    "cry": {
+      "title": "哭与出声",
+      "pos": "VERB",
+      "img": "img/disc-cry.jpg",
+      "words": [
+        ["cry", "哭（最普通）"],
+        ["weep", "无声地流泪"],
+        ["sob", "抽泣，肩膀一抽一抽"],
+        ["whimper", "小声呜咽"],
+        ["wail", "号啕大哭"],
+        ["sigh", "叹气"],
+        ["groan", "呻吟"],
+        ["gasp", "倒吸一口气"]
+      ]
+    },
+    "face": {
+      "title": "表情",
+      "pos": "VERB",
+      "img": "img/disc-face.jpg",
+      "words": [
+        ["frown", "皱眉"],
+        ["scowl", "怒容满面"],
+        ["sneer", "冷笑，撇嘴"],
+        ["gape", "目瞪口呆"],
+        ["blush", "脸红（害羞）"],
+        ["pale", "脸色发白"],
+        ["squint", "眯起眼睛"],
+        ["wink", "眨一只眼"]
+      ]
+    },
+    "size": {
+      "title": "大小",
+      "pos": "ADJ",
+      "img": "img/disc-size.jpg",
+      "words": [
+        ["tiny", "极小，比 small 还小"],
+        ["small", "小（最普通）"],
+        ["little", "小，带感情色彩：小巧、可爱"],
+        ["big", "大（最普通）"],
+        ["huge", "巨大"],
+        ["enormous", "大得惊人"]
+      ]
+    },
+    "anger": {
+      "title": "生气",
+      "pos": "ADJ",
+      "img": "img/disc-anger.jpg",
+      "words": [
+        ["annoyed", "有点烦"],
+        ["cross", "生气（英式口语，程度轻）"],
+        ["angry", "生气（最普通）"],
+        ["furious", "暴怒"],
+        ["livid", "气得脸都青了"],
+        ["enraged", "狂怒，被激怒到极点"]
+      ]
+    },
+    "happy": {
+      "title": "高兴",
+      "pos": "ADJ",
+      "img": "img/disc-happy.jpg",
+      "words": [
+        ["happy", "高兴（最普通）"],
+        ["glad", "欣慰、高兴，常因为别人的事"],
+        ["pleased", "满意"],
+        ["delighted", "非常高兴"],
+        ["cheerful", "兴高采烈，情绪外露"],
+        ["merry", "欢快，带节日气氛"]
+      ]
+    },
+    "fear": {
+      "title": "害怕",
+      "pos": "ADJ",
+      "img": "img/disc-fear.jpg",
+      "words": [
+        ["uneasy", "不安"],
+        ["nervous", "紧张"],
+        ["anxious", "焦虑，为将来担心"],
+        ["afraid", "害怕（最普通）"],
+        ["scared", "被吓到了"],
+        ["frightened", "受惊"],
+        ["terrified", "吓坏了"],
+        ["petrified", "吓得僵住"]
+      ]
+    },
+    "surprise": {
+      "title": "惊讶",
+      "pos": "ADJ",
+      "img": "img/disc-surprise.jpg",
+      "words": [
+        ["surprised", "惊讶（最普通）"],
+        ["startled", "突然被吓了一跳"],
+        ["astonished", "大吃一惊"],
+        ["amazed", "惊叹，带佩服"],
+        ["stunned", "惊得说不出话"],
+        ["shocked", "震惊，常带负面"]
+      ]
+    },
+    "temp": {
+      "title": "冷热",
+      "pos": "ADJ",
+      "img": "img/disc-temp.jpg",
+      "words": [
+        ["warm", "暖和"],
+        ["hot", "热"],
+        ["chilly", "有点冷，凉飕飕"],
+        ["cold", "冷"],
+        ["icy", "冰冷，像冰一样"],
+        ["freezing", "冻僵了，极冷"]
+      ]
+    },
+    "light": {
+      "title": "明暗",
+      "pos": "ADJ",
+      "img": "img/disc-light.jpg",
+      "words": [
+        ["bright", "明亮"],
+        ["brilliant", "光辉灿烂，又强又美"],
+        ["dazzling", "刺眼"],
+        ["glowing", "发着柔光"],
+        ["dim", "昏暗"],
+        ["dark", "黑暗"]
+      ]
+    },
+    "sound": {
+      "title": "声音",
+      "pos": "ADJ",
+      "img": "img/disc-sound.jpg",
+      "words": [
+        ["loud", "响亮"],
+        ["noisy", "嘈杂，很多声音混在一起"],
+        ["quiet", "安静"],
+        ["hushed", "压低了声音"],
+        ["silent", "寂静，一点声音都没有"],
+        ["mute", "无声的、哑的"]
+      ]
+    },
+    "mind": {
+      "title": "聪明与愚笨",
+      "pos": "ADJ",
+      "img": "img/disc-mind.jpg",
+      "words": [
+        ["clever", "聪明，会想办法"],
+        ["smart", "精明、脑子快（也指衣着得体）"],
+        ["intelligent", "智力高"],
+        ["wise", "有智慧，阅历深、判断准"],
+        ["stupid", "愚蠢"],
+        ["silly", "傻气，带点可爱"]
+      ]
+    },
+    "age": {
+      "title": "新旧",
+      "pos": "ADJ",
+      "img": "img/disc-age.jpg",
+      "words": [
+        ["new", "新"],
+        ["fresh", "新鲜（食物、空气）"],
+        ["old", "旧、老"],
+        ["ancient", "古老，很久很久以前"],
+        ["elderly", "年长的（委婉说法）"],
+        ["antique", "古董的"]
+      ]
+    },
+    "appear": {
+      "title": "好看与脏",
+      "pos": "ADJ",
+      "img": "img/disc-appear.jpg",
+      "words": [
+        ["beautiful", "美丽（最正式）"],
+        ["lovely", "可爱、讨人喜欢"],
+        ["pretty", "漂亮（多指女性或小物件）"],
+        ["handsome", "英俊（多指男性）"],
+        ["dirty", "脏"],
+        ["filthy", "脏得不行"]
+      ]
+    },
+    "state": {
+      "title": "湿与累",
+      "pos": "ADJ",
+      "img": "img/disc-state.jpg",
+      "words": [
+        ["damp", "有点潮"],
+        ["wet", "湿"],
+        ["soaked", "湿透"],
+        ["tired", "累"],
+        ["weary", "疲惫，精神上的累"],
+        ["exhausted", "精疲力尽"]
+      ]
+    }
+  }
+}

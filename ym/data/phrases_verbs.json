@@ -1,0 +1,880 @@
+{
+  "phrases": {
+    "point out": {
+      "en": "to mention a fact the other person has missed or overlooked",
+      "zh": "指出、点明（对方忽略的事实）"
+    },
+    "find out": {
+      "en": "to discover the truth by asking or investigating",
+      "zh": "查明、弄清（真相、底细）"
+    },
+    "come up": {
+      "en": "to arise, of a matter; come up with: to produce an idea or an argument",
+      "zh": "（事情）出现；想出、提出（come up with）"
+    },
+    "set up": {
+      "en": "to establish a committee, a commission or a system",
+      "zh": "设立、成立（委员会、机构）"
+    },
+    "stand up": {
+      "en": "to rise to one's feet; stand up to: to survive close examination",
+      "zh": "站起来；经得起（推敲、检验）"
+    },
+    "sit down": {
+      "en": "to take a seat; in the Lobby, journalists were not allowed to sit down",
+      "zh": "坐下、入座（书里指记者不得落座）"
+    },
+    "come in": {
+      "en": "to enter the room; of a message, to arrive",
+      "zh": "进来；（消息、文件）到达"
+    },
+    "bring in": {
+      "en": "to introduce a measure or a person; to involve a department",
+      "zh": "引入、提出（措施）；把（部门）拉进来"
+    },
+    "go out": {
+      "en": "to be issued or broadcast; of lights, to fail",
+      "zh": "发出、播出；（灯火）熄灭"
+    },
+    "get on": {
+      "en": "get on with: to continue with a task",
+      "zh": "继续干、着手处理（get on with）"
+    },
+    "get out": {
+      "en": "of a secret, to become known; to leave a vehicle",
+      "zh": "（秘密）泄露出去；下车、离开"
+    },
+    "go off": {
+      "en": "of a meeting or a dinner, to go ahead well; to leave; to be sent",
+      "zh": "（会议、晚宴）顺利举行；离开；寄出"
+    },
+    "put up": {
+      "en": "to propose a name or a plan; put up to: to push someone into doing something",
+      "zh": "提出（人选、方案）；put up to：怂恿、指使"
+    },
+    "carry out": {
+      "en": "to perform or implement an instruction, an inquiry or a reform",
+      "zh": "执行、实施（指示、调查、改革）"
+    },
+    "come out": {
+      "en": "to emerge; of a report, to be published; to go on strike",
+      "zh": "出来；（报告）公布；举行罢工"
+    },
+    "give in": {
+      "en": "to yield to pressure and stop resisting",
+      "zh": "屈服、让步（于压力）"
+    },
+    "carry on": {
+      "en": "to continue; to behave noisily",
+      "zh": "继续；大吵大闹、胡闹"
+    },
+    "come down": {
+      "en": "to travel south to London; to descend; come down heavy on: to deal harshly with",
+      "zh": "（从北方）南下伦敦；降临；严词敲打"
+    },
+    "pop in": {
+      "en": "to drop in briefly for a quick word",
+      "zh": "顺道进来、短暂造访一下"
+    },
+    "sort out": {
+      "en": "to settle or resolve a problem or a muddle",
+      "zh": "理清、解决（问题、混乱）"
+    },
+    "speak up": {
+      "en": "to say something, breaking a silence",
+      "zh": "开口说话、打破沉默发言"
+    },
+    "tick off": {
+      "en": "to reprimand; to mark items off a list",
+      "zh": "训斥、责备；逐项打勾"
+    },
+    "ring off": {
+      "en": "to end a telephone call",
+      "zh": "挂断电话、结束这次通话"
+    },
+    "look up": {
+      "en": "to raise one's eyes (literal in this book)",
+      "zh": "抬头看、举目向上观看"
+    },
+    "open up": {
+      "en": "to open a newspaper or a file; to start talking freely; to open up a subject",
+      "zh": "打开（报纸、文件）；开口谈；展开（话题）"
+    },
+    "drop in": {
+      "en": "to visit briefly, without ceremony",
+      "zh": "顺道来访、临时登门造访"
+    },
+    "shut up": {
+      "en": "to stop talking (a rude imperative)",
+      "zh": "叫（某人）闭嘴、别再说下去"
+    },
+    "chime in": {
+      "en": "to join a conversation with an added remark",
+      "zh": "插话进来、跟着补充一句"
+    },
+    "end up": {
+      "en": "to finish in a specified situation, usually an unwanted one",
+      "zh": "最终落得、结果变成这样"
+    },
+    "feed up": {
+      "en": "fed up (with): annoyed or bored by something",
+      "zh": "（fed up with）受够了、腻烦"
+    },
+    "hand over": {
+      "en": "to give or transfer a file, a duty or a responsibility",
+      "zh": "移交、递交（文件、权力）"
+    },
+    "catch up": {
+      "en": "catch up on: to do work that has piled up",
+      "zh": "补做、赶工（catch up on）"
+    },
+    "sum up": {
+      "en": "to summarise; to give a concluding statement",
+      "zh": "总结、概括、归纳要点"
+    },
+    "cook up": {
+      "en": "to invent a report or a story, often dishonestly",
+      "zh": "编造、炮制（报告、说法）"
+    },
+    "brighten up": {
+      "en": "to become visibly happier",
+      "zh": "脸色开朗起来、振作起来"
+    },
+    "go in": {
+      "en": "to enter or join an organisation; to act decisively",
+      "zh": "加入（共同市场）；果断出手"
+    },
+    "take up": {
+      "en": "to occupy time; to raise or pursue a matter",
+      "zh": "占用（时间）；提出、着手处理（问题）"
+    },
+    "go up": {
+      "en": "to rise, of numbers and costs; to travel up to London; the balloon goes up: trouble starts",
+      "zh": "（数字）上升；北上伦敦；出乱子"
+    },
+    "move on": {
+      "en": "to pass to the next item; to leave for another job",
+      "zh": "转入下一项；（职位）变动、离开"
+    },
+    "petere out": {
+      "en": "of a voice or a speech, to fade away and stop",
+      "zh": "（声音）渐渐低下去、中断"
+    },
+    "chip in": {
+      "en": "to interrupt with a remark",
+      "zh": "插嘴、补充一句自己的看法"
+    },
+    "wake up": {
+      "en": "to stop sleeping; to become alert",
+      "zh": "醒来；醒悟、警觉起来"
+    },
+    "listen in": {
+      "en": "to listen secretly to a telephone call or a conversation",
+      "zh": "（在分机上）窃听、监听"
+    },
+    "break up": {
+      "en": "of a meeting, to disperse; to divide into pieces",
+      "zh": "（会议）散会；拆散、瓦解"
+    },
+    "get up": {
+      "en": "to rise from bed or a chair; to stand up to speak",
+      "zh": "起身、起床；站起来发言"
+    },
+    "take on": {
+      "en": "to employ staff; to accept a job or a task",
+      "zh": "雇用（人员）；承担（职务、任务）"
+    },
+    "cover up": {
+      "en": "to conceal a failure or a scandal; to protect someone",
+      "zh": "掩盖、遮掩（过失、丑闻）"
+    },
+    "put down": {
+      "en": "to set down an object; to write down",
+      "zh": "放下（东西）；记下、写下"
+    },
+    "ring up": {
+      "en": "to telephone someone",
+      "zh": "打电话给某人、与某人通话"
+    },
+    "let in": {
+      "en": "to admit a person; to let in fresh air",
+      "zh": "放进、让（人、新鲜空气）进来"
+    },
+    "lay down": {
+      "en": "to establish guidelines, rules or a policy",
+      "zh": "制定、确立（准则、方针）"
+    },
+    "hold up": {
+      "en": "to delay a press release; to raise a hand",
+      "zh": "耽搁、压住（新闻稿）；举起（手）"
+    },
+    "think up": {
+      "en": "to devise a reason or a plan",
+      "zh": "想出、编出（理由、办法）"
+    },
+    "dress up": {
+      "en": "to wear formal clothes or a costume",
+      "zh": "盛装打扮、穿上礼服或民族服装"
+    },
+    "blow up": {
+      "en": "of a quarrel, to flare up; to destroy by explosion",
+      "zh": "（争端）爆发；炸毁、炸掉"
+    },
+    "break off": {
+      "en": "to end diplomatic relations; to stop speaking",
+      "zh": "断绝（外交关系）；中止、停住"
+    },
+    "let on": {
+      "en": "to reveal a secret",
+      "zh": "透露、泄露（秘密、口风）"
+    },
+    "pass on": {
+      "en": "to relay information or a message",
+      "zh": "转达、传达（信息、话）"
+    },
+    "close down": {
+      "en": "to shut an office or a department permanently",
+      "zh": "关闭、停办（机构、部门）"
+    },
+    "stir up": {
+      "en": "to provoke arguments, trouble or a hornet's nest",
+      "zh": "挑起、惹出（争端、马蜂窝）"
+    },
+    "finish up": {
+      "en": "to end up in a situation; to conclude a meeting",
+      "zh": "最终落得；结束、收尾"
+    },
+    "come off": {
+      "en": "come off it: stop being absurd; the gloves come off: the argument turns nasty",
+      "zh": "（come off it）别胡扯了；（手套）摘下：翻脸"
+    },
+    "lay off": {
+      "en": "to dismiss employees",
+      "zh": "裁员、解雇（员工、工人）"
+    },
+    "stalk out": {
+      "en": "to leave the room in anger",
+      "zh": "怒气冲冲地大步走出房间"
+    },
+    "blurt out": {
+      "en": "to say something suddenly, without thinking",
+      "zh": "脱口而出、不假思索地说"
+    },
+    "start out": {
+      "en": "to begin by doing something",
+      "zh": "一开始、起初打算这样做"
+    },
+    "pay off": {
+      "en": "to repay a debt; of an effort, to succeed",
+      "zh": "还清（债务）；（努力）有回报"
+    },
+    "sound out": {
+      "en": "to probe someone's willingness before making an offer",
+      "zh": "试探（某人的）意向、口风"
+    },
+    "run out": {
+      "en": "of a lease or a contract, to expire",
+      "zh": "（租约、期限）到期、届满"
+    },
+    "pipe up": {
+      "en": "to speak up suddenly",
+      "zh": "突然开口、插嘴说上一句"
+    },
+    "knock down": {
+      "en": "to demolish a building",
+      "zh": "拆除、推倒（楼房、建筑）"
+    },
+    "dig up": {
+      "en": "to unearth a document or a useful fact",
+      "zh": "翻出、找出（文件、材料）"
+    },
+    "hurry out": {
+      "en": "to leave the room quickly",
+      "zh": "匆匆走出房间、急忙离开"
+    },
+    "look down": {
+      "en": "look down one's nose: to be condescending; to lower one's eyes",
+      "zh": "（look down one's nose）看不起；低头看"
+    },
+    "press on": {
+      "en": "to continue firmly with a course of action",
+      "zh": "坚持继续、接着往下推进"
+    },
+    "bring up": {
+      "en": "to raise or educate a child; brought up on: raised on",
+      "zh": "抚养、教育（孩子）；从小受……熏陶"
+    },
+    "sit up": {
+      "en": "to stay out of bed late; to sit upright in bed",
+      "zh": "熬夜不睡；在床上坐起"
+    },
+    "come on": {
+      "en": "come on: don't be silly; of a person, to appear on the programme",
+      "zh": "（come on）得了吧；（人）出场、上场"
+    },
+    "cut off": {
+      "en": "to stop aid or supplies",
+      "zh": "中断、切断（援助、供应）"
+    },
+    "send in": {
+      "en": "to send a gunboat; to submit forms",
+      "zh": "派出（炮舰）；递交（表格）"
+    },
+    "slimme down": {
+      "en": "to reduce the size or numbers of the Civil Service",
+      "zh": "精简、裁减（文官系统）"
+    },
+    "cut down": {
+      "en": "to reduce costs or spending",
+      "zh": "削减、压缩（开支、费用）"
+    },
+    "write down": {
+      "en": "to record in writing",
+      "zh": "写下、记录在案、记下来"
+    },
+    "push through": {
+      "en": "to force a policy through against opposition",
+      "zh": "强行推行、促成（政策）通过"
+    },
+    "take out": {
+      "en": "to vent aggression on someone; to remove",
+      "zh": "把（怒气）发泄在……身上；取下、拔掉"
+    },
+    "tear up": {
+      "en": "to destroy papers by tearing them",
+      "zh": "撕毁、撕碎（文件、信件）"
+    },
+    "bring out": {
+      "en": "to publish a White Paper; to bring out security for use",
+      "zh": "出版、推出（白皮书）；出动（安保）"
+    },
+    "stand on": {
+      "en": "a leg to stand on: a valid argument or defence",
+      "zh": "（a leg to stand on）站得住脚的理由"
+    },
+    "dig out": {
+      "en": "to retrieve from the files",
+      "zh": "（从档案里）翻找出来"
+    },
+    "give away": {
+      "en": "to reveal a weakness or a secret; to hand over for nothing",
+      "zh": "暴露、泄露（弱点）；白送"
+    },
+    "wittere on": {
+      "en": "to talk on at length, foolishly",
+      "zh": "絮絮叨叨地说个没完没了"
+    },
+    "perk up": {
+      "en": "to become suddenly more cheerful or alert",
+      "zh": "精神一振、顿时来了兴致"
+    },
+    "hush up": {
+      "en": "to suppress a scandal or a project",
+      "zh": "压下、掩盖（丑闻、消息）"
+    },
+    "force down": {
+      "en": "to eat or drink reluctantly",
+      "zh": "勉强咽下（食物、酒）"
+    },
+    "rule out": {
+      "en": "to exclude as impossible",
+      "zh": "排除、把……排除在外"
+    },
+    "dream up": {
+      "en": "to invent an explanation or a headline",
+      "zh": "凭空想出、编造（说法）"
+    },
+    "mug up": {
+      "en": "to study hard in preparation for questions or a briefing",
+      "zh": "临时抱佛脚、突击复习"
+    },
+    "run in": {
+      "en": "run-in period: the settling-in period before a change takes effect",
+      "zh": "（run-in）过渡期、磨合期"
+    },
+    "shut down": {
+      "en": "to close a hospital or a plant completely",
+      "zh": "关停、关闭（医院、工厂）"
+    },
+    "stick up": {
+      "en": "stick up for: to defend a person or a position",
+      "zh": "（stick up for）维护、替……撑腰"
+    },
+    "turn on": {
+      "en": "to switch on the television or a recorder",
+      "zh": "打开（电视、录音机）"
+    },
+    "screw up": {
+      "en": "to ruin or spoil a plan or a chance",
+      "zh": "搞砸、毁掉（计划、机会）"
+    },
+    "make up": {
+      "en": "to invent a story; to make up one's mind: to decide",
+      "zh": "编造（说法）；（make up one's mind）下定决心"
+    },
+    "draw up": {
+      "en": "to prepare a list or terms of reference",
+      "zh": "起草、拟定（名单、职权范围）"
+    },
+    "walk out": {
+      "en": "to leave abruptly; walk out on: to abandon someone",
+      "zh": "拂袖而去；walk out on：甩下、抛弃"
+    },
+    "light up": {
+      "en": "to illuminate a place; to light a cigarette",
+      "zh": "照亮（房间）；点上一支烟"
+    },
+    "usher in": {
+      "en": "to bring in a person formally; to open an era",
+      "zh": "引见、请进；开启（新时代）"
+    },
+    "hang on": {
+      "en": "hang on to: to keep; hang on: wait a moment",
+      "zh": "（hang on to）抓紧、保留；（hang on）等一下"
+    },
+    "hurry off": {
+      "en": "to leave in a hurry",
+      "zh": "匆匆赶去、急忙离开这里"
+    },
+    "catch on": {
+      "en": "to realise or understand quickly",
+      "zh": "立刻领会、马上明白过来"
+    },
+    "roll down": {
+      "en": "of tears, to flow down",
+      "zh": "（泪水）滚落、顺着流下"
+    },
+    "sew up": {
+      "en": "to settle a job or a deal to one's own advantage",
+      "zh": "（把职位、好处）安排妥当、牢牢到手"
+    },
+    "rush off": {
+      "en": "to leave in a hurry; to be rushed off to bed",
+      "zh": "匆忙离开；被匆匆送走"
+    },
+    "sweep out": {
+      "en": "to leave the room grandly and angrily",
+      "zh": "大模大样地拂袖走出房间"
+    },
+    "get down": {
+      "en": "get down to: to start work on a task or on details",
+      "zh": "（get down to）开始认真处理、着手"
+    },
+    "fight on": {
+      "en": "to continue the struggle",
+      "zh": "继续斗争、接着干下去"
+    },
+    "lean across": {
+      "en": "to lean over towards someone",
+      "zh": "探身向前、凑到对方面前"
+    },
+    "wear on": {
+      "en": "of time, to pass slowly",
+      "zh": "（时间）慢慢流逝、拖延"
+    },
+    "fall down": {
+      "en": "of a building, to collapse",
+      "zh": "倒塌、坍塌（指建筑）"
+    },
+    "add up": {
+      "en": "to accumulate, one by one",
+      "zh": "一点点累积起来、积少成多"
+    },
+    "believe in": {
+      "en": "to support the idea or principle of something",
+      "zh": "信奉、主张（某种原则）"
+    },
+    "blow over": {
+      "en": "of a scandal, to die down and be forgotten",
+      "zh": "（风波）平息、被淡忘"
+    },
+    "blunder on": {
+      "en": "to keep talking clumsily although clearly wrong",
+      "zh": "硬着头皮继续说、笨拙地往下讲"
+    },
+    "boil down": {
+      "en": "boil down to: to amount to in the end",
+      "zh": "（boil down to）归根结底就是"
+    },
+    "break in": {
+      "en": "to interrupt someone's thoughts or speech",
+      "zh": "插进来、打断（思路）"
+    },
+    "bring down": {
+      "en": "to make someone feel depressed (brought down)",
+      "zh": "使沮丧、让人情绪低落"
+    },
+    "bring off": {
+      "en": "to achieve something difficult successfully",
+      "zh": "成功做到、漂亮地完成"
+    },
+    "build in": {
+      "en": "built-in: included as an integral part of the design",
+      "zh": "（built-in）内置的、固有的"
+    },
+    "build up": {
+      "en": "to grow into a crisis or an incident",
+      "zh": "逐渐发展成、演变成为"
+    },
+    "burst in": {
+      "en": "to enter suddenly and noisily",
+      "zh": "突然闯入、冲进房间里来"
+    },
+    "burst out": {
+      "en": "to say something suddenly and emotionally",
+      "zh": "突然脱口说出（心里话）"
+    },
+    "cast down": {
+      "en": "to depress (usually in the form cast down)",
+      "zh": "使沮丧、让人心情沉重"
+    },
+    "chat up": {
+      "en": "to talk to someone in a friendly way to win their favour",
+      "zh": "搭讪、刻意讨好（某人）"
+    },
+    "check up": {
+      "en": "check up on: to investigate",
+      "zh": "（check up on）核查、调查"
+    },
+    "clean up": {
+      "en": "to make a large profit",
+      "zh": "大赚一笔、趁机发大财"
+    },
+    "clear up": {
+      "en": "to clarify or settle a point or a doubt",
+      "zh": "澄清、弄清（疑点、问题）"
+    },
+    "climb down": {
+      "en": "to back down and withdraw a demand",
+      "zh": "让步、退让、收回成命"
+    },
+    "cloud over": {
+      "en": "of the mind, to become confused",
+      "zh": "（脑子）发懵、糊涂起来"
+    },
+    "come over": {
+      "en": "to move to another department or side",
+      "zh": "调过来、转到（另一部门）"
+    },
+    "come through": {
+      "en": "of cables or messages, to arrive",
+      "zh": "（电报、消息）传来、到达"
+    },
+    "conjure up": {
+      "en": "to call up a picture or an idea in the mind",
+      "zh": "使浮现、勾起（联想）"
+    },
+    "crack up": {
+      "en": "to go mad or break down",
+      "zh": "精神崩溃、眼看要发疯"
+    },
+    "do down": {
+      "en": "to disparage or attack a colleague",
+      "zh": "贬低、拆（同事的）台"
+    },
+    "drop out": {
+      "en": "to leave a career or a course",
+      "zh": "中途退出、离开这一行"
+    },
+    "dry up": {
+      "en": "of the mouth, to become dry; to stop talking",
+      "zh": "（口）干得说不出话；说不下去"
+    },
+    "ease out": {
+      "en": "to move someone out of a job gently",
+      "zh": "把（某人）体面地挤走、劝退"
+    },
+    "ease up": {
+      "en": "of a situation, to become less severe",
+      "zh": "（形势）缓和、宽松起来"
+    },
+    "figure out": {
+      "en": "to work out or understand a reason",
+      "zh": "琢磨透、弄明白（原因）"
+    },
+    "fish out": {
+      "en": "to pull out from among other things",
+      "zh": "（从一堆东西里）翻出、掏出"
+    },
+    "fix up": {
+      "en": "to arrange a job for someone",
+      "zh": "为（某人）安排好（职位）"
+    },
+    "flare up": {
+      "en": "to lose one's temper suddenly",
+      "zh": "突然发火、当场动起怒来"
+    },
+    "flounce out": {
+      "en": "to leave in a huff",
+      "zh": "气呼呼地一甩门走出去"
+    },
+    "fob off": {
+      "en": "to put someone off with excuses or second-best",
+      "zh": "用敷衍的话打发、糊弄"
+    },
+    "follow up": {
+      "en": "to follow a story or an action with a further one",
+      "zh": "跟进、继续深挖（新闻）"
+    },
+    "get around": {
+      "en": "of rumours, to spread",
+      "zh": "（谣言、消息）四处传开"
+    },
+    "get away": {
+      "en": "get away with: to escape blame or punishment",
+      "zh": "（get away with）逃脱追究、蒙混过关"
+    },
+    "give out": {
+      "en": "to distribute a press release",
+      "zh": "分发、发布（新闻稿）"
+    },
+    "go down": {
+      "en": "to be received badly or well",
+      "zh": "被接受、反响（好坏）"
+    },
+    "go over": {
+      "en": "to go and visit someone",
+      "zh": "过去拜访、到（某人）那里去"
+    },
+    "go through": {
+      "en": "to be approved without discussion",
+      "zh": "（提案）顺利通过、过关"
+    },
+    "help out": {
+      "en": "to assist someone in a difficulty",
+      "zh": "上前帮一把、替人解围"
+    },
+    "hold out": {
+      "en": "to offer hope or a possibility",
+      "zh": "提供、抱有（希望、可能）"
+    },
+    "iron out": {
+      "en": "to smooth away wrinkles or difficulties",
+      "zh": "消除、解决（分歧、障碍）"
+    },
+    "kick off": {
+      "en": "to start a meeting or a discussion",
+      "zh": "会议开场、由他率先发言"
+    },
+    "leak out": {
+      "en": "to become known unofficially",
+      "zh": "（消息）悄悄泄露出去"
+    },
+    "liven up": {
+      "en": "to make more lively; in the book, to spike a drink",
+      "zh": "使热闹起来；（书里）往饮料里掺酒"
+    },
+    "nod off": {
+      "en": "to fall asleep unintentionally",
+      "zh": "打瞌睡、不知不觉睡着"
+    },
+    "own up": {
+      "en": "to confess or admit responsibility",
+      "zh": "坦白交代、承认（过错）"
+    },
+    "pass off": {
+      "en": "to present something as something else",
+      "zh": "把……冒充为、谎称为"
+    },
+    "phone up": {
+      "en": "to telephone someone",
+      "zh": "给（某人）打一个电话"
+    },
+    "pick off": {
+      "en": "to deal with one target at a time",
+      "zh": "逐个收拾、一个一个打击"
+    },
+    "pile on": {
+      "en": "pile on the agony: to exaggerate the distress",
+      "zh": "（pile on）添油加醋、夸大其词"
+    },
+    "pitch in": {
+      "en": "to join in and help",
+      "zh": "一起来帮忙、齐心出力"
+    },
+    "play along": {
+      "en": "to pretend to agree while waiting for a better moment",
+      "zh": "假意配合、暂且顺着对方"
+    },
+    "potter off": {
+      "en": "to wander off in a leisurely way",
+      "zh": "不慌不忙地走开、闲逛过去"
+    },
+    "prick up": {
+      "en": "prick up one's ears: to listen with sudden interest",
+      "zh": "（prick up one's ears）竖起耳朵、来了兴趣"
+    },
+    "push up": {
+      "en": "to be promoted (or pushed down or out)",
+      "zh": "被提拔、获得升迁机会"
+    },
+    "put in": {
+      "en": "put in a word for: to recommend or speak up for someone",
+      "zh": "（put in a word for）替……说情、推荐"
+    },
+    "rabbit on": {
+      "en": "to talk at length about trifles",
+      "zh": "没完没了地闲扯、唠叨"
+    },
+    "ring in": {
+      "en": "to telephone in",
+      "zh": "打电话进来、打电话到办公室"
+    },
+    "run down": {
+      "en": "run-down: dilapidated, in decline",
+      "zh": "（run-down）破败的、衰败的"
+    },
+    "seal off": {
+      "en": "to close off an area completely",
+      "zh": "封锁、封闭（区域、工厂）"
+    },
+    "see through": {
+      "en": "to carry a policy through to the end",
+      "zh": "把（政策）一直贯彻到底"
+    },
+    "seek out": {
+      "en": "to look for and find",
+      "zh": "主动找出、搜寻出目标"
+    },
+    "settle down": {
+      "en": "to calm down and become composed",
+      "zh": "平静下来、慢慢安顿好"
+    },
+    "sharpen up": {
+      "en": "to improve one's political antennae",
+      "zh": "提高、磨利（政治嗅觉）"
+    },
+    "shoot up": {
+      "en": "to rise suddenly, of eyebrows or prices",
+      "zh": "（眉毛）猛地扬起；（价格）暴涨"
+    },
+    "sidle up": {
+      "en": "to approach in a furtive, sideways way",
+      "zh": "侧身凑过来、悄悄走近"
+    },
+    "slam down": {
+      "en": "to put the telephone down angrily",
+      "zh": "啪地一声摔下（电话）"
+    },
+    "slip up": {
+      "en": "to make a careless mistake",
+      "zh": "失言、出岔子、犯个小错"
+    },
+    "smuggle in": {
+      "en": "to bring in secretly",
+      "zh": "偷偷带进来、夹带入境"
+    },
+    "snip out": {
+      "en": "to cut out a passage with scissors",
+      "zh": "剪掉、删去（一段话）"
+    },
+    "soften up": {
+      "en": "to make someone receptive before asking a favour",
+      "zh": "先安抚好、让（某人）软化"
+    },
+    "speak out": {
+      "en": "to speak publicly and frankly against something",
+      "zh": "公开表态、直言不讳地说"
+    },
+    "spell out": {
+      "en": "to explain in plain detail",
+      "zh": "讲明白、逐一说明清楚"
+    },
+    "spelt out": {
+      "en": "to explain in plain detail (British past tense)",
+      "zh": "讲明白、逐一说明清楚"
+    },
+    "spit out": {
+      "en": "to say with contempt",
+      "zh": "（鄙夷地）吐出、甩出（字眼）"
+    },
+    "squeeze out": {
+      "en": "to force someone out of office",
+      "zh": "把（某人）挤出去、排挤出局"
+    },
+    "start off": {
+      "en": "to begin by doing something",
+      "zh": "先从……入手、开头先做"
+    },
+    "step in": {
+      "en": "to intervene in order to help",
+      "zh": "出面打圆场、从中介入"
+    },
+    "suck up": {
+      "en": "suck up to: to flatter in order to gain favour",
+      "zh": "（suck up to）巴结、讨好"
+    },
+    "summon up": {
+      "en": "to muster courage",
+      "zh": "鼓起（勇气）、振作起来"
+    },
+    "take in": {
+      "en": "to deceive (usually in the form taken in)",
+      "zh": "蒙骗、使人不察而信以为真"
+    },
+    "throw away": {
+      "en": "to squander or waste an opportunity",
+      "zh": "白白丢掉、浪费（机会）"
+    },
+    "thunder on": {
+      "en": "to continue speaking loudly and forcefully",
+      "zh": "继续大声疾呼、接着怒斥"
+    },
+    "touch down": {
+      "en": "of an aircraft, to land",
+      "zh": "（飞机）降落、落地着陆"
+    },
+    "track down": {
+      "en": "to find after a long search",
+      "zh": "追查到底、找到（泄密者）"
+    },
+    "trot out": {
+      "en": "to produce a stock argument mechanically",
+      "zh": "搬出、照搬（老一套说法）"
+    },
+    "turn down": {
+      "en": "to reject a proposal",
+      "zh": "否决、驳回（提议、方案）"
+    },
+    "turn in": {
+      "en": "to go to bed",
+      "zh": "上床睡觉、回房间就寝"
+    },
+    "wash out": {
+      "en": "washed out: exhausted, worn out",
+      "zh": "（washed out）精疲力竭、累垮"
+    },
+    "win through": {
+      "en": "to succeed in the end",
+      "zh": "最终获胜、顺利闯过难关"
+    },
+    "work up": {
+      "en": "to become agitated (worked up)",
+      "zh": "变得激动、情绪被挑起来"
+    },
+    "wrap up": {
+      "en": "to disguise a simple idea in complicated language",
+      "zh": "把（简单意思）包装得晦涩复杂"
+    },
+    "write off": {
+      "en": "to dismiss as a failure",
+      "zh": "当作失败、一笔勾销掉"
+    },
+    "write up": {
+      "en": "to write out in full, of notes or a diary",
+      "zh": "整理成文、补写（记录）"
+    },
+    "bogge down": {
+      "en": "to become stuck in detail or difficulty",
+      "zh": "陷入（细节）、卡在原地"
+    },
+    "genne up": {
+      "en": "genned up: thoroughly briefed or well informed",
+      "zh": "摸透门道、消息十分灵通"
+    },
+    "swanne down": {
+      "en": "to arrive in a grand, self-important way",
+      "zh": "大摇大摆地下来、兴师动众地驾到"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a near cottage just across a field, caption \"NEAR\". Top middle: two figures standing close together, shoulder to shoulder, caption \"CLOSE\". Top right: a far mountain, small on the horizon, caption \"FAR\". Bottom left: a distant tower, faint in the haze, caption \"DISTANT\". Bottom middle: a remote island alone in a wide sea, caption \"REMOTE\". Bottom right: a lonely tree on an empty hill, caption \"LONELY\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-distance"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a heavy stone that a figure can barely lift, caption \"HEAVY\". Top middle: a light feather floating on the air, caption \"LIGHT\". Top right: a strong oak with deep roots, caption \"STRONG\". Bottom left: a sturdy stone wall, thick and well built, caption \"STURDY\". Bottom middle: a weak reed bending almost to the ground, caption \"WEAK\". Bottom right: a frail flower with a thin stem, caption \"FRAIL\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-weight"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a sweet honey cake on a plate, caption \"SWEET\". Top middle: a sour lemon, cut in half, caption \"SOUR\". Top right: a bitter cup of black coffee, caption \"BITTER\". Bottom left: a savoury stew steaming in a bowl, caption \"SAVOURY\". Bottom middle: a fragrant rose in bloom, caption \"FRAGRANT\". Bottom right: a musty attic with old books and cobwebs, caption \"MUSTY\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-taste"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same round, good-natured hobbit face, seen from the front, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a kind face, smiling, offering a hand, caption \"KIND\". Top middle: a gentle face, soft-eyed and careful, caption \"GENTLE\". Top right: a cruel face, sneering, with hard eyes, caption \"CRUEL\". Bottom left: an honest face, open and steady, caption \"HONEST\". Bottom middle: a proud face, chin lifted, eyes half closed, caption \"PROUD\". Bottom right: a humble face, head bowed, eyes lowered, caption \"HUMBLE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-character"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a white snowflake, caption \"WHITE\". Top middle: a grey cloud in a rainy sky, caption \"GREY\". Top right: a black crow on a branch, caption \"BLACK\". Bottom left: a green leaf, caption \"GREEN\". Bottom middle: a golden coin shining, caption \"GOLDEN\". Bottom right: a red rose, caption \"RED\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-colour"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a long rope stretched out, caption \"LONG\". Top middle: a short stick lying on the ground, caption \"SHORT\". Top right: a round ball, caption \"ROUND\". Bottom left: a straight line drawn across the panel, caption \"STRAIGHT\". Bottom middle: a crooked branch, bent in several places, caption \"CROOKED\". Bottom right: a steep cliff path climbing sharply, caption \"STEEP\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-shape"
+  }
+ ]
+}

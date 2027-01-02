@@ -1,0 +1,10 @@
+{
+  "requests": [
+    {
+      "prompt": "Make a 3×2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak on a country lane, seen from the side, in a different manner of walking, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: strolling, hands clasped behind his back, relaxed and slow, caption \"STROLL\". Top middle: walking at an ordinary pace, caption \"WALK\". Top right: striding with long steps and a straight back, caption \"STRIDE\". Bottom left: marching in step with arms swinging high, caption \"MARCH\". Bottom middle: trudging with bowed head and heavy feet, caption \"TRUDGE\". Bottom right: creeping on tiptoe with bent knees and body low, caption \"CREEP\". Keep the figure identical in every panel; only the gait and posture change. No other text anywhere.",
+      "aspect_ratio": "3:2",
+      "area": "1K",
+      "output_file": "nuance-walk"
+    }
+  ]
+}

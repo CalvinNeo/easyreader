@@ -1,0 +1,34 @@
+{
+ "requests": [
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: many stars in a night sky, caption \"MANY\". Top middle: numerous leaves on a branch, caption \"NUMEROUS\". Top right: countless grains of sand on a shore, caption \"COUNTLESS\". Bottom left: a few coins in an open hand, caption \"FEW\". Bottom middle: a scarce flower, one alone on a bare hillside, caption \"SCARCE\". Bottom right: an abundant harvest, baskets overflowing, caption \"ABUNDANT\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-quantity"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a hard climb up a rock face, caption \"HARD\". Top middle: a difficult maze with many turnings, caption \"DIFFICULT\". Top right: an arduous mountain path, long and steep, caption \"ARDUOUS\". Bottom left: an easy stroll down a gentle lane, caption \"EASY\". Bottom middle: a simple knot with one loop, caption \"SIMPLE\". Bottom right: an effortless leap over a stream, caption \"EFFORTLESS\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-difficulty"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a true coin, solid and genuine, caption \"TRUE\". Top middle: a real flower growing in the ground, caption \"REAL\". Top right: a false coin, thin and counterfeit, caption \"FALSE\". Bottom left: an obvious signpost with a clear arrow, caption \"OBVIOUS\". Bottom middle: a certain path, straight and well lit, caption \"CERTAIN\". Bottom right: a doubtful signpost with a question mark, caption \"DOUBTFUL\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-truth"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Each panel shows one thing, chosen so that the meaning of its caption is plain, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a precious gem held in the palm, caption \"PRECIOUS\". Top middle: a valuable ring in a small box, caption \"VALUABLE\". Top right: a priceless crown in a glass case, caption \"PRICELESS\". Bottom left: a dear locket on a chain, worn at the heart, caption \"DEAR\". Bottom middle: a rich treasure chest full of coins, caption \"RICH\". Bottom right: a poor empty purse turned inside out, caption \"POOR\". No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-value"
+  },
+  {
+   "prompt": "Make a 3x2 grid of six small pen-and-ink and watercolour panels on warm cream paper, in the manner of a classic English storybook, with muted earth tones and soft shadows. Every panel shows the same small, round, barefoot hobbit in a green cloak, seen from the side, in a different manner, and each panel is captioned underneath in neat hand-lettered small capitals with a single word. Top left: a tired figure yawning, shoulders drooping, caption \"TIRED\". Top middle: a weary traveller leaning on a staff, caption \"WEARY\". Top right: an exhausted figure collapsed on the ground, caption \"EXHAUSTED\". Bottom left: a lazy figure lounging in the sun, half asleep, caption \"LAZY\". Bottom middle: a brisk walker, upright, arms swinging, caption \"BRISK\". Bottom right: a nimble figure balancing on a fence post, caption \"NIMBLE\". Keep the figure identical in every panel; only what is described changes. No other text anywhere.",
+   "aspect_ratio": "3:2",
+   "area": "1K",
+   "output_file": "nuance-tired"
+  }
+ ]
+}
